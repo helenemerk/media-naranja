@@ -301,9 +301,9 @@ html{background:#ffbb82}html.low{background:#fff8ee}
 #usN{text-align:center;overflow-wrap:anywhere}#usC{text-align:center;margin:6px 0 24px}#pgUs{background:var(--paper)}#pgUs #cards{padding-bottom:20px}.st{margin-top:30px;font-size:28px;color:var(--big)}#pgUs .meta{margin:6px 0 16px}#pgUs #stoic{margin-top:52px}#pgUs #week{margin:0 0 8px;padding:16px 18px 18px;border-radius:30px;background:#ffd9b8}.night #pgUs #week{background:var(--card)}#pgUs #wkTop button{background:var(--card)}#pgUs #nfAsk{margin:0 0 22px}
 #toast{bottom:calc(100px + env(safe-area-inset-bottom,0px))}
 /* each page its own soft colour */
-html:not(.night) #pgList{--paper:#ffe5b4;--line:#ecc583}html:not(.night) #pgList input,html:not(.night) #pgList #places button[data-p=""]{background:#fff8ea}html:not(.night) #pgList .plus .art{--paper:#fff8ee}
-html:not(.night) #pgUs{--paper:#ffdac5;--card:#fff3e8;--line:#efb79e}html:not(.night) #pgUs #week,html:not(.night) #pgUs #addW,html:not(.night) #oKnow,html:not(.night) #oWord{background:#fff6ec}html:not(.night) #cards .card>svg{background:#ffbb82;color:#4a1c0a}html:not(.night) #usPic{border-color:#fff6ec}html:not(.night) #pgUs #wkTop button{background:#ffe0cc}html:not(.night) #pgUs #addW i{--paper:#fff8ee}html:not(.night) #pgUs #stoic{background-color:#ffe6d6}
-html:not(.night) #mine .c0{background:#ffe3a8}html:not(.night) #mine .c1{background:#fff6ec}html:not(.night) #mine .c2{background:#f7bfa3}html:not(.night) #mine .c3{background:#dfe0b4}
+html:not(.night) #pgList{--paper:#fbdfc0;--line:#e8c39c}html:not(.night) #pgList input,html:not(.night) #pgList #places button[data-p=""]{background:#fff8ea}html:not(.night) #pgList .plus .art{--paper:#fff8ee}
+html:not(.night) #pgUs{--paper:#ffcfa1;--card:#fff3e8;--line:#ecb27f}html:not(.night) #pgUs #week,html:not(.night) #pgUs #addW,html:not(.night) #oKnow,html:not(.night) #oWord{background:#fff6ec}html:not(.night) #cards .card>svg{background:#ffbb82;color:#4a1c0a}html:not(.night) #usPic{border-color:#fff6ec}html:not(.night) #pgUs #wkTop button{background:#ffdcba}html:not(.night) #pgUs #addW i{--paper:#fff8ee}html:not(.night) #pgUs #stoic{background-color:#ffe0c2}
+html:not(.night) #mine .c0{background:#ffe7c4}html:not(.night) #mine .c1{background:#fff6ec}html:not(.night) #mine .c2{background:#f9ab74}html:not(.night) #mine .c3{background:#dcdcae}
 /* night: chosen with the moon, day is the standard */
 html.night{color-scheme:dark;--paper:#2a1030;--card:#43203f;--ink:#ffeedd;--soft:#e0b99f;--line:#5d3350;--go:#ffb46e;--ongo:#2a1030;--hot:#ff8f4a;--love:#ffb46e;--big:#ffb87c;--tab:#45203f;--tabi:#f3d3bd;background:#3a1540}html.night body{background:#3a1540}
 .night #tabs [aria-current]{background:#ffb46e;color:#2a1030}.night #look{color:#ffcf9e}.night #look .su{display:block}.night #look .mo{display:none}
@@ -356,7 +356,7 @@ html.night{color-scheme:dark;--paper:#2a1030;--card:#43203f;--ink:#ffeedd;--soft
 </dialog>
 <div id="toast" role="status" hidden><span></span><button hidden></button></div>
 
-<script src="supabase.js"></script><script src="config.js"></script><script src="store.js?v=8"></script>
+<script src="supabase.js"></script><script src="config.js"></script><script src="store.js?v=9"></script>
 <script>
 {
 /* ---------- Things you can easily change ---------- */
@@ -1760,7 +1760,7 @@ function tripNow(){const L=[...extra.map(p=>({id:p.id,c:'places',name:p.name,day
   const inIt=L.find(x=>isDay(x.end)&&x.day<=t&&x.end>=t);if(inIt)return{...inIt,n:0};const x=L.filter(x=>x.day>=t).sort((a,b)=>a.day<b.day?-1:1)[0];return x?{...x,n:num(x.day)-num(t)}:null}
 const dayNm=d=>new Date(d+'T12:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}).replace(',','');
 // The strip behind the clock takes the colour of the page itself, so it follows the screen you are on.
-const strip=()=>{const s=$('dEve').open?{talk:'#c23f0e',night:isEve()?'#2b1030':'#ffbb82'}[evS]||'#ffe6ce':nightOn?tab==='today'?'#3a1540':'#2a1030':{today:'#ffbb82',together:'#ffe6ce',list:'#ffe5b4',us:'#ffdac5'}[tab];document.documentElement.style.background=document.body.style.background=s;const m=document.querySelector('meta[name=theme-color]');if(m)m.content=s};addEventListener('scroll',strip,{passive:true});
+const strip=()=>{const s=$('dEve').open?{talk:'#c23f0e',night:isEve()?'#2b1030':'#ffbb82'}[evS]||'#ffe6ce':nightOn?tab==='today'?'#3a1540':'#2a1030':{today:'#ffbb82',together:'#ffe6ce',list:'#fbdfc0',us:'#ffcfa1'}[tab];document.documentElement.style.background=document.body.style.background=s;const m=document.querySelector('meta[name=theme-color]');if(m)m.content=s};addEventListener('scroll',strip,{passive:true});
 function drawTrip(){const x=tripNow(),T=$('trip');T.hidden=!ready||(!x&&ro);T.className=!x?'no':x.n<1?'w':'';
   setHtml(T,!x?'<span>When do you see each other again?</span><i>Pick a date</i>':x.n<1?`<b>${x.day===today()?'Today':'Together'}</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20C6 15.500 3.500 12.500 3.500 9A4.300 4.300 0 0 1 12 7.500 4.300 4.300 0 0 1 20.500 9C20.500 12.500 18 15.500 12 20Z"/></svg>`:`<b>${x.n}</b><span>${x.n===1?'day':'days'} until you see each other<small>${esc(x.name)}, ${esc(dayNm(x.day))}</small></span>`)}
 $('trip').onclick=()=>{const x=tripNow();$('tpN').value=x?.name||(isLeft?'Barcelona':'Amsterdam');$('tpD').value=x?.day||'';$('tpD').min=x&&x.day<today()?x.day:today();$('tpE').value=x?.end||'';$('tpEb').hidden=x?.c==='places';$('tpX').hidden=!x;$('dTrip').dataset.i=x?x.c+'/'+x.id:'';open('dTrip')};

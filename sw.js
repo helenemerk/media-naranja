@@ -1,4 +1,4 @@
-/* version 8 */
+/* version 9 */
 /* Shows the notifications of Media Naranja. It does nothing else. */
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
