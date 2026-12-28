@@ -134,7 +134,7 @@
   const lastOne = v => { if (v) keep('nfLast', JSON.stringify([v, Date.now()])); let x; try { x = JSON.parse(keep('nfLast')); } catch { /* nothing sent yet */ } if (!x) return; const n = other()?.name || 'your other half', at = new Date(x[1]).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
     $('nfLast').textContent = 'Your last one, at ' + at + ': ' + (x[0] === 'arrived' ? 'sent to the phone of ' + n + '.' : x[0] === 'none' ? n + ' has notifications off, or has not turned them on yet.' : x[0] === 'refused' ? 'the phone company refused it.' : x[0]); };
   // A phone can keep an old version of the app for days. This looks for a newer one and opens it when you are not busy.
-  const V = 9; let looked = 0;
+  const V = 10; let looked = 0;
   async function newer() {
     if (document.hidden || Date.now() - looked < 300000) return; looked = Date.now();
     try {
