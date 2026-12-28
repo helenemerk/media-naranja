@@ -299,7 +299,7 @@ html{background:#ffbb82}html.low{background:#fff8ee}
 #tiles{position:relative;display:flex;height:236px;margin-bottom:62px}#tiles.sw{flex-direction:row-reverse}#tiles>div{flex:1;overflow:hidden}#tiles>div svg{display:block}
 #usPic{position:absolute;left:50%;bottom:-46px;translate:-50% 0;width:212px;height:212px;margin:0;border:8px solid var(--paper);border-radius:50%;overflow:hidden;background:#ffd0a7;cursor:pointer}#usImg,#usImg img,#usImg svg{display:block;width:100%;height:100%;object-fit:cover}#usImg.no::after{content:"Add your picture";position:absolute;left:0;right:0;bottom:0;padding:9px 0 20px;background:#4a1c0ad9;color:#fff8ee;text-align:center;font-size:15px}#usFile{position:absolute;inset:0;width:100%;height:100%;padding:0;opacity:0;cursor:pointer}#usPic:focus-within{outline:2.500px solid var(--hot);outline-offset:3px}#usPic.up{opacity:.6}
 #usN{text-align:center;overflow-wrap:anywhere}#usC{text-align:center;margin:6px 0 24px}#pgUs{background:var(--paper)}#pgUs #cards{padding-bottom:20px}.st{margin-top:30px;font-size:28px;color:var(--big)}#pgUs .meta{margin:6px 0 16px}#pgUs #stoic{margin-top:52px}#pgUs #week{margin:0 0 8px;padding:16px 18px 18px;border-radius:30px;background:#ffd9b8}.night #pgUs #week{background:var(--card)}#pgUs #wkTop button{background:var(--card)}#pgUs #nfAsk{margin:0 0 22px}
-#toast{bottom:calc(100px + env(safe-area-inset-bottom,0px))}
+#toast,dialog>#toast{position:fixed;left:50%;right:auto;top:auto;bottom:calc(92px + env(safe-area-inset-bottom,0px));translate:-50% 0;z-index:30;gap:10px;width:max-content;max-width:min(330px,calc(100vw - 40px));height:max-content;min-height:0;margin:0;padding:9px 16px;border-radius:99px;font-size:15px;font-weight:500;line-height:1.25;box-shadow:0 6px 18px #4a1c0a33}#toast button{min-height:28px;padding:0 2px;font-size:15px}dialog>#toast{bottom:calc(20px + env(safe-area-inset-bottom,0px))}
 /* each page its own soft colour */
 html:not(.night) #pgList{--paper:#fbdfc0;--line:#e8c39c}html:not(.night) #pgList input,html:not(.night) #pgList #places button[data-p=""]{background:#fff8ea}html:not(.night) #pgList .plus .art{--paper:#fff8ee}
 .seg{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;margin-bottom:14px;border-radius:99px;background:var(--card)}.seg button{min-height:46px;border:0;border-radius:99px;background:none;font-weight:500;cursor:pointer}.seg [aria-pressed=true]{background:#ffbb82;color:#4a1c0a}.sec{display:flex;align-items:center;gap:8px;margin:0 0 14px}.sec svg{flex:none;width:22px;fill:none;stroke:currentColor;stroke-width:1.900;stroke-linejoin:round}#wf .seg+.sec+label{margin-top:0}.gf a{display:block;padding:6px 0;color:var(--go);font-weight:500}.gf p{font-size:18px;line-height:1.3}
@@ -326,6 +326,13 @@ html:not(.night) #pgList{--paper:#fbdfc0;--line:#e8c39c}html:not(.night) #pgList
 #pgUs #addW{padding:10px 18px 10px 10px;border-radius:26px;border:1.5px dashed #d98a55;background:none;color:#4a1c0a}#pgUs #addW i{width:54px;border-radius:18px}#pgUs #addW i::before{width:28px;height:28px;background:linear-gradient(#b93a12,#b93a12) 50%/12px 2.500px no-repeat,linear-gradient(#b93a12,#b93a12) 50%/2.500px 12px no-repeat,#fff8ee}#pgUs #addW b{font-size:19px}#pgUs #addW small{color:#8a4f30}
 #pgUs #stoic{margin:44px 0 12px!important;padding:0;background:none}#pgUs #stoic .wrap{padding:0}#pgUs #sq{margin-top:8px;font-size:clamp(31px,8.600vw,42px);line-height:1.04}#pgUs #sw{margin-top:12px}#set{background:none!important}#pgUs #set .wrap{max-width:520px;padding-inline:20px}#pgUs .why{border-color:#eab98d}
 .night #pgUs{background:#2a1030!important}.night #daysB,.night #daysB small{color:#ffe0c6}.night #up{background:#3b1a3c}.night .ur{border-color:var(--line)}.night .ur>span,.night .ur #tWord2,.night #pgUs #wkText,.night #pgUs #addW small{color:var(--soft)!important}.night #pgUs #wkTop button,.night #daysB .no{background:var(--card);color:var(--ink)}.night #pgUs #addW{color:var(--ink);border-color:#8a4a5c}.night #pgUs .why{border-color:var(--line)}.night #pgUs #up #nfAsk{border-color:var(--line)}
+/* together */
+.evq{margin-top:16px;padding:2px 20px;border-radius:30px;background:#fffaf3;color:#4a1c0a}.evq.off{opacity:.62}.evq .ur:last-child{border-bottom:0}.evq .ur.on b,.evq .ur.on span{color:#b93a12}.evh{margin:28px 0 0;font-size:28px;letter-spacing:-.04em;color:var(--big)}.night .evq{background:#3b1a3c;color:var(--ink)}.night .evq .ur.on b,.night .evq .ur.on span{color:var(--big)!important}
+#evB h2.q{font-size:32px;line-height:1.12;letter-spacing:-.03em}.evy.t{grid-template-columns:1fr}.evy.t .evb{min-height:104px;margin-top:0;font-size:28px;letter-spacing:-.03em}.eve{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:14px;padding-top:12px}.eve svg{width:min(62vw,250px);height:auto;animation:ripe .9s cubic-bezier(.2,1.3,.4,1)}@keyframes ripe{from{transform:scale(.3) rotate(-90deg);opacity:0}}.eve p{margin:0;font-size:19px;line-height:1.35;max-width:300px;text-wrap:balance}
+.evr{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:28px}.evr span{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:12px 18px;border-radius:22px;background:#fff8ee;font-weight:500;overflow:hidden}.evr span+span{background:#ffd2a3}.evr b{font-size:32px;line-height:1;font-weight:500;letter-spacing:-.04em}
+.evy2{margin-top:18px;padding:20px 22px;border-radius:28px;background:#fff8ee;font-size:19px;line-height:1.4}.evy2 p{margin:0 0 10px;overflow-wrap:anywhere}.evy2 p.o{color:#b93a12}.evy2 p:last-child{margin:0}
+/* the stoic thought in its own light box */
+#pgUs #stoic{padding:22px 22px 24px;border-radius:30px;background:#fff3e4}.night #pgUs #stoic{background:#3b1a3c}#pgUs #sq{margin-top:10px}
 /* night: chosen with the moon, day is the standard */
 html.night{color-scheme:dark;--paper:#2a1030;--card:#43203f;--ink:#ffeedd;--soft:#e0b99f;--line:#5d3350;--go:#ffb46e;--ongo:#2a1030;--hot:#ff8f4a;--love:#ffb46e;--big:#ffb87c;--tab:#45203f;--tabi:#f3d3bd;background:#3a1540}html.night body{background:#3a1540}
 .night #tabs [aria-current]{background:#ffb46e;color:#2a1030}.night #look{color:#ffcf9e}.night #look .su{display:block}.night #look .mo{display:none}
@@ -379,7 +386,7 @@ html.night{color-scheme:dark;--paper:#2a1030;--card:#43203f;--ink:#ffeedd;--soft
 </dialog>
 <div id="toast" role="status" hidden><span></span><button hidden></button></div>
 
-<script src="supabase.js"></script><script src="config.js"></script><script src="store.js?v=13"></script>
+<script src="supabase.js"></script><script src="config.js"></script><script src="store.js?v=14"></script>
 <script>
 {
 /* ---------- Things you can easily change ---------- */
@@ -1591,7 +1598,173 @@ A thing you find under the sofa
 An ice cream flavour
 Something you do when nobody is looking
 A holiday country
-What we do first when we see each other`.split('\n'),WHOIS=`falls asleep first during a film
+What we do first when we see each other`.split('\n'),THAT=`Beach|Mountains
+Morning|Night
+Pizza|Pasta
+Coffee|Tea
+Window seat|Aisle seat
+City trip|Cabin in the woods
+Call|Voice message
+Sweet|Salty
+Summer|Winter
+Cook|Order in
+Film|Series
+Dance|Watch the dancing
+Early to the airport|Just in time
+Dogs|Cats
+Swim in the sea|Swim in a pool
+Breakfast in bed|Brunch in town
+Big party|Dinner for six
+Plan everything|See what happens
+Hot shower|Long bath
+Hug|Kiss
+Train|Plane
+Tapas|Three courses
+Red wine|White wine
+Karaoke|Board games
+Sunrise|Sunset
+Live in the centre|Live by the sea
+Bike|Walk
+Museum|Market
+Ice cream|Cake
+Say sorry first|Wait a little
+Camping|Hotel
+Loud music|Silence
+Text all day|One long call
+Surprise party|Quiet birthday
+Spicy|Mild
+Read the book|See the film
+Rain on the roof|Sun on your face
+Old photos|New plans
+Big spoon|Little spoon
+Sleep in|Get up early
+Live in Spain|Live in the Netherlands
+Paella|Stroopwafel
+Croquetas|Bitterballen
+Clean first|Relax first
+Phone away at dinner|Photo of the food first
+Take the stairs|Take the lift
+Same place every year|A new place every year
+Laugh till you cry|Cry at a film
+Wedding on the beach|Wedding in the city
+Three small trips|One big trip
+Write a letter|Make a playlist
+Cinema|Sofa
+Window open|Extra blanket
+Vintage|Brand new
+Festival|Concert hall
+Shoes off at the door|Shoes on
+Save it|Spend it
+Drive|Be the passenger
+Hold hands|Arm around
+Matching pyjamas|Never ever`.split('\n').map(l=>l.split('|')),FIND=`Something orange
+Something soft
+Something older than you
+Something that starts with the first letter of your own name
+The oldest thing in your fridge
+Something that reminds you of me
+Something with stripes
+A sock without its partner
+Something you got as a present
+Something that makes a sound
+A spoon, but not a normal one
+Something from another country
+Something you have not used for a year
+Something that smells good
+A photo that is printed
+Something round
+The softest jumper you own
+Something you can wear on your head
+A book you did not finish
+Something green that is alive
+The silliest mug in your kitchen
+Something smaller than a coin
+Something you would save from a fire
+A key that opens something
+Something with a face on it
+Three things of the same colour
+Something you borrowed
+A snack you want to share
+Something from your childhood
+Something shiny
+The thing you use most every day
+Something that does not belong in that room
+A ticket or a receipt from a nice day
+Something you made yourself
+Something that belongs to me
+Your favourite pen
+Something that fits in a shoe
+Something heart shaped
+Something with a number on it
+The warmest thing you own
+Something you would bring to an island
+A lemon, an orange or anything close to it
+Something you should have thrown away
+Something with buttons
+Something wooden
+An outfit piece for our next date
+Something you can build a tower with
+Something with both our languages on it
+The strangest thing in your bathroom
+Something you are proud of`.split('\n'),STORY=`It was raining in Barcelona when somebody rang the doorbell.
+Nobody knew who had put the cow on the balcony.
+On the plane, the person next to us suddenly started to sing.
+We opened the suitcase, and it was not ours.
+At midnight the orange on the kitchen table began to talk.
+Grandmother had only one rule for that evening.
+The wedding was perfect, until the cake arrived.
+We were the last two people in the museum when the lights went out.
+The letter was written in three languages and smelled of cheese.
+That morning, all the bicycles in Amsterdam were gone.
+The waiter bowed and said that everything had already been paid for.
+We had been on the island for ten minutes when we found the map.
+The dog looked at us as if it knew something.
+It started with a very small lie about a very large pan of paella.
+Our new neighbour never came out before sunset.
+The taxi driver said: finally, I have been looking for you two.
+In the year 2070, our grandchildren found this phone.
+The robot had been in love for three days now.
+Everybody at the party was wearing the same jumper.
+The captain asked if anyone on board could make a tortilla.`.split('\n'),DESC=[...DRAW,...`wedding|boda|bruiloft
+holiday|vacaciones|vakantie
+homesickness|morriña|heimwee
+surprise|sorpresa|verrassing
+neighbour|vecino|buurman
+airport|aeropuerto|vliegveld
+hangover|resaca|kater
+traffic jam|atasco|file
+birthday|cumpleaños|verjaardag
+dream|sueño|droom
+first date|primera cita|eerste afspraakje
+siesta|siesta|middagdutje
+alarm clock|despertador|wekker
+goosebumps|piel de gallina|kippenvel
+password|contraseña|wachtwoord
+snoring|roncar|snurken
+hairdresser|peluquero|kapper
+karaoke|karaoke|karaoke
+jealousy|celos|jaloezie
+picnic|picnic|picknick
+moving house|mudanza|verhuizing
+sunburn|quemadura de sol|zonnebrand
+secret|secreto|geheim
+grandmother|abuela|oma
+elevator|ascensor|lift
+honeymoon|luna de miel|huwelijksreis
+gossip|cotilleo|roddel
+winter|invierno|winter
+hug|abrazo|knuffel
+queue|cola|rij
+lie|mentira|leugen
+circus|circo|circus
+dentist|dentista|tandarts
+future|futuro|toekomst
+rain jacket|chubasquero|regenjas
+market|mercado|markt
+garlic|ajo|knoflook
+king|rey|koning
+summer love|amor de verano|zomerliefde
+goodbye kiss|beso de despedida|afscheidskus`.split('\n').map(l=>l.split('|'))],WHOIS=`falls asleep first during a film
 would get lost in their own city
 cries at a commercial
 says sorry first
@@ -1650,11 +1823,61 @@ is more curious
 would spend all the money in one day
 has the better taste in music
 fell in love first
-is thinking of the other one right now`.split('\n');
+is thinking of the other one right now
+would get a tattoo on a dare
+has the most screenshots
+is the first to say yes to a crazy plan
+would talk their way out of a fine
+says just five more minutes
+would win a staring contest
+cries when the other one cries
+would forget to pack underwear
+would name a plant
+is the better kisser
+gives up first in an escape room
+would send a text to the wrong person
+says I am almost there while still at home
+sings the wrong words the loudest
+would be the better spy
+would cut their own hair
+spends more on food than on clothes
+would survive a week without coffee
+falls in love with every dog on the street
+would eat cereal for dinner
+is the bigger drama queen
+would make friends in a lift
+is the best at keeping a secret
+would get lost in a big shop
+sends more hearts
+would be the first to try a strange dish
+takes longer to choose a film
+would become a billionaire
+apologises to furniture
+would win at karaoke
+remembers what the other one wore on the first date
+needs more cuddles
+would write a book about us
+is better at doing nothing
+would fight a goose
+checks the door twice
+gives the best advice
+would move to another country for love
+is more jealous
+laughs first during a serious moment
+would run a marathon without training
+is the worst at being ill
+would buy the entire souvenir shop
+always finds the best restaurant
+talks in their sleep
+says sorry with food
+would be famous for one day and enjoy it
+is the better cook when it matters
+would dance in the rain
+planned the best date so far`.split('\n');
 let ownq=[],evG='',evGt='';
 // From six in the evening until five in the morning it is a goodnight, the rest of the day a see you soon.
 const isEve=()=>{const u=new Date().getHours();return u>=18||u<5};
-let live=new Map,talks=[],liveUp=false,talkUp=false,evS='',evInk=[],evC=0,evDone=false,evN0=0,evHold=null,evTold='',evWait=0;
+let live=new Map,talks=[],liveUp=false,talkUp=false,evS='',evInk=[],evC=0,evTold='',evEnd='';
 const evO=()=>{const h=[...live].find(([k,r])=>k.startsWith('here_')&&k!=='here_'+me&&!r.d.off&&performance.now()-r.t<50000);return h?h[0].slice(5):null};
 const evMate=()=>evO()||other(),evNm=()=>names[evMate()]||'Your other half',evLow=()=>names[evMate()]||'your other half';
 const lv=id=>live.get(id)?.d,lvNew=(id,ms)=>{const r=live.get(id);return!!r&&performance.now()-r.t<ms};
@@ -1665,39 +1888,38 @@ function put(id,v){if(!db||!me||ro)return;const q=lvQ.get(id);if(q){q.next=v;ret
 const slice2=(m,dim)=>`<svg viewBox="0 0 400 400" aria-hidden="true" class="${m?'b':'a'}"><g class="${dim?'dim':''}"${m?' transform="translate(400 0) scale(-1 1)"':''}><use href="#${m?'sR':'sL'}"/></g></svg>`;
 const evWhole=(a,b)=>`<svg viewBox="0 0 400 400" aria-hidden="true">${a?'<use href="#sL"/>':''}${b?'<g transform="translate(400 0) scale(-1 1)"><use href="#sR"/></g>':''}</svg>`;
 function beat(){if(!liveUp)return;put('here_'+me,{off:document.hidden})}
-setInterval(()=>{if(!document.hidden)beat();drawEve()},20000);document.addEventListener('visibilitychange',()=>{beat();if(document.hidden)letGo()});
+setInterval(()=>{if(!document.hidden)beat();drawEve()},20000);document.addEventListener('visibilitychange',()=>{beat()});
 function setLive(q){const now=performance.now(),m=new Map;q.docs.forEach(d=>{const v=d.data(),s=JSON.stringify(v),o=live.get(d.id);m.set(d.id,o&&o.s===s?o:{d:v,s,t:liveUp?now:now-Math.max(0,Date.now()-(v.at||0))})});live=m;
   if(!liveUp&&!q.metadata.fromCache){liveUp=true;beat()}drawEve()}
 function drawEve(){const o=evO();$('duo').classList.toggle('near',!!o);
   $('tabs').children[1].classList.toggle('here',!!o);
   if(o&&!evWas&&tab!=='together'&&!document.querySelector('dialog[open]')&&!document.documentElement.classList.contains('locked'))setTimeout(()=>{if(evO()&&tab!=='together'&&!document.querySelector('dialog[open]'))toast(evNm()+' is here too','Go together',()=>go('together'))},700);evWas=o;
   {const a=names[me],b=names[evMate()],L=a&&b?[a,'& '+b]:['The two','of us'];setHtml($('usN'),L.map(x=>`<span>${esc(x)}</span>`).join(''));fitN()}
+  const g=lv('go');if(o&&g&&ACT[g.k]&&g.by!==me&&g.id!==evTold&&lvNew('go',20000)){evTold=g.id;if(tab==='together'||$('dEve').open)evGo(g.k);else toast(`${evNm()} started ${ACT[g.k][0]}`,'Join',()=>{go('together');evGo(g.k)})}
   if(evOn())evDraw()}
 // The two names always stay clear of the picture: the longest one decides how big the letters are.
 let nCtx;function fitN(){const S=[...$('usN').children].map(x=>x.textContent);if(!S.length)return;nCtx=nCtx||document.createElement('canvas').getContext('2d');nCtx.font='500 100px "Inter Tight",system-ui,sans-serif';const wide=Math.max(...S.map(s=>nCtx.measureText(s).width-s.length*5+4)),W=Math.min(innerWidth,520)-40,pic=Math.min(innerWidth*.4,168);$('usN').style.fontSize=Math.max(28,Math.min(80,(W-pic+4-16)/wide*100)).toFixed(1)+'px'}
 addEventListener('resize',fitN);document.fonts?.ready.then(fitN);
-const evOn=()=>evS==='choose'?tab==='together':!!evS&&$('dEve').open;
+const act=()=>evS==='play'?evG:evS==='talk'?'talk':'',evOn=()=>evS==='choose'?tab==='together':!!evS&&$('dEve').open;
 // The four pages. Choosing what to do lives on the page Together, and what you do opens over the whole screen.
 let tab='today',evWas=null;
 function go(t){if(t===tab&&t!=='together'){scrollTo({top:0,behavior:'smooth'});return}const was=tab;tab=t;for(const[k,i]of[['today','pgToday'],['together','pgTogether'],['list','pgList'],['us','pgUs']])$(i).hidden=k!==t;
   $('tabs').querySelectorAll('button').forEach(b=>b.dataset.tab===t?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));$('toast').hidden=true;scrollTo(0,0);
-  if(t==='together')evGo('choose');else if(was==='together'){evS='';put('pick_'+me,{v:''})}strip()}
+  if(t==='together')evGo('choose');else if(was==='together')evS='';strip()}
 $('tabs').onclick=e=>{const b=e.target.closest('[data-tab]');if(b)go(b.dataset.tab)};
 let nightOn=false;try{nightOn=localStorage.getItem('look')==='night'}catch{}
 const setLook=()=>{document.documentElement.classList.toggle('night',nightOn);$('look').setAttribute('aria-pressed',nightOn);strip()};$('look').onclick=()=>{nightOn=!nightOn;try{localStorage.setItem('look',nightOn?'night':'day')}catch{}setLook()};
 // The picture of the two of you. Either of you can change it.
 let usP=null;const drawUs=()=>{const ok=okId(usP?.id);$('usImg').className=ok?'':'no';setHtml($('usImg'),ok?`<img src="${photoUrl(usP.id)}" alt="The two of you">`:evWhole(1,1))};
 $('usFile').onchange=async()=>{const f=$('usFile').files[0];$('usFile').value='';if(!f||busy||!assets)return;busy=true;$('usPic').classList.add('up');try{const old=usP?.id,{id}=await assets.upload(await shrink(f));if(await save(()=>db.doc('us/photo').set({id,by:me,at:Date.now()}))){if(okId(old))assets.delete(old).catch(()=>{});toast('That is you two')}}catch{toast('That photo did not upload. Try another one.')}$('usPic').classList.remove('up');busy=false};
-function evGo(s){letGo();evS=s;evDone=false;evWait=performance.now();
-  if(s==='choose')put('pick_'+me,{v:''});if(s!=='play'&&lv('pl_'+me)?.g)put('pl_'+me,{g:''});
-  if(s==='night')evN0=lv('night')?.at||0;
-  if(s==='play'){evG='';evGt=lv('game')?.id||'';if(evO()&&lvNew('game',12e4)&&lv('game')?.g&&lv('pl_'+evO())?.g===lv('game').g&&lvNew('pl_'+evO(),12e4)){evG=lv('game').g}}
-  if(s==='choose'){if($('dEve').open){$('dEve').close();return}}else if(!$('dEve').open)open('dEve');
-  if(s==='talk'||s==='play'&&evG)evStart();
-  $('dEve').scrollTop=0;evDraw()}
-// Only one phone starts a round, otherwise you would each see a different one. The other waits a moment, and steps in if nothing comes.
+// What you can do together. Whoever taps starts it on both phones.
+const ACT={talk:['Talk','300 questions. Light, silly, deep or what if.'],who:['Who of us?','Point at each other and see if you agree.'],that:['This or that','Two choices, one tap. Do you pick the same?'],desc:['Say it without saying it','Describe a word out loud, the other one guesses.'],race:['Go and get it','Find something at home. The first one back wins.'],same:['Same thought','You both type one thing. Is it the same?'],story:['One story, two writers','A line each, and you only see the last one.'],draw:['Draw and guess','One draws, the other sees every line appear.']};
+function evGo(k,init){calm();if(k==='choose'){evS='choose';evG='';if(lv('pl_'+me)?.g)put('pl_'+me,{g:''});if($('dEve').open){$('dEve').close();return}evDraw();return}
+  evS=k==='talk'?'talk':'play';evG=k==='talk'?'':k;evInk=[];if(!$('dEve').open)open('dEve');evStart(k,init);$('dEve').scrollTop=0;evDraw()}
+function startAct(k){const o=evO();if(!o){toast(`Ask ${evLow()} to join first`);return}if(lvNew('pl_'+o,12e4)&&lv('pl_'+o)?.g===k){evGo(k);return}const id=evId();evTold=id;put('go',{id,by:me,k});evGo(k,true)}
+// The one who starts makes the first round. The other waits for it, and only steps in when nothing comes.
 const curTalk=()=>{const l=lv('talk');return l&&lvNew('talk',36e5)?talks.find(t=>t.id===l.id):null},curDraw=()=>lvNew('draw',18e5)?lv('draw'):null;
-function evStart(){const go=()=>{if(evS==='talk'&&!curTalk())newTalk(lv('talk')?.deck||'Light');if(evS==='play'&&evG==='draw'&&!curDraw())newDraw(true);if(evS==='play'&&(evG==='same'||evG==='who')&&!curG())putG(evG,lv('g_'+evG),false,true)};if(!evO()||me<evO())go();else setTimeout(go,3000)}
+function evStart(k,init){const run=()=>{if(act()!==k)return;if(k==='talk'){const t=curTalk();if(!t||init&&Object.keys(t.a||{}).length>1)newTalk(lv('talk')?.deck||'Light')}else if(k==='draw'){if(init||!curDraw())newDraw(true)}else if(init||!curG())newG(k)};if(init)run();else setTimeout(run,3000)}
 async function newTalk(deck){const last=curTalk(),when=new Map,id=evId();[...talks].sort((a,b)=>a.at-b.at).forEach(t=>when.set(t.q,t.at));
   const mineQ=ownq.filter(x=>x.q&&!when.has(x.q)).map(x=>[x.q,'What is your own answer?',x.by]),list=[...all.filter(w=>!w.stuck).map(w=>[`One day you want to do this: \u201c${w.title}\u201d. What do you picture?`,'When could we do it?']),...all.filter(w=>w.stuck).map(w=>[`What do you remember best about \u201c${w.title}\u201d?`,'Would you do it again?'])].filter(x=>!when.has(x[0]));
   let L=DECKS[deck]||DECKS.Light;const left=L.filter(x=>!when.has(x[0]));if(left.length)L=left;else L=[...L].sort((a,b)=>when.get(a[0])-when.get(b[0])).slice(0,15);
@@ -1705,21 +1927,21 @@ async function newTalk(deck){const last=curTalk(),when=new Map,id=evId();[...tal
   const q=L[Math.random()*L.length|0];
   if(!await save(()=>db.doc('talks/'+id).set({day:today(),at:Date.now(),deck,q:q[0],more:q[1],from:q[2]||'',a:{}})))return;put('talk',{id,deck});
   if(last&&!Object.keys(last.a||{}).length)db.doc('talks/'+last.id).delete().catch(()=>{})}
-// The two card games share one engine: a card, two answers that open together, and an orange that grows when you match.
-const GAME={draw:['Draw and guess','One draws, the other sees every line appear and guesses.'],same:['Same thought','You both type one thing. Ten times the same makes a whole orange.'],who:['Who of us?','Point at each other and see if you agree.']},CARDS={same:SAME,who:WHOIS};
-const curG=()=>lvNew('g_'+evG,18e5)?lv('g_'+evG):null,startG=()=>evStart();
-function putG(k,g,hit,first,hand){const n=CARDS[k].length;let used=Array.isArray(g?.used)?g.used:[];if(used.length>=n)used=used.slice(-10);const left=[...Array(n).keys()].filter(i=>!used.includes(i)),i=left[Math.random()*left.length|0],sum=((g?.hits||0)>=10&&hand?0:g?.hits||0)+(hit?1:0);
-  put('g_'+k,{id:evId(),i,hits:!hand&&sum>=10?0:sum,n:(first?0:g?.n||0)+1,used:[...used,i]})}
-function newDraw(first){const o=evMate(),d=lv('draw'),by=first||!d||!o?me:d.by===me?o:me,a=[...DRAW.keys()].sort(()=>Math.random()-.5).slice(0,3);evInk=[];put('draw',{id:evId(),by,opts:a,w:-1,st:'pick'})}
-function evDraw(){const s=evS,D=$('dEve'),o=evO(),nm=esc(evNm()),low=esc(evLow());D.dataset.s=s;D.classList.toggle('dy',!isEve());strip();let h='';
-  const mine=lv('pick_'+me)?.v,his=o&&lvNew('pick_'+o,6e5)?lv('pick_'+o)?.v:'',goD=lv('go');
-  if(s==='choose'){
-    if(o&&mine&&mine===his){evGo(mine);return}
-    if(o&&goD&&lvNew('go',15000)&&goD.id!==evTold){evTold=goD.id;evGo(goD.v);return}
-    const T={talk:['Talk','One question on both phones. Light, silly or deep.'],play:['Play','Three small games. Pick a different one every time.'],night:[isEve()?'Goodnight':'See you soon','A small way to end the call, every time.']};
-    h=`<h2>${o?'You are both here':'A moment together'}</h2><p class="sm">${o?mine?his?`${nm} would rather do something else. Tap theirs, or wait and see.`:`Now ${low} picks. The same one starts it.`:his?`${nm} picked something. Tap the same one and it starts.`:'What do you feel like? You both tap one. Pick the same and it starts.':`For when you are on a call. ${nm} is not in the app right now.`}</p>${o?'':`<button class="evb" data-e="call">Ask ${low} to join</button>`}<div class="${o?'':'off'}" style="margin-top:14px">`+
-      Object.entries(T).map(([k,v])=>`<button class="evc ${mine===k||his===k?'on has':''}" data-pk="${k}" aria-pressed="${mine===k}"><b>${v[0]}</b><span>${v[1]}</span>${mine===k||his===k?evWhole(isLeft?mine===k:his===k,isLeft?his===k:mine===k):''}</button>`).join('')+'</div>'+
-      (o?'<button class="evl" data-e="any">Surprise us</button>':'');
+// The games share one engine: a card, a score that fills an orange, and an ending.
+const CARDS={same:SAME,who:WHOIS,that:THAT,desc:DESC,race:FIND,story:STORY},AGREE=['same','who','that'];
+const curG=()=>lvNew('g_'+evG,18e5)?lv('g_'+evG):null;
+const pickI=(k,g)=>{const n=CARDS[k].length;let used=Array.isArray(g?.used)?g.used:[];if(used.length>=n)used=used.slice(-10);const left=[...Array(n).keys()].filter(i=>!used.includes(i)),i=left[Math.random()*left.length|0];return{i,used:[...used,i]}};
+function newG(k){const g=lv('g_'+k);put('g_'+k,{id:evId(),...pickI(k,g),hits:0,n:1,st:'run',best:g?.best||0,by:me,t0:Date.now(),w:{},won:'',lines:[]})}
+// Next card. The tenth one that you have right ends the game.
+function nextG(k,g,hit){const hits=(g.hits||0)+(hit?1:0),o=evMate(),swap=k==='desc'&&o?g.by===me?o:me:g.by;if(hits>=10){const ms=Date.now()-g.t0;put('g_'+k,{...g,id:evId(),hits:10,st:'end',ms,rec:!!g.best&&ms<g.best,best:g.best?Math.min(g.best,ms):ms});return}put('g_'+k,{...g,id:evId(),...pickI(k,g),hits,n:(g.n||1)+1,by:swap,won:''})}
+function newDraw(first){const o=evMate(),d=lv('draw'),by=first||!d||!o?me:d.by===me?o:me,a=[...DRAW.keys()].sort(()=>Math.random()-.5).slice(0,3);evInk=[];put('draw',{id:evId(),by,opts:a,w:-1,st:'pick',hits:first?0:d?.hits||0,n:first?1:(d?.n||0)+1})}
+const score=n=>`<div class="evs">${slices(Math.min(10,n))}<span>${n>=10?'A whole orange!':`${n} of 10`}</span></div>`;
+const calm=()=>{cRun++;$('conf').style.display='none'};
+const party=id=>{if(evEnd!==id){evEnd=id;setTimeout(confetti,250)}};
+const ending=(t,x,pic=true)=>`<div class="eve">${pic?evWhole(1,1):''}<h2>${t}</h2><p>${x}</p></div><div class="bt"><button class="evb" data-e="again">Play again</button><button class="evl" data-e="other" style="display:block;margin-inline:auto">Something else</button></div>`;
+function evDraw(){const s=evS,k=act(),D=$('dEve'),o=evO(),nm=esc(evNm()),low=esc(evLow());D.dataset.s=s;strip();let h='';
+  if(s==='choose'){const his=o&&lvNew('pl_'+o,12e4)?lv('pl_'+o)?.g||'':'',row=([k,v])=>`<button class="ur ${his===k?'on':''}" data-act="${k}"><b>${v[0]}</b><span>${his===k?`${nm} is in here. Tap to join`:v[1]}</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8.500 7H17v8.500"/></svg></button>`,E=Object.entries(ACT);
+    h=`<h2>${o?'You are both here':'A moment together'}</h2><p class="sm">${o?'Tap something and it opens on both your phones.':`Nice for when you are on a call. ${nm} is not in the app right now.`}</p>${o?'':`<button class="evb" data-e="call">Ask ${low} to join</button>`}<div class="evq ${o?'':'off'}">${row(E[0])}</div><h3 class="evh">Games</h3><div class="evq ${o?'':'off'}">${E.slice(1).map(row).join('')}</div>`+(o?'<button class="evl" data-e="any">Surprise us</button>':'');
     const old=talks.filter(t=>Object.keys(t.a||{}).length>1&&Object.values(t.a).some(x=>x.t)).slice(0,40);
     if(old.length)h+=`<details class="evo"><summary>What you said before</summary><dl>${old.map(t=>`<dt>${esc(t.q)}</dt>`+Object.entries(t.a).filter(x=>x[1].t).map(([i,x])=>`<dd><b>${esc(i===me?'You':Who(i))}</b> ${esc(x.t)}</dd>`).join('')).join('')}</dl></details>`}
   if(s==='talk'){const t=curTalk(),a=t?.a||{},hi=Object.keys(a).find(i=>i!==me),A=a[me],B=hi&&a[hi],deck=t?.deck||'Light';
@@ -1730,38 +1952,38 @@ function evDraw(){const s=evS,D=$('dEve'),o=evO(),nm=esc(evNm()),low=esc(evLow()
       else if(A)h+=`<div class="eva"><b>You</b>${esc(A.t||'Say it out loud')}</div><p class="sm" role="status">${o?`Waiting for ${low}. The answers open together.`:`${nm} is not in the app right now. Your answer stays here.`}</p><button class="evl" data-e="next">Another question</button>`;
       else h+=`<p class="sm" role="status">${B?`${nm} has answered`:'You both answer, then they open together'}</p><label for="evA">Your answer</label><textarea id="evA" rows="3" maxlength="400" placeholder="Write it, or just say it out loud"></textarea><button class="evb" data-e="ans">I am ready</button><div class="ev2"><button class="evl" data-e="next">Skip this one</button><button class="evl" data-e="own">Write one yourself</button></div>`;
       h+='</div>'}}
-  if(s==='play'){const gm=lv('game');if(gm?.id&&gm.id!==evGt&&o){evGt=gm.id;if(GAME[gm.g]&&gm.g!==evG){evG=gm.g;evStart();$('dEve').scrollTop=0}}
-    if((lv('pl_'+me)?.g||'')!==evG||!lvNew('pl_'+me,3e4))put('pl_'+me,{g:evG})}
-  if(s==='play'&&!evG){const at=o&&lvNew('pl_'+o,12e4)?lv('pl_'+o)?.g:'';h=`<h2>Which game?</h2><p class="sm">${at?`${nm} is playing ${GAME[at]?.[0]}.`:o?'Tap one and it opens on both phones.':`${nm} is not in the app right now.`}</p><div style="margin-top:14px">${Object.entries(GAME).map(([k,v])=>`<button class="evc ${at===k?'on':''}" data-g="${k}"><b>${v[0]}</b><span>${v[1]}</span></button>`).join('')}</div>`}
-  if(s==='play'&&(evG==='same'||evG==='who')){const g=curG(),ga=i=>i&&lv('ga_'+i)?.id===g?.id?lv('ga_'+i):null,A=g&&ga(me),B=g&&ga(o||other()),K=CARDS[evG];
-    if(!g)h='<h2>Shuffling the cards</h2>';
-    else{const both=A&&B,hit=both&&(evG==='who'?A.t===B.t:!!plain(A.t)&&plain(A.t)===plain(B.t)),ten=g.hits+(hit?1:0)>=10,mineT=i=>i===me?'Me':nm,hisT=i=>i===me?'You':nm;
-      h=`<div class="evs">${slices(Math.min(10,g.hits+(hit?1:0)))}<span>${ten?'A whole orange!':`${g.hits+(hit?1:0)} of 10`}</span></div><h2>${evG==='who'?'Who of us '+esc(K[g.i])+'?':esc(K[g.i])}</h2><div class="bt">`;
-      if(both)h+=`${hit?`<p class="evw">${evG==='who'?'You agree!':'The same thought!'}</p>`:''}<div class="eva"><b>You</b>${esc(evG==='who'?mineT(A.t):A.t)}</div><div class="eva o"><b>${nm}</b>${esc(evG==='who'?hisT(B.t):B.t)}</div>${!hit&&evG==='same'?'<button class="evl" data-gn="hand" style="display:block;margin-inline:auto">That counts as the same</button>':''}<button class="evb" data-gn="${hit?'hit':'next'}">${ten?'Start a new orange':'Next card'}</button>`;
-      else if(A)h+=`<div class="eva"><b>You</b>${esc(evG==='who'?mineT(A.t):A.t)}</div><p class="sm" role="status">${o?`Waiting for ${low}`:`${nm} is not in the app right now`}</p>`;
-      else h+=`<p class="sm" role="status">${B?`${nm} has answered`:evG==='who'?'You both choose, then it opens':'What does '+low+' type right now?'}</p>`+(evG==='who'?`<div class="evy"><button class="evb" data-wv="${esc(me)}">Me</button><button class="evb" data-wv="${esc(o||other()||'o')}">${nm}</button></div>`:`<form class="evg" id="evF2"><input id="evW2" maxlength="40" required autocomplete="off" aria-label="Your answer" placeholder="One thing"><button class="evb">Send</button></form>`)+'<button class="evl" data-gn="next" style="display:block;margin-inline:auto">Another card</button>';
-      h+='</div>'}}
+  if(evEnd&&curG()?.id!==evEnd&&curDraw()?.id!==evEnd){evEnd='';calm()}
+  if(k&&((lv('pl_'+me)?.g||'')!==k||!lvNew('pl_'+me,3e4)))put('pl_'+me,{g:k});
+  const g=s==='play'&&k!=='draw'?curG():null,oid=o||other(),nmU=i=>i===me?names[me]||'You':nm;
+  if(s==='play'&&k!=='draw'&&!g)h='<h2>Shuffling the cards</h2>';
+  else if(g?.st==='end'){party(g.id);
+    if(k==='race')h=ending(`${esc(nmU(g.won))} wins!`,`${esc(nmU(me))} ${g.w?.[me]||0}, ${nm} ${g.w?.[oid]||0}. Well run, both of you.`);
+    else if(k==='story')h=`<h2>Your story</h2><p class="sm">Read it out loud to each other.</p><div class="evy2"><p>${esc(STORY[g.i])}</p>${(g.lines||[]).map(l=>`<p class="${l.by===me?'':'o'}">${esc(l.t)}</p>`).join('')}</div><div class="bt"><button class="evb" data-e="again">Write another one</button><button class="evl" data-e="other" style="display:block;margin-inline:auto">Something else</button></div>`;
+    else{const m=Math.floor((g.ms||0)/6e4),sec=Math.round((g.ms||0)/1000)%60;h=ending('Congratulations!',k==='desc'?`You made a whole orange: ten words in ${m?`${m} ${m===1?'minute':'minutes'} and `:''}${sec} seconds.${g.rec?' Your fastest one so far!':''}`:`You made a whole orange. Ten times the same, in ${g.n} cards.`)}}
+  else if(AGREE.includes(k)&&g){const ga=i=>i&&lv('ga_'+i)?.id===g.id?lv('ga_'+i):null,A=ga(me),B=ga(oid),c=CARDS[k][g.i],both=A&&B,hit=both&&(k==='same'?!!plain(A.t)&&plain(A.t)===plain(B.t):A.t===B.t),now=g.hits+(hit?1:0),mineT=x=>esc(k==='who'?x.t===me?'Me':evNm():k==='that'?c[+x.t]||'':x.t),hisT=x=>esc(k==='who'?x.t===me?'You':evNm():k==='that'?c[+x.t]||'':x.t);
+    h=score(now)+`<h2>${k==='who'?'Who of us '+esc(c)+'?':k==='that'?esc(c[0]+' or '+c[1][0].toLowerCase()+c[1].slice(1))+'?':esc(c)}</h2><div class="bt">`;
+    if(both)h+=`<p class="evw">${hit?k==='who'?'You agree!':k==='that'?'You picked the same!':'The same thought!':k==='same'?'Not the same':'You do not agree. Explain yourselves!'}</p><div class="eva"><b>You</b>${mineT(A)}</div><div class="eva o"><b>${nm}</b>${hisT(B)}</div>${!hit&&k==='same'?'<button class="evl" data-gn="hit" style="display:block;margin-inline:auto">That counts as the same</button>':''}<button class="evb" data-gn="${hit?'hit':'next'}">${now>=10?'You did it!':'Next card'}</button>`;
+    else if(A)h+=`<div class="eva"><b>You</b>${mineT(A)}</div><p class="sm" role="status">${o?`Waiting for ${low}`:`${nm} is not in the app right now`}</p>`;
+    else h+=`<p class="sm" role="status">${B?`${nm} has answered`:k==='same'?'What does '+low+' type right now?':'You both choose, then it opens'}</p>`+(k==='who'?`<div class="evy"><button class="evb" data-wv="${esc(me)}">Me</button><button class="evb" data-wv="${esc(oid||'o')}">${nm}</button></div>`:k==='that'?`<div class="evy t"><button class="evb" data-wv="0">${esc(c[0])}</button><button class="evb l" data-wv="1">${esc(c[1])}</button></div>`:`<form class="evg" id="evF2"><input id="evW2" maxlength="40" required autocomplete="off" aria-label="Your answer" placeholder="One thing"><button class="evb">Send</button></form>`)+'<button class="evl" data-gn="next" style="display:block;margin-inline:auto">Another card</button>';
+    h+='</div>'}
+  else if(k==='desc'&&g){const c=DESC[g.i],my=g.by===me;h=score(g.hits)+(my?`<p class="sm" style="margin:0 0 8px">Explain this to ${low}, without saying it</p><h2>${esc(c[0])}</h2><p class="sm">${esc(c[1])}, ${esc(c[2])}. Those are not allowed either.</p><div class="bt"><button class="evb" data-gn="hit" style="min-height:92px;font-size:24px">${nm} got it!</button><button class="evl" data-gn="next" style="display:block;margin-inline:auto">Skip this word</button></div>`:`<h2>Listen to ${low}</h2><p class="sm">Say every guess out loud. English, Spanish and Dutch all count. After this one it is your turn to explain.</p>`)}
+  else if(k==='race'&&g){const W=g.w||{};h=`<div class="evr"><span>${esc(nmU(me))}<b>${W[me]||0}</b></span><span>${nm}<b>${W[oid]||0}</b></span></div><p class="sm" style="margin:0 0 8px">${g.won?'First to five wins':'Go and get'}</p><h2>${g.won?`${esc(nmU(g.won))} ${g.won===me&&!names[me]?'were':'was'} first!`:esc(FIND[g.i][0].toLowerCase()+FIND[g.i].slice(1))}</h2><div class="bt">${g.won?'<p class="sm" style="margin:0 0 6px">Show each other what you found.</p><button class="evb" data-e="rnext">Next one</button>':'<button class="evb" data-e="have" style="min-height:120px;border-radius:36px;font-size:28px">I have it!</button><button class="evl" data-gn="next" style="display:block;margin-inline:auto">Nobody has this one</button>'}</div>`}
+  else if(k==='story'&&g){const L=g.lines||[],my=g.by===me,last=L.at(-1)?.t||STORY[g.i];h=`<p class="sm" style="margin:0 0 12px">Line ${L.length+1} of 8</p>`+(my?`<h2 class="q">${esc(last)}</h2><form id="evF3" class="bt"><label for="evW3">${L.length===7?'Write the ending':'And then?'}</label><textarea id="evW3" rows="3" maxlength="180" required placeholder="${L.length?`You only see the last line`:'You start'}"></textarea><button class="evb">Pass it to ${low}</button></form>`:`<h2>${nm} is writing</h2><p class="sm">No peeking. You will only see the last line.</p>`)}
   if(s==='play'&&evG==='draw'){const d=curDraw(),w=d&&DRAW[d.w];
     if(!d)h='<h2>Getting the pencils</h2>';
-    else if(d.st==='pick')h=d.by===me?`<h2>Pick what you draw</h2><p class="sm">${nm} cannot see this.</p><div style="margin-top:14px">${(d.opts||[]).filter(i=>DRAW[i]).map(i=>`<button class="evc" data-wd="${i}"><b>${esc(DRAW[i][0])}</b><span>${esc(DRAW[i][1])}, ${esc(DRAW[i][2])}</span></button>`).join('')}</div>`:`<h2>${nm} is picking a word</h2><p class="sm">You guess. In English, Spanish or Dutch, all three count.</p>`;
-    else{const won=d.st!=='draw',dr=d.by===me;h=`<h2 style="font-size:32px">${won?d.st==='won'?dr?`${nm} got it!`:'You got it!':'Here is what it was':dr?`Draw: ${esc(w?.[0])}`:'What is it?'}</h2>${won&&w?`<p class="sm">${esc(w[0])}, ${esc(w[1])}, ${esc(w[2])}</p>`:''}<svg id="evP" class="${dr&&!won?'me':''}" viewBox="0 0 340 340" role="img" aria-label="The drawing" data-id="${esc(d.id)}"><g id="evI" fill="none" stroke-linecap="round" stroke-linejoin="round"></g></svg>`+
+    else if(d.st==='won'&&d.hits>=10){party(d.id);h=ending('Congratulations!',`You made a whole orange. Ten drawings guessed, in ${d.n} rounds.`)}
+    else if(d.st==='pick')h=score(d.hits||0)+(d.by===me?`<h2>Pick what you draw</h2><p class="sm">${nm} cannot see this.</p><div style="margin-top:14px">${(d.opts||[]).filter(i=>DRAW[i]).map(i=>`<button class="evc" data-wd="${i}"><b>${esc(DRAW[i][0])}</b><span>${esc(DRAW[i][1])}, ${esc(DRAW[i][2])}</span></button>`).join('')}</div>`:`<h2>${nm} is picking a word</h2><p class="sm">You guess. In English, Spanish or Dutch, all three count.</p>`);
+    else{const won=d.st!=='draw',dr=d.by===me;h=`${won?score(d.hits||0):''}<h2 style="font-size:32px">${won?d.st==='won'?dr?`${nm} got it!`:'You got it!':'Here is what it was':dr?`Draw: ${esc(w?.[0])}`:'What is it?'}</h2>${won&&w?`<p class="sm">${esc(w[0])}, ${esc(w[1])}, ${esc(w[2])}</p>`:''}<svg id="evP" class="${dr&&!won?'me':''}" viewBox="0 0 340 340" role="img" aria-label="The drawing" data-id="${esc(d.id)}"><g id="evI" fill="none" stroke-linecap="round" stroke-linejoin="round"></g></svg>`+
       (won?'<button class="evb" data-e="round">Swap and play again</button>':dr?`<div class="evp">${INK.slice(0,6).map((c,i)=>`<button data-ec="${i}" aria-label="Colour ${i+1}" aria-pressed="${i===evC}"><i style="background:${c}"></i></button>`).join('')}</div><div id="evG" role="status"></div><div style="display:flex;justify-content:center;gap:26px"><button class="evl" data-e="undo">Undo</button><button class="evl" data-e="clear">Start over</button><button class="evl" data-e="skip">Other word</button></div>`
       :`<div id="evG"></div><form class="evg" id="evF"><input id="evW" maxlength="40" required autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="Your guess" placeholder="Your guess"><button class="evb">Guess</button></form><button class="evl" data-e="tell">Tell me</button>`)}}
-  if(s==='night'){const nt=lv('night');if(nt?.at&&nt.at!==evN0)evDone=true;const on=evHold,ho=o&&lvNew('hold_'+o,12000)&&lv('hold_'+o)?.on===true;
-    if(on&&ho&&!evDone){evDone=true;put('night',{day:today()});letGo()}
-    const n=tripNow();
-    h=`<h2>${evDone?isEve()?'Sleep well, you two':'Talk to you later!':isEve()?'Say goodnight together':'See you soon, my other half'}</h2><div class="evn ${evDone?'on':''}">${slice2(false,!evDone&&!(isLeft?on:ho))}${slice2(true,!evDone&&!(isLeft?ho:on))}</div><p style="font-size:20px;text-wrap:balance;min-height:56px;margin:0" role="status">${evDone?n?.n>0?`In ${n.n} ${n.n===1?'day':'days'} you ${isEve()?'say it':'say hello'} in person`:isEve()?'Until tomorrow':'Until next time':!o?`${nm} is not here right now`:ho?`${nm} is already holding on`:on?`Now ${low}`:'You both keep a thumb on the button'}</p><div class="bt">${evDone?`<button class="evb l" data-e="bye">${isEve()?'Goodnight':'See you soon'}</button>`:o?`<button id="evH" class="${on?'dn':''}">Hold your thumb here</button>`:`<button class="evb l" data-e="gn">${isEve()?`Leave ${low} a goodnight`:`Tell ${low}: see you soon`}</button>`}</div>`}
-  const B=$(s==='choose'?'evHome':'evB'),keep=['evA','evW','evW2'].map(i=>[i,$(i)?.value,document.activeElement?.id===i]),qk=s+evG+(curTalk()?.id||'')+(curDraw()?.id||'')+(curG()?.id||'');
-  // The button that is being held stays in place, so the thumb never loses it.
-  if(s==='night'&&evHold&&$('evH')&&!evDone){const t=document.createElement('div');t.innerHTML=h;setHtml(B.querySelector('.evn'),t.querySelector('.evn').innerHTML);B.querySelector('[role=status]').textContent=t.querySelector('[role=status]').textContent;$('evH').classList.add('dn');return}
+  const B=$(s==='choose'?'evHome':'evB'),keep=['evA','evW','evW2','evW3'].map(i=>[i,$(i)?.value,document.activeElement?.id===i]),qk=s+evG+(curTalk()?.id||'')+(curDraw()?.id||'')+(curG()?.id||'')+(curG()?.lines?.length||0);
   if(B._h!==h){const same=B._k===qk;setHtml(B,h);B._k=qk;if(same)keep.forEach(([i,v,f])=>{if($(i)&&v)$(i).value=v;if(f)$(i)?.focus({preventScroll:true})})}
+  if($('evF3'))$('evF3').onsubmit=e=>{e.preventDefault();const g=curG(),v=$('evW3').value.trim(),o=evMate();if(!g||!v||g.by!==me)return;const lines=[...(g.lines||[]),{by:me,t:v}];$('evW3').value='';put('g_story',{...g,lines,by:o||me,st:lines.length>=8?'end':'run',...(lines.length>=8?{id:evId()}:{})})};
   if($('evF2'))$('evF2').onsubmit=e=>{e.preventDefault();const g=curG(),v=$('evW2').value.trim();if(g&&v)put('ga_'+me,{id:g.id,t:v})};
   if(s==='play'&&evG==='draw'){const d=curDraw(),dr=d?.by===me,ik=lv('ink');if($('evI')){if(dr&&d.st==='draw'){if(!evInk.length&&ik?.id===d.id&&!B._w){evInk=ik.ink?.slice()||[];evShow()}evPad()}else setHtml($('evI'),ik?.id===d.id?strokes(ik):'')}
     if($('evG'))setHtml($('evG'),lv('guess')?.id===d.id?(lv('guess').list||[]).slice(-6).map(g=>`<span>${esc(g)}</span>`).join(''):'')}
-  if($('evF'))$('evF').onsubmit=e=>{e.preventDefault();const d=curDraw(),v=$('evW').value.trim();if(!v||!d)return;const g=lv('guess'),L=[...(g?.id===d.id?g.list||[]:[]),v];$('evW').value='';put('guess',{id:d.id,list:L.slice(-20)});if(DRAW[d.w]?.some(x=>plain(x)===plain(v)))put('draw',{...d,st:'won'})};
-  const H=$('evH');if(H){H.onpointerdown=e=>{e.preventDefault();H.setPointerCapture?.(e.pointerId);if(evHold)return;put('hold_'+me,{on:true});evHold=setInterval(()=>put('hold_'+me,{on:true}),5000);H.classList.add('dn');evDraw()};H.onpointerup=H.onpointercancel=letGo;H.oncontextmenu=e=>e.preventDefault();
-    H.onkeydown=e=>{if((e.key===' '||e.key==='Enter')&&!e.repeat&&!evHold){e.preventDefault();put('hold_'+me,{on:true});evHold=setInterval(()=>put('hold_'+me,{on:true}),5000);evDraw()}};H.onkeyup=letGo}}
-function letGo(){if(!evHold)return;clearInterval(evHold);evHold=null;put('hold_'+me,{on:false});if(evS==='night'&&evOn())setTimeout(evDraw)}
+  if($('evF'))$('evF').onsubmit=e=>{e.preventDefault();const d=curDraw(),v=$('evW').value.trim();if(!v||!d)return;const g=lv('guess'),L=[...(g?.id===d.id?g.list||[]:[]),v];$('evW').value='';put('guess',{id:d.id,list:L.slice(-20)});if(DRAW[d.w]?.some(x=>plain(x)===plain(v)))put('draw',{...d,st:'won',hits:(d.hits||0)+1})};
+}
 const evShow=()=>{if($('evI')){$('evI')._h=null;$('evI').innerHTML=strokes({ink:evInk})}};
 let evT=0;const evSend=()=>{clearTimeout(evT);evT=setTimeout(()=>{const d=curDraw();if(d?.by===me)put('ink',{id:d.id,ink:evInk.map(k=>({...k}))})},180)};
 function evPad(){const P=$('evP');if(P._on)return;P._on=true;evShow();let k=null,l=null;const at=e=>{const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(P.getScreenCTM().inverse());return[p.x,p.y].map(n=>Math.max(0,Math.min(340,Math.round(n))))};
@@ -1769,27 +1991,28 @@ function evPad(){const P=$('evP');if(P._on)return;P._on=true;evShow();let k=null
   P.onpointermove=e=>{if(!k||!e.isPrimary)return;const a=at(e);if(Math.hypot(a[0]-l[0],a[1]-l[1])<3||k.p.length>6000)return;l=a;k.p+=' '+a;$('evI').lastElementChild?.setAttribute('points',k.p);if(!P._t){P._t=setTimeout(()=>{P._t=0;evSend()},120)}};
   P.onpointerup=P.onpointercancel=()=>{k=null;evSend()}}
 $('evB').onclick=$('evHome').onclick=async e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset,D=curDraw();
-  if(d.pk){if(!evO()){toast(`Ask ${evLow()} to join first`);return}put('pick_'+me,{v:lv('pick_'+me)?.v===d.pk?'':d.pk});return}
+  if(d.act){startAct(d.act);return}
   if(d.dk){if(busy)return;busy=true;await newTalk(d.dk);busy=false;return}
   if(d.wd&&D){evInk=[];put('ink',{id:D.id,ink:[]});put('draw',{...D,w:+d.wd,st:'draw'});return}
   if(d.ec){evC=+d.ec;$('evB').querySelectorAll('[data-ec]').forEach(x=>x.setAttribute('aria-pressed',+x.dataset.ec===evC));return}
   const a=d.e;
-  if(a==='any'){const id=evId(),v=Math.random()<.5?'talk':'play';put('go',{id,v})}
+  if(a==='any'){const K=Object.keys(ACT);startAct(K[Math.random()*K.length|0]);return}
   if(a==='call'){b.disabled=true;await save(()=>db.doc('live/call_'+me).set({at:Date.now()}));b.textContent='Asked!'}
-  if(a==='gn'){b.disabled=true;if(await save(()=>db.doc('live/gn_'+me).set({at:Date.now()})))b.textContent=isEve()?'Sent. Sleep well':'Sent'}
   if(a==='ans'){const t=curTalk();if(t&&!busy){busy=true;await save(()=>db.doc('talks/'+t.id).update({a:{[me]:{t:$('evA').value.trim()}}}));busy=false}}
   if(a==='next'&&!busy){busy=true;b.disabled=true;await newTalk(curTalk()?.deck||'Light');b.disabled=false;busy=false}
   if(a==='own'){$('owQ').value='';open('dOwn');return}
-  if(d.g){evG=d.g;const id=evId();evGt=id;put('game',{id,g:d.g});startG();evDraw();return}
-  if(d.gn){const g=lv('g_'+evG);if(g)putG(evG,g,d.gn!=='next',false,d.gn==='hand');return}
-  if(d.wv!=null){const g=lv('g_who');if(g)put('ga_'+me,{id:g.id,t:d.wv});return}
+  if(d.gn){const g=curG();if(g)nextG(evG,g,d.gn==='hit');return}
+  if(d.wv!=null){const g=curG();if(g)put('ga_'+me,{id:g.id,t:d.wv});return}
+  if(a==='have'){const g=curG();if(g&&!g.won)put('g_race',{...g,won:me,w:{...g.w,[me]:(g.w?.[me]||0)+1}});return}
+  if(a==='rnext'){const g=curG();if(!g)return;if(Object.values(g.w||{}).some(n=>n>=5)){const w=Object.entries(g.w).sort((x,y)=>y[1]-x[1])[0][0];put('g_race',{...g,id:evId(),st:'end',won:w})}else nextG('race',{...g,hits:0},false);return}
+  if(a==='again'){calm();if(evG==='draw')newDraw(true);else newG(evG);return}
+  if(a==='other'){$('dEve').close();return}
   if(a==='round')newDraw();
   if(a==='undo'){evInk.pop();evShow();evSend()}if(a==='clear'){evInk=[];evShow();evSend()}
   if(a==='skip'&&D){evInk=[];put('draw',{...D,id:evId(),st:'pick',opts:[...DRAW.keys()].sort(()=>Math.random()-.5).slice(0,3)})}
-  if(a==='tell'&&D)put('draw',{...D,st:'told'});
-  if(a==='bye'){$('dEve').close();go('today')}};
-$('evK').onclick=()=>{if(evS==='play'&&evG){evG='';evGt=lv('game')?.id||'';$('dEve').scrollTop=0;evDraw()}else evGo('choose')};
-$('fOwn').onsubmit=async e=>{e.preventDefault();const q=$('owQ').value.trim();if(!q||busy)return;busy=true;if(await save(()=>db.collection('ownq').add({q,by:me,at:Date.now()}))){$('dOwn').close();toast('It will pop up one of these days')}busy=false};$('evX').onclick=()=>$('dEve').close();$('dEve').addEventListener('close',()=>{letGo();evS=tab==='together'?'choose':'';strip();if(liveUp){put('pick_'+me,{v:''});if(lv('pl_'+me)?.g)put('pl_'+me,{g:''})}$('evB')._h=null;if(evOn())evDraw()});
+  if(a==='tell'&&D)put('draw',{...D,st:'told'});};
+$('evK').onclick=()=>$('dEve').close();
+$('fOwn').onsubmit=async e=>{e.preventDefault();const q=$('owQ').value.trim();if(!q||busy)return;busy=true;if(await save(()=>db.collection('ownq').add({q,by:me,at:Date.now()}))){$('dOwn').close();toast('It will pop up one of these days')}busy=false};$('evX').onclick=()=>$('dEve').close();$('dEve').addEventListener('close',()=>{evS=tab==='together'?'choose':'';evG='';strip();if(liveUp&&lv('pl_'+me)?.g)put('pl_'+me,{g:''});$('evB')._h=null;if(evOn())evDraw()});
 
 
 /* ---------- The next time you see each other ---------- */
@@ -1797,7 +2020,7 @@ function tripNow(){const L=[...extra.map(p=>({id:p.id,c:'places',name:p.name,day
   const inIt=L.find(x=>isDay(x.end)&&x.day<=t&&x.end>=t);if(inIt)return{...inIt,n:0};const x=L.filter(x=>x.day>=t).sort((a,b)=>a.day<b.day?-1:1)[0];return x?{...x,n:num(x.day)-num(t)}:null}
 const dayNm=d=>new Date(d+'T12:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}).replace(',','');
 // The strip behind the clock takes the colour of the page itself, so it follows the screen you are on.
-const strip=()=>{const s=$('dEve').open?{talk:'#c23f0e',night:isEve()?'#2b1030':'#ffbb82'}[evS]||'#ffe6ce':nightOn?tab==='today'?'#3a1540':'#2a1030':{today:'#ffbb82',together:'#ffe6ce',list:'#fbdfc0',us:'#ffbb82'}[tab];document.documentElement.style.background=document.body.style.background=s;const m=document.querySelector('meta[name=theme-color]');if(m)m.content=s};addEventListener('scroll',strip,{passive:true});
+const strip=()=>{const s=$('dEve').open?{talk:'#c23f0e'}[evS]||'#ffe6ce':nightOn?tab==='today'?'#3a1540':'#2a1030':{today:'#ffbb82',together:'#ffe6ce',list:'#fbdfc0',us:'#ffbb82'}[tab];document.documentElement.style.background=document.body.style.background=s;const m=document.querySelector('meta[name=theme-color]');if(m)m.content=s};addEventListener('scroll',strip,{passive:true});
 function drawTrip(){const x=tripNow(),T=$('trip');T.hidden=!ready||(!x&&ro);T.className=!x?'no':x.n<1?'w':'';
   setHtml(T,!x?'<span>When do you see each other again?</span><i>Pick a date</i>':x.n<1?`<b>${x.day===today()?'Today':'Together'}</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20C6 15.500 3.500 12.500 3.500 9A4.300 4.300 0 0 1 12 7.500 4.300 4.300 0 0 1 20.500 9C20.500 12.500 18 15.500 12 20Z"/></svg>`:`<b>${x.n}</b><span>${x.n===1?'day':'days'} until you see each other<small>${esc(x.name)}, ${esc(dayNm(x.day))}</small></span>`)}
 $('trip').onclick=()=>{const x=tripNow();$('tpN').value=x?.name||(isLeft?'Barcelona':'Amsterdam');$('tpD').value=x?.day||'';$('tpD').min=x&&x.day<today()?x.day:today();$('tpE').value=x?.end||'';$('tpEb').hidden=x?.c==='places';$('tpX').hidden=!x;$('dTrip').dataset.i=x?x.c+'/'+x.id:'';open('dTrip')};
@@ -1819,7 +2042,7 @@ $('daysB').onclick=()=>{const o=evMate();$('dyS').value=usD?.since||'';$('dyM').
 $('fDays').onsubmit=async e=>{e.preventDefault();if(busy)return;const o=evMate(),b={...(usD?.b||{})};for(const[id,i]of[[me,'dyM'],[o,'dyO']])if(id){if($(i).value)b[id]=$(i).value;else delete b[id]}busy=true;if(await save(()=>db.doc('us/days').set({since:$('dyS').value,b,by:me,at:Date.now()}))){$('dDays').close();toast('Saved')}busy=false};
 $('dyP').onclick=()=>{$('dDays').close();pTry=true;go('today');drawDays();toast('This is just a preview','Stop',()=>{pTry=false;drawDays()});setTimeout(()=>{pTry=false;drawDays()},20000)};
 $('sun').onclick=()=>{if(partyNow())confetti()};
-let cRun=0;function confetti(){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const C=$('conf'),x=C.getContext('2d'),w=innerWidth,hh=innerHeight,q=Math.min(2,devicePixelRatio||1),run=++cRun,col=['#b5382c','#fdf0d5','#f6b545','#66743f','#2f5d94','#f4731f'];C.style.display='block';C.width=w*q;C.height=hh*q;
+let cRun=0;function confetti(){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const C=$('conf');topMost().append(C);const x=C.getContext('2d'),w=innerWidth,hh=innerHeight,q=Math.min(2,devicePixelRatio||1),run=++cRun,col=['#b5382c','#fdf0d5','#f6b545','#66743f','#2f5d94','#f4731f'];C.style.display='block';C.width=w*q;C.height=hh*q;
   const P=[...Array(120)].map((_,i)=>({x:Math.random()*w,y:-20-Math.random()*hh*.7,v:hh*(.24+Math.random()*.2),s:7+Math.random()*7,a:Math.random()*6.300,t:(Math.random()-.5)*7,d:(Math.random()-.5)*50,c:col[i%6],o:i%6===5}));let t0=performance.now(),last=t0;
   const f=t=>{if(run!==cRun)return;const dt=Math.min(.05,(t-last)/1000);last=t;x.setTransform(q,0,0,q,0,0);x.clearRect(0,0,w,hh);let on=false;for(const p of P){p.y+=p.v*dt;p.x+=(p.d+Math.sin(t/420+p.a)*26)*dt;p.a+=p.t*dt;if(p.y>hh+20)continue;on=true;x.save();x.translate(p.x,p.y);x.rotate(p.a);x.fillStyle=p.c;if(p.o){x.beginPath();x.arc(0,0,p.s*.8,0,7);x.fill();x.fillStyle='#ffd9a8';x.beginPath();x.arc(0,0,p.s*.55,0,7);x.fill()}else{x.scale(1,Math.cos(t/260+p.a)*.7+.3);x.fillRect(-p.s/2,-p.s*.32,p.s,p.s*.64)}x.restore()}
     if(on&&t-t0<9000)requestAnimationFrame(f);else{x.clearRect(0,0,w,hh);C.style.display='none'}};requestAnimationFrame(f)}
