@@ -98,6 +98,10 @@
     let t, g = 'widgets', tag = c, wait = 0;
     if (c === 'mood') { if (d.note && d.note !== old?.note) { t = 'left you a little note.'; g = 'notes'; wait = 5; } }
     else if (c === 'love') { if (!old) { t = 'is thinking of you.'; g = 'notes'; } }
+    else if (c === 'live') {
+      if (id.startsWith('call_')) { t = 'would love an evening with you. Are you there?'; g = 'notes'; tag = 'call'; wait = 2; }
+      else if (id.startsWith('gn_')) { t = 'says goodnight. Sleep well!'; g = 'notes'; tag = 'gn'; wait = 10; }
+    }
     else if (c === 'quiz') { if (!old) { t = has('quiz', theirs) ? 'answered today\u2019s question too. Come and compare!' : 'answered today\u2019s question. Your turn?'; g = 'daily'; } }
     else if (c === 'evening') { if (!old) { t = has('evening', theirs) ? 'finished the word quiz too. Who did better?' : 'finished the word quiz. Your turn?'; g = 'daily'; } }
     else if (c === 'games') {
@@ -116,7 +120,7 @@
       else if (d.w === 'whoq' && patch?.a) t = 'answered you in Who am I?';
     }
     if (!t || !other() || Date.now() - (sentAt[tag + t] || 0) < wait * 60000) return;
-    sentAt[tag + t] = Date.now(); helper({ do: 'send', text: t, group: g, tag }).catch(() => {});
+    sentAt[tag + t] = Date.now(); helper({ do: 'send', text: t, group: g, tag }).then(r => lastOne(r.sent ? 'arrived' : r.phones ? 'refused' : 'none'), e => lastOne(why(e)));
   }
   // The small sender in Supabase. "keepalive" lets it finish when the app is closed right after.
   async function helper(body) {
@@ -126,6 +130,20 @@
     if (!r || !r.ok || j.error) throw { status: r?.status || 0, ...j };
     return j;
   }
+  // Tells you in the app whether your last notification reached the other phone.
+  const lastOne = v => { if (v) keep('nfLast', JSON.stringify([v, Date.now()])); let x; try { x = JSON.parse(keep('nfLast')); } catch { /* nothing sent yet */ } if (!x) return; const n = other()?.name || 'your other half', at = new Date(x[1]).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
+    $('nfLast').textContent = 'Your last one, at ' + at + ': ' + (x[0] === 'arrived' ? 'sent to the phone of ' + n + '.' : x[0] === 'none' ? n + ' has notifications off, or has not turned them on yet.' : x[0] === 'refused' ? 'the phone company refused it.' : x[0]); };
+  // A phone can keep an old version of the app for days. This looks for a newer one and opens it when you are not busy.
+  const V = 4; let looked = 0;
+  async function newer() {
+    if (document.hidden || Date.now() - looked < 300000) return; looked = Date.now();
+    try {
+      const n = +((await (await fetch('sw.js?t=' + Date.now(), { cache: 'no-store' })).text()).match(/version (\d+)/)?.[1] || 0), busy = document.querySelector('dialog[open]') || [...document.querySelectorAll('input:not([type=checkbox]):not([type=range]),textarea')].some(x => x.value && x.offsetParent);
+      if (!(n > V)) return; if (busy) { looked = Date.now() - 240000; return; }
+      if (Date.now() - (+keep('nfTry') || 0) < 600000) return; keep('nfTry', String(Date.now())); location.replace(location.pathname + '?v=' + n);
+    } catch { /* no internet */ }
+  }
+  document.addEventListener('visibilitychange', newer); setInterval(newer, 60000); setTimeout(newer, 4000);
   const can = 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window;
   const keep = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); v === null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch { return null; } };
   const groups = [...document.querySelectorAll('#nf [data-g]')], offs = () => groups.filter(x => !x.checked).map(x => x.dataset.g);
@@ -150,7 +168,7 @@
   async function forget() { const s = phone; phone = null; keep('nfPhone', null); if (s) { await helper({ do: 'off', endpoint: s.endpoint }).catch(() => {}); await s.unsubscribe().catch(() => {}); } }
   async function bootNf() {
     try { const o = JSON.parse(keep('nfOff') || '[]'); groups.forEach(x => { x.checked = !o.includes(x.dataset.g); }); } catch { /* all on */ }
-    drawNf(); if (!can) return;
+    drawNf(); lastOne(); if (!can) return;
     try {
       const reg = await navigator.serviceWorker.register('sw.js'); const s = await reg.pushManager.getSubscription();
       if (s && keep('nfPhone') === me.id && Notification.permission === 'granted') { phone = s; helper({ do: 'on', sub: s.toJSON(), off: offs() }).catch(() => {}); }

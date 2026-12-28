@@ -62,7 +62,7 @@ h1 span{display:block}
 #notes{display:grid;gap:10px}#notes p{justify-self:start;max-width:88%;padding:12px 18px;border-radius:22px 22px 22px 6px;background:var(--card);font-size:18px;line-height:1.35;letter-spacing:-.01em;white-space:pre-wrap;overflow-wrap:anywhere}#notes p.me{justify-self:end;border-radius:22px 22px 6px 22px;background:linear-gradient(135deg,#e2561a,#b93a12);color:#fff8ee}#notes small{display:block;font-size:13px;opacity:.85;letter-spacing:0}#notes:not(:empty){margin-bottom:12px}
 #fNote{position:relative}#mNote{display:block;min-height:58px;padding:16px 66px 14px 20px;border:0;border-radius:29px;background:var(--card);resize:none;field-sizing:content;max-height:180px}#fNote button{position:absolute;right:7px;bottom:7px;width:44px;height:44px;border:0;border-radius:50%;background:var(--go);color:#fff8ee;display:grid;place-items:center;cursor:pointer}#fNote button svg{width:20px}#fNote button:disabled{opacity:.35}
 @media(min-width:760px){#feelIn{display:grid;grid-template-columns:1fr 1fr;gap:0 52px;align-items:start}#feelIn .part{margin:0;padding:6px 0 0;border:0}}
-#under{display:flex;justify-content:space-between;align-items:center;gap:12px;color:#7c2c0b}#trip{font-weight:500;text-align:center;color:#7c2c0b}#toList{margin-left:auto}
+#under{display:flex;justify-content:space-between;align-items:center;gap:12px;color:#7c2c0b}#toList{margin-left:auto}
 #foot{position:relative}#down{display:grid;place-items:center;width:48px;height:44px;margin:2px auto 0;border:0;background:none;color:#a8430f;cursor:pointer}#down svg{width:26px;animation:nod 3s ease-in-out infinite}@keyframes nod{50%{transform:translateY(5px)}}
 @media(min-width:760px){#hero{display:grid;grid-template-columns:1.45fr 1fr;grid-template-rows:1fr auto;align-items:center;gap:0 24px}h1{grid-area:1/1;font-size:min(17vw,200px,27vh)}#duo{grid-area:1/2;height:100%;max-height:min(62vh,470px)}#foot{grid-column:1/-1}}
 #day{padding-top:14px}
@@ -110,10 +110,11 @@ h1 span{display:block}
 </style>
 <div id="note" role="status" hidden><div class="wrap"></div></div>
 <div class="sky">
-  <header class="wrap" id="hero"><h1><span>media</span><span>naranja</span></h1><svg id="duo" viewBox="0 0 400 418" role="img" aria-label="Two halves of a cut orange. Each half gets its colour when that person has played today"><defs><radialGradient id="puL" gradientUnits="userSpaceOnUse" cx="200" cy="200" r="150"><stop offset="0" stop-color="#ffc877"/><stop offset="0.55" stop-color="#ff9c3f"/><stop offset="1" stop-color="#fb7a22"/></radialGradient><radialGradient id="puR" gradientUnits="userSpaceOnUse" cx="200" cy="200" r="150"><stop offset="0" stop-color="#ffb35f"/><stop offset="0.55" stop-color="#fb7f2c"/><stop offset="1" stop-color="#ea5614"/></radialGradient><radialGradient id="puP" gradientUnits="userSpaceOnUse" cx="200" cy="200" r="150"><stop offset="0" stop-color="#fff4e6"/><stop offset="1" stop-color="#ffd8b4"/></radialGradient><g id="sL"><g fill="#f4731f"><path d="M200 28A172 172 0 0 0 200 372Z"/></g><g fill="#fff0dc"><path d="M200 42A158 158 0 0 0 200 358Z"/></g><g fill="url(#puL)"><path d="M195.4 214.3Q196.4 217.6 197.0 234.9L195.9 326.9Q195.4 342.9 178.3 341.4A143 143 0 0 1 134.4 327.1Q119.7 318.3 128.7 305.1L181.9 230.0Q192.5 216.4 195.4 214.3Z"/><path d="M187.9 208.8Q186.7 212.2 177.1 226.5L122.1 300.3Q112.3 312.9 99.4 301.6A143 143 0 0 1 72.3 264.3Q65.5 248.5 80.5 243.1L167.8 213.6Q184.3 208.9 187.9 208.8Z"/><path d="M185.0 200.0Q182.1 202.1 165.9 208.0L78.0 235.4Q62.7 239.8 58.9 223.1A143 143 0 0 1 58.9 176.9Q62.7 160.2 78.0 164.6L165.9 192.0Q182.1 197.9 185.0 200.0Z"/><path d="M187.9 191.2Q184.3 191.1 167.8 186.4L80.5 156.9Q65.5 151.5 72.3 135.7A143 143 0 0 1 99.4 98.4Q112.3 87.1 122.1 99.7L177.1 173.5Q186.7 187.8 187.9 191.2Z"/><path d="M195.4 185.7Q192.5 183.6 181.9 170.0L128.7 94.9Q119.7 81.7 134.4 72.9A143 143 0 0 1 178.3 58.6Q195.4 57.1 195.9 73.1L197.0 165.1Q196.4 182.4 195.4 185.7Z"/></g></g><g id="sR"><g fill="#e2500f"><path d="M200 28A172 172 0 0 0 200 372Z"/></g><g fill="#ffeedb"><path d="M200 42A158 158 0 0 0 200 358Z"/></g><g fill="url(#puR)"><path d="M195.4 214.3Q196.4 217.6 197.0 234.9L195.9 326.9Q195.4 342.9 178.3 341.4A143 143 0 0 1 134.4 327.1Q119.7 318.3 128.7 305.1L181.9 230.0Q192.5 216.4 195.4 214.3Z"/><path d="M187.9 208.8Q186.7 212.2 177.1 226.5L122.1 300.3Q112.3 312.9 99.4 301.6A143 143 0 0 1 72.3 264.3Q65.5 248.5 80.5 243.1L167.8 213.6Q184.3 208.9 187.9 208.8Z"/><path d="M185.0 200.0Q182.1 202.1 165.9 208.0L78.0 235.4Q62.7 239.8 58.9 223.1A143 143 0 0 1 58.9 176.9Q62.7 160.2 78.0 164.6L165.9 192.0Q182.1 197.9 185.0 200.0Z"/><path d="M187.9 191.2Q184.3 191.1 167.8 186.4L80.5 156.9Q65.5 151.5 72.3 135.7A143 143 0 0 1 99.4 98.4Q112.3 87.1 122.1 99.7L177.1 173.5Q186.7 187.8 187.9 191.2Z"/><path d="M195.4 185.7Q192.5 183.6 181.9 170.0L128.7 94.9Q119.7 81.7 134.4 72.9A143 143 0 0 1 178.3 58.6Q195.4 57.1 195.9 73.1L197.0 165.1Q196.4 182.4 195.4 185.7Z"/></g></g><g id="sP"><g fill="#ffe3c8"><path d="M200 28A172 172 0 0 0 200 372Z"/></g><g fill="#fffaf3"><path d="M200 42A158 158 0 0 0 200 358Z"/></g><g fill="url(#puP)"><path d="M195.4 214.3Q196.4 217.6 197.0 234.9L195.9 326.9Q195.4 342.9 178.3 341.4A143 143 0 0 1 134.4 327.1Q119.7 318.3 128.7 305.1L181.9 230.0Q192.5 216.4 195.4 214.3Z"/><path d="M187.9 208.8Q186.7 212.2 177.1 226.5L122.1 300.3Q112.3 312.9 99.4 301.6A143 143 0 0 1 72.3 264.3Q65.5 248.5 80.5 243.1L167.8 213.6Q184.3 208.9 187.9 208.8Z"/><path d="M185.0 200.0Q182.1 202.1 165.9 208.0L78.0 235.4Q62.7 239.8 58.9 223.1A143 143 0 0 1 58.9 176.9Q62.7 160.2 78.0 164.6L165.9 192.0Q182.1 197.9 185.0 200.0Z"/><path d="M187.9 191.2Q184.3 191.1 167.8 186.4L80.5 156.9Q65.5 151.5 72.3 135.7A143 143 0 0 1 99.4 98.4Q112.3 87.1 122.1 99.7L177.1 173.5Q186.7 187.8 187.9 191.2Z"/><path d="M195.4 185.7Q192.5 183.6 181.9 170.0L128.7 94.9Q119.7 81.7 134.4 72.9A143 143 0 0 1 178.3 58.6Q195.4 57.1 195.9 73.1L197.0 165.1Q196.4 182.4 195.4 185.7Z"/></g></g><radialGradient id="shine"><stop stop-color="#fff" stop-opacity=".8"/><stop offset=".5" stop-color="#fff" stop-opacity=".25"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><radialGradient id="shade"><stop stop-color="#b8420c" stop-opacity=".36"/><stop offset="1" stop-color="#b8420c" stop-opacity="0"/></radialGradient><radialGradient id="fc" cx=".36" cy=".28" r=".85"><stop stop-color="#ffc26b"/><stop offset=".5" stop-color="#fb8430"/><stop offset="1" stop-color="#e2520f"/></radialGradient><radialGradient id="fp" cx=".36" cy=".28" r=".85"><stop stop-color="#fffaf3"/><stop offset="1" stop-color="#ffd9b8"/></radialGradient><clipPath id="cp"><path d="M200 28A172 172 0 0 0 200 372Z"/></clipPath></defs>
+  <header class="wrap" id="hero"><h1><span>media</span><span>naranja</span></h1><svg id="duo" viewBox="0 0 400 418" role="img" aria-label="Two halves of a cut orange. Each half gets its colour when that person has played today"><defs><radialGradient id="puL" gradientUnits="userSpaceOnUse" cx="200" cy="200" r="150"><stop offset="0" stop-color="#ffce7f"/><stop offset="0.55" stop-color="#ffa444"/><stop offset="1" stop-color="#fd8428"/></radialGradient><radialGradient id="puR" gradientUnits="userSpaceOnUse" cx="200" cy="200" r="150"><stop offset="0" stop-color="#ffaa58"/><stop offset="0.55" stop-color="#f87526"/><stop offset="1" stop-color="#e55012"/></radialGradient><radialGradient id="puP" gradientUnits="userSpaceOnUse" cx="200" cy="200" r="150"><stop offset="0" stop-color="#fff4e6"/><stop offset="1" stop-color="#ffd8b4"/></radialGradient><g id="sL"><g fill="#f77a22"><path d="M200 28A172 172 0 0 0 200 372Z"/></g><g fill="#fff0dc"><path d="M200 42A158 158 0 0 0 200 358Z"/></g><g fill="url(#puL)"><path d="M195.4 214.3Q196.4 217.6 197.0 234.9L195.9 326.9Q195.4 342.9 178.3 341.4A143 143 0 0 1 134.4 327.1Q119.7 318.3 128.7 305.1L181.9 230.0Q192.5 216.4 195.4 214.3Z"/><path d="M187.9 208.8Q186.7 212.2 177.1 226.5L122.1 300.3Q112.3 312.9 99.4 301.6A143 143 0 0 1 72.3 264.3Q65.5 248.5 80.5 243.1L167.8 213.6Q184.3 208.9 187.9 208.8Z"/><path d="M185.0 200.0Q182.1 202.1 165.9 208.0L78.0 235.4Q62.7 239.8 58.9 223.1A143 143 0 0 1 58.9 176.9Q62.7 160.2 78.0 164.6L165.9 192.0Q182.1 197.9 185.0 200.0Z"/><path d="M187.9 191.2Q184.3 191.1 167.8 186.4L80.5 156.9Q65.5 151.5 72.3 135.7A143 143 0 0 1 99.4 98.4Q112.3 87.1 122.1 99.7L177.1 173.5Q186.7 187.8 187.9 191.2Z"/><path d="M195.4 185.7Q192.5 183.6 181.9 170.0L128.7 94.9Q119.7 81.7 134.4 72.9A143 143 0 0 1 178.3 58.6Q195.4 57.1 195.9 73.1L197.0 165.1Q196.4 182.4 195.4 185.7Z"/></g></g><g id="sR"><g fill="#dd4b0e"><path d="M200 28A172 172 0 0 0 200 372Z"/></g><g fill="#ffeedb"><path d="M200 42A158 158 0 0 0 200 358Z"/></g><g fill="url(#puR)"><path d="M195.4 214.3Q196.4 217.6 197.0 234.9L195.9 326.9Q195.4 342.9 178.3 341.4A143 143 0 0 1 134.4 327.1Q119.7 318.3 128.7 305.1L181.9 230.0Q192.5 216.4 195.4 214.3Z"/><path d="M187.9 208.8Q186.7 212.2 177.1 226.5L122.1 300.3Q112.3 312.9 99.4 301.6A143 143 0 0 1 72.3 264.3Q65.5 248.5 80.5 243.1L167.8 213.6Q184.3 208.9 187.9 208.8Z"/><path d="M185.0 200.0Q182.1 202.1 165.9 208.0L78.0 235.4Q62.7 239.8 58.9 223.1A143 143 0 0 1 58.9 176.9Q62.7 160.2 78.0 164.6L165.9 192.0Q182.1 197.9 185.0 200.0Z"/><path d="M187.9 191.2Q184.3 191.1 167.8 186.4L80.5 156.9Q65.5 151.5 72.3 135.7A143 143 0 0 1 99.4 98.4Q112.3 87.1 122.1 99.7L177.1 173.5Q186.7 187.8 187.9 191.2Z"/><path d="M195.4 185.7Q192.5 183.6 181.9 170.0L128.7 94.9Q119.7 81.7 134.4 72.9A143 143 0 0 1 178.3 58.6Q195.4 57.1 195.9 73.1L197.0 165.1Q196.4 182.4 195.4 185.7Z"/></g></g><g id="sP"><g fill="#ffe3c8"><path d="M200 28A172 172 0 0 0 200 372Z"/></g><g fill="#fffaf3"><path d="M200 42A158 158 0 0 0 200 358Z"/></g><g fill="url(#puP)"><path d="M195.4 214.3Q196.4 217.6 197.0 234.9L195.9 326.9Q195.4 342.9 178.3 341.4A143 143 0 0 1 134.4 327.1Q119.7 318.3 128.7 305.1L181.9 230.0Q192.5 216.4 195.4 214.3Z"/><path d="M187.9 208.8Q186.7 212.2 177.1 226.5L122.1 300.3Q112.3 312.9 99.4 301.6A143 143 0 0 1 72.3 264.3Q65.5 248.5 80.5 243.1L167.8 213.6Q184.3 208.9 187.9 208.8Z"/><path d="M185.0 200.0Q182.1 202.1 165.9 208.0L78.0 235.4Q62.7 239.8 58.9 223.1A143 143 0 0 1 58.9 176.9Q62.7 160.2 78.0 164.6L165.9 192.0Q182.1 197.9 185.0 200.0Z"/><path d="M187.9 191.2Q184.3 191.1 167.8 186.4L80.5 156.9Q65.5 151.5 72.3 135.7A143 143 0 0 1 99.4 98.4Q112.3 87.1 122.1 99.7L177.1 173.5Q186.7 187.8 187.9 191.2Z"/><path d="M195.4 185.7Q192.5 183.6 181.9 170.0L128.7 94.9Q119.7 81.7 134.4 72.9A143 143 0 0 1 178.3 58.6Q195.4 57.1 195.9 73.1L197.0 165.1Q196.4 182.4 195.4 185.7Z"/></g></g><radialGradient id="shine"><stop stop-color="#fff" stop-opacity=".8"/><stop offset=".5" stop-color="#fff" stop-opacity=".25"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><radialGradient id="shade"><stop stop-color="#b8420c" stop-opacity=".36"/><stop offset="1" stop-color="#b8420c" stop-opacity="0"/></radialGradient><radialGradient id="fc" cx=".36" cy=".28" r=".85"><stop stop-color="#ffc26b"/><stop offset=".5" stop-color="#fb8430"/><stop offset="1" stop-color="#e2520f"/></radialGradient><radialGradient id="fp" cx=".36" cy=".28" r=".85"><stop stop-color="#fffaf3"/><stop offset="1" stop-color="#ffd9b8"/></radialGradient><clipPath id="cp"><path d="M200 28A172 172 0 0 0 200 372Z"/></clipPath></defs>
     <ellipse cx="200" cy="394" rx="140" ry="16" fill="url(#shade)"/><g class="L"><g><use href="#sP"/><g class="on"><use href="#sL"/><path d="M187.2 257.8L184.6 269.7M189.4 255.7L187.2 267.7M151.1 296.3L144.3 309.8M181.1 287.6L178.8 298.5M188.5 258.3L186.5 268.8M149.9 297.9L142.8 311.7M172.9 259.7L168.2 270.1M163.4 296.5L157.8 311.4M174.4 252.1L168.4 264.6M126.1 246.7L117.3 252.3M153.2 234.7L139.9 244.5M120.4 242.7L110.3 248.1M118.2 242.2L103.9 249.6M123.1 241.9L112.3 247.8M131.8 245.8L123.2 251.5M116.7 270.1L109.5 276.1M132.9 268.4L125.0 276.5M130.6 249.0L121.0 255.8M135.4 187.9L123.3 185.7M104.3 210.5L93.1 211.7M95.9 205.5L84.3 206.1M84.7 197.4L74.9 197.2M132.9 210.9L117.9 213.4M131.4 197.0L119.8 196.5M116.5 209.9L107.2 211.0M85.6 191.5L69.0 190.3M81.3 189.6L72.2 188.8M98.1 137.4L85.1 129.4M102.3 133.7L90.8 125.9M146.8 150.7L139.0 143.6M149.5 164.8L139.6 157.9M147.6 146.1L141.3 139.5M142.8 171.6L129.1 164.8M139.4 160.5L131.3 155.1M143.5 141.0L136.2 133.3M150.1 174.9L140.8 170.2M184.7 139.4L182.4 130.4M178.4 134.0L173.1 117.9M161.0 119.9L154.4 106.3M158.8 86.1L154.5 74.0M167.9 125.9L164.2 117.4M176.7 134.6L171.3 119.5M183.5 114.7L181.8 105.6M172.9 136.6L168.7 126.8M154.7 96.6L150.7 87.3" fill="none" stroke="#fff3df" stroke-opacity=".5" stroke-width="2.600" stroke-linecap="round"/></g><g clip-path="url(#cp)"><ellipse cx="104" cy="112" rx="64" ry="38" transform="rotate(-44 104 112)" fill="url(#shine)"/></g></g></g><g class="R"><g transform="translate(400 0) scale(-1 1)"><use href="#sP"/><g class="on"><use href="#sR"/><path d="M187.2 257.8L184.6 269.7M189.4 255.7L187.2 267.7M151.1 296.3L144.3 309.8M181.1 287.6L178.8 298.5M188.5 258.3L186.5 268.8M149.9 297.9L142.8 311.7M172.9 259.7L168.2 270.1M163.4 296.5L157.8 311.4M174.4 252.1L168.4 264.6M126.1 246.7L117.3 252.3M153.2 234.7L139.9 244.5M120.4 242.7L110.3 248.1M118.2 242.2L103.9 249.6M123.1 241.9L112.3 247.8M131.8 245.8L123.2 251.5M116.7 270.1L109.5 276.1M132.9 268.4L125.0 276.5M130.6 249.0L121.0 255.8M135.4 187.9L123.3 185.7M104.3 210.5L93.1 211.7M95.9 205.5L84.3 206.1M84.7 197.4L74.9 197.2M132.9 210.9L117.9 213.4M131.4 197.0L119.8 196.5M116.5 209.9L107.2 211.0M85.6 191.5L69.0 190.3M81.3 189.6L72.2 188.8M98.1 137.4L85.1 129.4M102.3 133.7L90.8 125.9M146.8 150.7L139.0 143.6M149.5 164.8L139.6 157.9M147.6 146.1L141.3 139.5M142.8 171.6L129.1 164.8M139.4 160.5L131.3 155.1M143.5 141.0L136.2 133.3M150.1 174.9L140.8 170.2M184.7 139.4L182.4 130.4M178.4 134.0L173.1 117.9M161.0 119.9L154.4 106.3M158.8 86.1L154.5 74.0M167.9 125.9L164.2 117.4M176.7 134.6L171.3 119.5M183.5 114.7L181.8 105.6M172.9 136.6L168.7 126.8M154.7 96.6L150.7 87.3" fill="none" stroke="#fff3df" stroke-opacity=".5" stroke-width="2.600" stroke-linecap="round"/></g><g clip-path="url(#cp)"><ellipse cx="146" cy="84" rx="58" ry="30" transform="rotate(-26 146 84)" fill="url(#shine)" opacity=".8"/></g></g></g></svg>
-    <div id="foot"><div id="route"><span id="cA">Amsterdam</span><button id="heart" aria-label="Let your partner know you are thinking of them"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20C6 15.500 3.500 12.500 3.500 9A4.300 4.300 0 0 1 12 7.500 4.300 4.300 0 0 1 20.500 9C20.500 12.500 18 15.500 12 20Z"/></svg></button><span id="cB">Barcelona</span><p id="km" role="status"></p></div><p id="trip" hidden></p><button id="down" aria-label="Go to today"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9.500l6 6 6-6"/></svg></button></div></header>
+    <div id="foot"><div id="route"><span id="cA">Amsterdam</span><button id="heart" aria-label="Let your partner know you are thinking of them"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20C6 15.500 3.500 12.500 3.500 9A4.300 4.300 0 0 1 12 7.500 4.300 4.300 0 0 1 20.500 9C20.500 12.500 18 15.500 12 20Z"/></svg></button><span id="cB">Barcelona</span><p id="km" role="status"></p></div><button id="trip" hidden></button><button id="both" hidden><svg viewBox="0 0 400 400" aria-hidden="true"><use href="#sL"/><g transform="translate(400 0) scale(-1 1)"><use href="#sR"/></g></svg><span></span></button><button id="down" aria-label="Go to today"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9.500l6 6 6-6"/></svg></button></div></header>
   <div class="wrap" id="day">
+    <section id="eveC"><h2 id="eveH">An evening together</h2><p id="eveP" style="margin:0"></p><button class="btn go" id="eveGo">Have a look</button></section>
     <section id="feel" aria-label="How are you today?"><div id="feelIn">
       <div><h2>How are you today?</h2><p class="meta">Only when you feel like it.</p><div id="faces"><div id="fMe"></div><div id="fHe"></div></div>
         <input type="range" id="mMood" class="idle" min="0" max="100" value="50" aria-label="Your mood"><div class="ends" aria-hidden="true"><span>Having a hard day</span><span>On top of the world</span></div></div>
@@ -133,7 +134,7 @@ h1 span{display:block}
 <section id="own"><div class="wrap"><h2>Make it yours</h2><p class="meta">Little extras for the two of you. Add one, or none at all.</p>
   <div id="mine"></div>
   <button id="addW" data-open="dGal"><i aria-hidden="true"></i><span><b>Add a widget</b><small>Games, photos, recipes, dates and more</small></span></button>
-  <details id="nf" class="why"><summary>Notifications</summary><p id="nfT"></p><div class="row"><button type="button" class="btn go" id="nfOn" hidden>Turn on</button></div><div id="nfSet" hidden><label class="nfr"><span>Little notes and hearts</span><input type="checkbox" role="switch" data-g="notes" checked></label><label class="nfr"><span>Daily question and word quiz</span><input type="checkbox" role="switch" data-g="daily" checked></label><label class="nfr"><span>Drawings, pictures, letters and games</span><input type="checkbox" role="switch" data-g="widgets" checked></label><div class="row"><button type="button" class="btn go" id="nfTest">Send me a test</button><button type="button" class="btn" id="nfOff">Turn off</button></div></div><p id="nfMsg" class="hint" role="status"></p></details><details id="acc" class="why"><summary>Your login</summary><form id="pwForm"><label for="pwNew">New password <small>At least 8 characters</small></label><input id="pwNew" type="password" minlength="8" required autocomplete="new-password"><div class="row"><button class="btn go">Save password</button><button type="button" class="btn" id="lgOut">Log out</button></div><p id="pwMsg" class="hint" role="status"></p></form></details></div></section>
+  <details id="nf" class="why"><summary>Notifications</summary><p id="nfT"></p><div class="row"><button type="button" class="btn go" id="nfOn" hidden>Turn on</button></div><div id="nfSet" hidden><label class="nfr"><span>Little notes and hearts</span><input type="checkbox" role="switch" data-g="notes" checked></label><label class="nfr"><span>Daily question and word quiz</span><input type="checkbox" role="switch" data-g="daily" checked></label><label class="nfr"><span>Drawings, pictures, letters and games</span><input type="checkbox" role="switch" data-g="widgets" checked></label><div class="row"><button type="button" class="btn go" id="nfTest">Send me a test</button><button type="button" class="btn" id="nfOff">Turn off</button></div></div><p id="nfMsg" class="hint" role="status"></p><p id="nfLast" class="hint"></p></details><details id="acc" class="why"><summary>Your login</summary><form id="pwForm"><label for="pwNew">New password <small>At least 8 characters</small></label><input id="pwNew" type="password" minlength="8" required autocomplete="new-password"><div class="row"><button class="btn go">Save password</button><button type="button" class="btn" id="lgOut">Log out</button></div><p id="pwMsg" class="hint" role="status"></p></form></details></div></section>
 <style>
 #note{background:#ffeeb3;color:#1d1d1b;padding:12px 0;font-weight:600}
 #bar{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1.5px solid var(--line)}
@@ -238,6 +239,36 @@ dialog:not(.sheet){padding:22px 20px 26px!important}dialog:not(.sheet) .x{top:16
 #toast{top:14px;bottom:auto}
 }
 </style>
+<style>
+#trip{display:flex;align-items:center;gap:14px;width:100%;max-width:440px;margin:12px auto 0;padding:6px 0;border:0;background:none;text-align:left;color:#7c2c0b;cursor:pointer;font:inherit}
+#trip b{font:500 clamp(68px,21vw,96px)/.8 var(--head);letter-spacing:-.055em;color:var(--big);padding-bottom:.06em}#trip b{flex:none}#trip.w{justify-content:center;gap:12px}#trip.w svg{width:clamp(38px,11vw,52px);height:clamp(38px,11vw,52px);fill:var(--go);animation:bt 2.4s ease-in-out infinite}@keyframes bt{0%,30%,100%{transform:none}10%{transform:scale(1.14)}20%{transform:scale(1.03)}}#trip.w b{font-size:clamp(44px,13vw,62px);letter-spacing:-.045em;line-height:1;padding:0}
+#trip span{font-size:19px;font-weight:500;line-height:1.2;letter-spacing:-.015em}#trip small{display:block;margin-top:3px;font-size:15px;font-weight:400;letter-spacing:0}
+#trip.no{justify-content:space-between;padding:12px 14px 12px 20px;border-radius:26px;background:var(--card)}#trip.no i{flex:none;font-style:normal;font-weight:500;padding:12px 18px;border-radius:99px;background:var(--go);color:var(--ongo)}
+#duo.near .L,#duo.near .R{transform:none}
+#both{display:flex;align-items:center;gap:10px;margin:10px auto 0;min-height:48px;padding:6px 20px 6px 10px;border:0;border-radius:99px;background:var(--go);color:var(--ongo);font:500 17px var(--head);cursor:pointer}#both svg{width:34px;height:34px}
+#eveC{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin-bottom:26px;padding:26px 24px 24px;border-radius:30px;background:var(--card)}#eveC h2{margin:0}#eveC .btn{margin-top:12px}
+#dEve{inset:0!important;width:100%!important;max-width:none!important;height:100dvh!important;max-height:none!important;margin:0!important;padding:0!important;border:0;border-radius:0!important;background:#ffe6ce;color:#4a1c0a;overflow:auto;overscroll-behavior:contain}
+#dEve[data-s=talk]{background:#c23f0e;color:#fff8ee}#dEve[data-s=night]{background:linear-gradient(180deg,#2b1030,#7a2a2c 62%,#a5432a) fixed;color:#fff2e2}
+#evT{position:sticky;top:0;z-index:3;display:flex;justify-content:space-between;align-items:center;gap:10px;max-width:520px;margin:auto;padding:14px 18px 4px;background:inherit}#dEve[data-s=night] #evT{background:none}
+#evT button{min-width:48px;min-height:48px;padding:0 6px;border:0;background:none;color:inherit;font:500 17px var(--head);cursor:pointer}#evX{font-size:30px!important;font-weight:400!important}
+#evB{display:flex;flex-direction:column;box-sizing:border-box;max-width:520px;min-height:calc(100dvh - 66px);margin:auto;padding:12px 22px calc(26px + env(safe-area-inset-bottom))}
+#evB h2{margin:0;padding:0;font:500 clamp(38px,11.6vw,54px)/1 var(--head);letter-spacing:-.042em;text-wrap:balance}#dEve[data-s=choose] #evB h2,#dEve[data-s=play] #evB h2{color:var(--big)}#evB .sm{margin:12px 0 0}
+.evc{position:relative;display:flex;flex-direction:column;justify-content:center;gap:5px;width:100%;min-height:112px;margin-top:12px;padding:20px 22px;border:0;border-radius:30px;background:#fff8ee;color:inherit;text-align:left;font:400 17px/1.35 var(--head);cursor:pointer}.evc b{font-size:30px;line-height:1;font-weight:500;letter-spacing:-.035em}.evc.on{background:#ffbb82}.evc.has{padding-right:92px}.evc svg{position:absolute;right:16px;top:50%;width:62px;height:62px;margin-top:-31px}
+.evb{width:100%;min-height:58px;margin-top:12px;border:0;border-radius:99px;background:#ffbb82;color:#4a1c0a;font:500 18px var(--head);cursor:pointer}.evb.l{background:#fff8ee}.evb:disabled{opacity:.6;cursor:default}
+.evl{align-self:center;min-height:48px;margin-top:10px;border:0;background:none;color:inherit;font:500 17px var(--head);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.evd{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:34px}.evd button{min-height:46px;padding:0 16px;border:1.5px solid #fff8ee;border-radius:99px;background:none;color:#fff8ee;font:500 17px var(--head);cursor:pointer}.evd [aria-pressed=true]{background:#fff8ee;color:#4a1c0a}
+#evB .bt{margin-top:auto;padding-top:28px}#evB textarea,#evB input{border:0;border-radius:26px;background:#fff8ee;color:#4a1c0a;font-size:18px;padding:16px 18px;resize:none}
+.eva{margin-top:12px;padding:18px 20px;border-radius:26px;background:#fff8ee;color:#4a1c0a;font-size:20px;line-height:1.3;overflow-wrap:anywhere}.eva b{display:block;font-size:17px;font-weight:500;color:#8a4f30}.eva.o{background:#ffbb82}.eva.o b{color:#6b3a20}
+#evP{display:block;width:100%;height:auto;max-height:52dvh;margin-top:14px;border-radius:26px;background:#fff;touch-action:none}#evP.me{cursor:crosshair}.evp{display:flex;align-items:center;gap:4px;margin-top:8px}.evp [data-ec]{flex:1;min-width:0;height:46px;border:0;background:none;padding:0;display:grid;place-items:center;cursor:pointer}.evp i{width:26px;height:26px;border-radius:50%}.evp [aria-pressed=true] i{outline:3px solid #4a1c0a;outline-offset:3px}
+#evG{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}#evG span{padding:8px 14px;border-radius:99px;background:#fff8ee;overflow-wrap:anywhere}.evg{display:flex;gap:8px;margin-top:12px}.evg input{flex:1;min-width:0}.evg .evb{width:auto;margin:0;padding:0 24px}
+.evn{position:relative;width:min(100%,340px);aspect-ratio:1;margin:30px auto 10px}.evn svg{position:absolute;inset:6%;width:88%;height:88%;transition:transform 1.1s cubic-bezier(.3,.9,.3,1)}.evn .a{transform:translateX(-9%)}.evn .b{transform:translateX(9%)}.evn.on .a{transform:translateX(.25%)}.evn.on .b{transform:translateX(-.25%)}.evn svg .dim{opacity:.5}
+#dEve[data-s=night] #evB{text-align:center}#evH{width:100%;min-height:100px;border:0;border-radius:36px;background:#fff2e2;color:#4a1c0a;font:500 25px/1.1 var(--head);letter-spacing:-.03em;cursor:pointer;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;transition:transform .2s,background .2s}#evH.dn{transform:scale(.97);background:#ffbb82}
+.ev2{display:flex;flex-wrap:wrap;justify-content:center;gap:0 24px}.evs{display:flex;align-items:center;gap:12px;margin-bottom:24px;font-weight:500}.evs svg{width:64px;height:64px;margin:0}.evw{margin:0;font-size:24px;font-weight:500;letter-spacing:-.025em;color:var(--go)}.evy{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.evy .evb{min-height:96px;border-radius:30px;font-size:24px;overflow-wrap:anywhere}
+.evo{margin-top:8px}.evo summary{min-height:48px;display:flex;align-items:center;font-weight:500;cursor:pointer}.evo p{margin:0 0 4px}.evo dt{margin-top:18px;font-weight:500;font-size:20px;line-height:1.2}.evo dd{margin:6px 0 0}
+</style>
+<dialog id="dEve" aria-label="An evening together"><div id="evT"><button id="evK">Back</button><span></span><button id="evX" aria-label="Close">×</button></div><div id="evB"></div></dialog>
+<dialog id="dTrip" aria-labelledby="tpH"><button class="x" data-close aria-label="Close">×</button><h2 id="tpH">When do you see each other?</h2><form id="fTrip"><label for="tpN">Where</label><input id="tpN" maxlength="60" required autocomplete="off"><label for="tpD">First day</label><input id="tpD" type="date" required><div id="tpEb"><label for="tpE">Last day <small>Optional</small></label><input id="tpE" type="date"></div><div class="row"><button class="btn go">Save</button><button type="button" class="txt" id="tpX">Remove this date</button></div></form></dialog>
+<dialog id="dOwn" aria-labelledby="owH"><button class="x" data-close aria-label="Close">×</button><h2 id="owH">Your own question</h2><p>It goes in the pile and pops up on one of your evenings, as a surprise.</p><form id="fOwn"><label for="owQ">What do you want to ask?</label><textarea id="owQ" rows="3" maxlength="160" required></textarea><div class="row"><button class="btn go">Put it in the pile</button></div></form></dialog>
 <dialog class="sheet" id="dKnow" aria-label="How well do you know me?"><div class="hd"><b>How well do you know me?</b><button class="x" data-close aria-label="Close">×</button></div><section class="box"><div id="kBox" style="width:100%"></div><details id="old" class="why" hidden><summary>Earlier rounds</summary><dl id="oldList"></dl></details></section></dialog>
 <dialog class="sheet" id="dWord" aria-label="How do you say it?"><div class="hd"><b>How do you say...</b><button class="x" data-close aria-label="Close">×</button></div><section class="box" id="wBox"></section></dialog>
 <dialog class="sheet" id="dList" aria-label="Our bucket list"><div class="hd"><b>Our bucket list</b><button class="x" data-close aria-label="Close">×</button></div>
@@ -284,7 +315,7 @@ dialog:not(.sheet){padding:22px 20px 26px!important}dialog:not(.sheet) .x{top:16
 </dialog>
 <div id="toast" role="status" hidden><span></span><button hidden></button></div>
 
-<script src="supabase.js"></script><script src="config.js"></script><script src="store.js?v=2"></script>
+<script src="supabase.js"></script><script src="config.js"></script><script src="store.js?v=4"></script>
 <script>
 {
 /* ---------- Things you can easily change ---------- */
@@ -723,8 +754,7 @@ function draw(){
   const f=document.activeElement?.closest?.('#places')&&document.activeElement.dataset.p,sx=$('places').scrollLeft;
   const chips=done?places().filter(p=>doneAt.has(p.id)):places();$('places').innerHTML=done&&!chips.length?'':`<button data-p="" aria-pressed="${!page}">Everything</button>`+chips.map(p=>`<button class="p${tint(p.id)}" data-p="${esc(p.id)}" aria-pressed="${p.id===page}">${esc(p.name)}</button>`).join('')+(done?'':'<button class="new" data-new>+ Add a place</button>');$('places').scrollLeft=sx;
   if(f!=null)[...$('places').children].find(b=>b.dataset.p===f)?.focus();
-  const here=page?pl(page):null,next=[...extra,...visits().map(x=>({name:x.title,date:x.day}))].filter(p=>until(p)).sort((a,b)=>a.date<b.date?-1:1)[0];
-  $('trip').hidden=!next;$('trip').textContent=next?until(next):'';
+  const here=page?pl(page):null;drawTrip();
   $('bPlace').hidden=!here||FIXED.includes(here);$('bPick').hidden=done||kind.length<2;$('find').hidden=!q&&inPl.length<4;
   if(ready){$('count').textContent=here?here.name:'';$('count').hidden=!here;
     $('sub').textContent=q&&!list.length?'Nothing matches your search.':here&&until(here)&&!done?until(here)+'.':done?(kind.length?`${kind.length} done together.`:'Nothing here yet. Tap the tick on a wish when you have done it.'):kind.length?`${kind.length} to go.`:'Add your first wish here.'}
@@ -754,7 +784,7 @@ $('places').onclick=e=>{const b=e.target.closest('button');if(!b)return;if('new'
 $('find').oninput=draw;
 /* ---------- Places ---------- */
 document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>b.closest('dialog').close());
-const open=d=>{document.querySelectorAll('dialog[open]:not(.sheet)').forEach(x=>x.close());if(!$(d).open)$(d).showModal();topMost().append($('toast'));$(d).scrollTop=0};
+const open=d=>{document.querySelectorAll('dialog[open]:not(.sheet)').forEach(x=>{if(!(d==='dOwn'&&x.id==='dEve'))x.close()});if(!$(d).open)$(d).showModal();topMost().append($('toast'));$(d).scrollTop=0};
 function editPlace(p){curPl=p?.id||null;$('plT').textContent=p?'Edit place':'Add a place';$('plName').value=p?.name||'';$('plDate').value=p?.date||'';$('plDel').hidden=!p;open('dPlace')}
 $('bPlace').onclick=()=>editPlace(pl(page));
 const sameName=(n,not)=>places().find(p=>p.id!==not&&keyOf(p.name)===keyOf(n));
@@ -1014,6 +1044,671 @@ async function gameClick(b){const d=b.dataset,T=lastGame(curW,false);if(busy)ret
 $('wOff').onclick=async()=>{const id=curW,n=wById(id).n;$('dWid').close();if(await flip(id,false))toast(`${n} is off your page`,'Undo',()=>flip(id,true))};
 $('dWid').addEventListener('close',()=>{curW=null;wFile=null});
 
+/* ---------- An evening together: both phones show the same thing at the same moment ---------- */
+const DECK={Light:`What did you see today that you wanted to show me?|What made you stop and look?
+If I walked in right now, what would we do first?|And after that?
+What was the best thing you ate this week?|Would I have liked it?
+What song has been in your head lately?|Play it for a moment.
+What is something small that went right today?|Who else noticed it?
+Which place in your city should we go to next time?|What would we do there?
+What are you looking forward to this week?|What could make it even better?
+What did you do today that nobody saw?|How did it feel?
+If tomorrow were a free day, what would you do with it?|Which part would you want me there for?
+What smell makes you think of home?|Where were you when you first noticed it?
+What did you laugh about most recently?|Tell it as if I was there.
+What is the nicest thing someone said to you lately?|Did you believe it?
+Which meal should we cook together next?|Who does what in the kitchen?
+What do you see when you look around you right now?|Which thing there has a story?
+What would you do with one extra hour every day?|What stops you from doing it now?
+Which film could you watch again tonight?|When did you see it for the first time?
+What was your favourite part of our last visit?|What should we do again?
+What have you changed your mind about this year?|What made you change it?
+Which season suits us best?|What is our perfect day in it?
+What do you want to learn next?|Could we learn it together?
+Which small thing always cheers you up?|When did it last do that?
+What did your morning look like today?|Which part would you skip?
+What is the best thing on your street?|Will you show me next time?
+Which app do you open too often?|What are you looking for there?
+What would be on your perfect breakfast table?|Who sits there with you?
+Which smell do you like that others find strange?|What does it remind you of?
+What did you buy recently that you are happy with?|Would I have bought it?
+Which word describes your day?|What would have made it a better word?
+What is your favourite time of the day?|What do you do then?
+Which photo on your phone makes you smile?|Send it to me.
+What did you eat as a child that you still love?|Who made it best?
+Which shop could you spend hours in?|What would you walk out with?
+What is the weather like outside your window?|What does it make you want to do?
+Which compliment do you like getting most?|Who gave you the last one?
+What would you order right now if everything could be delivered?|And for me?
+What is on your desk or table right now?|How long has it been there?
+Which sport do you like watching?|Who taught you to like it?
+What was the last thing that surprised you?|A good or a bad surprise?
+Which day of the week suits you?|Why not the one before?
+What would you cook for me tonight?|What music is on?
+Which series character is a bit like you?|And which one is like me?
+What do you always forget to pack?|How do you solve it?
+Which park or square do you like best?|What do you do there?
+What is something you are good at that costs you no effort?|Can you teach me?
+Which drink belongs to a perfect evening?|Where are we drinking it?
+What did you learn this week?|From whom?
+Which colour do you wear most?|Which one never?
+What is the last thing you laughed at on your own?|Can you explain it?
+Which city would you like to live in for one month?|What would our Saturday look like?
+What is your favourite sound?|When did you last hear it?
+Which chore do you secretly like?|And which one would you give me?
+What did you want to be when you were ten?|What is left of that?
+Which holiday do you remember best?|What did it smell like there?
+What is always in your fridge?|And what never?
+Which song makes you want to dance?|When did you last do that?
+What do you do when you have ten minutes left?|And when you have a whole hour?
+Which language would you like to speak tomorrow?|What would you say first?
+What is the cosiest place in your home?|What is missing there?
+Which season does your mood look like today?|What is the forecast?
+What is the best advice you got this year?|Did you follow it?
+Which market, café or bar is really yours?|What do you always have there?
+What do you do first when you come home?|And if I were there?
+Which dessert wins from all others?|Would you share it?
+What would you like to do again this month?|With whom?
+Which book or article stayed with you?|What did it change?
+What made today different from yesterday?|What should be different tomorrow?
+Which gift that you once got do you still use?|Who gave it to you?
+What do you like about winter?|And what do you miss of summer?
+Which route do you like to walk or cycle?|What do you pass on the way?
+What is your favourite thing to do on a rainy day?|Would you do it with me?
+Which tradition would you like to start together?|When do we begin?
+What do you look at first in a new place?|What would you notice in mine?
+Which piece of clothing feels most like you?|What is its story?
+What is the tastiest thing you can make in five minutes?|Do we make it at the same time, right now?
+Which person made your day nicer today?|Do they know?
+What would you like to see from your window?|And who would live next door?
+Which museum or concert should we go to?|What do we eat afterwards?
+What is something small that you are saving for?|What happens when you have it?
+Which game did you play a lot as a child?|Were you a good loser?
+What was the best part of today, however small?|Who was there?`,
+Silly:`Which of my habits would you give an award to?|Give the speech that goes with it.
+What would our cooking show be called?|What goes wrong in the first episode?
+If we were two animals, which ones?|Who would be in charge?
+What is the worst present you could give me?|How would I pretend to like it?
+Which of us would survive longer on an island?|What would the other one be doing?
+What would our band be called?|Who gets thrown out first?
+You get one superpower, but only for daily chores. Which one?|What would you do with it tomorrow?
+Which food would you ban forever?|How would you enforce it?
+What would your pet say about you?|And about me?
+If I were a dish, which one?|What is the secret ingredient?
+What is the strangest thing you believed as a child?|When did you find out?
+Which song is forbidden at our wedding, if there ever is one?|Who would play it anyway?
+What would you do first if we swapped bodies for a day?|What would you be scared of?
+Which word in my language sounds the funniest?|Say it five times, quickly.
+What would the warning label on you say?|And on me?
+Which job would you be terrible at?|What happens on your first day?
+What is our most ridiculous shared memory?|What does the other one remember differently?
+If our flights had a theme song, which one?|What is the dance?
+What would you name a boat?|Where do we sail to?
+Which of your clothes should be in a museum?|What does the little sign next to it say?
+If your day were a film, what would the title be?|Who plays you?
+Which superhero name fits me?|What is my weakness?
+What would you shout if you won the lottery?|Who do you tell last?
+Which vegetable has the most character?|What would it say to a potato?
+If your phone could talk, what would it complain about?|What do you say back?
+What is the worst haircut you ever had?|Is there proof?
+Which law would you make if you were king or queen for a day?|What is the punishment?
+What would our reality show be about?|What happens in the season finale?
+If you were a piece of furniture, which one?|In whose house?
+What is your most useless talent?|Show me.
+Which sound do you make when nobody is around?|Let me hear it.
+What would you serve at a dinner for ghosts?|Where do they sit?
+Which emoji should not exist?|Which one is missing?
+What is the best excuse for being late?|Have you ever used it?
+If we robbed a bank, what would go wrong?|Who talks first at the police station?
+Which animal would be the rudest if it could speak?|What does it say to you?
+What would you call your own perfume?|What does it smell like?
+What is the silliest thing you ever cried about?|How old were you?
+If I were a weather report, what would today be?|And at the weekend?
+Which song would you play at every red light?|What is the dance move?
+What would your own holiday be called?|What does everybody have to do?
+Which film would be better with only cats?|Who is the main cat?
+What is the strangest thing in your bag?|Why is it there?
+Which vegetable or fruit would win a fight?|Who does it beat in the final?
+What would you ask a horse?|What does it answer?
+If you had to wear one costume for a week, which one?|What do your colleagues say?
+What would the statue of me look like?|Where do they put it?
+Which of us would be the worst spy?|What gives them away?
+What is the most annoying sound I make?|Imitate it, with love.
+If your bed gave you a review, how many stars?|What does it write?
+Which snack would you smuggle into a palace?|Where do you hide it?
+What would you name a planet?|Who is allowed to live there?
+What is the worst thing to say on a first date?|Did one of us say it?
+If you could only whisper or only shout, which one?|Order a coffee that way.
+Which household machine is secretly evil?|What is its plan?
+What would our secret handshake look like?|Can we do it on video?
+Which line from a film do you use too often?|Say it like the actor.
+What would you do if you were invisible for one hour?|And where would I be?
+Which dance describes your week?|Do the first two steps.
+What would we sell at a market?|What is our slogan?
+If your laugh were an animal, which one?|And mine?
+What is the weirdest food combination you like?|Would you dare me to eat it?
+Which historical person would be terrible at texting?|What do they send you?
+What would you train a pigeon to do?|What is its name?
+If I had a button on my back, what would it do?|Who should never press it?
+What would the robot version of you say every morning?|What breaks first?
+Which cartoon world would you move to?|What is your job there?
+What is the worst name for a restaurant?|What is on the menu?
+Which of us would talk first in a silence contest?|Shall we test it?
+What would you put in a museum about our relationship?|What does the ticket cost?
+If you were a biscuit, which one?|Who eats you?
+Which question should people stop asking you?|What is the best answer to it?
+What would your autobiography be called?|What is chapter one about?
+Which old trend should come back?|Would you wear it to work?
+What would you do with a hundred rubber ducks?|And who has to clean up?
+Which accent is the hardest for you?|Try it anyway.
+If we had a mascot, what would it be?|What is its cheer?
+What is the most dramatic thing you did this week?|Tell it as a news item.
+Which fruit am I?|You may not say orange.
+What would you say to the first alien you meet?|What do you give it to eat?`,
+Deep:`When did you last feel close to me from far away?|How can we have more of that?
+What do you find hard to say on the phone?|What would make it easier?
+What do you need more of at the moment?|Is there a part of it I can give?
+When do you miss me most?|What helps in that moment?
+What are you proud of that you hardly talk about?|Why do you keep it small?
+What did you learn about love from your family?|What do you want to do differently?
+What does a good day with me look like, with nothing special in it?|Which part matters most?
+What are you a little afraid of right now?|What would you like me to do with that?
+What has the distance taught you about us?|What would you never want to go back to?
+When do you feel most like yourself?|Am I ever part of that?
+What did you think when we first met?|When did that change?
+Which dream have you not told many people?|What is the first small step?
+What do I do that makes you feel loved?|What is something new that I could try?
+What would you like to be better at in this relationship?|How can I help without pushing?
+Where do you see us in five years?|What do you hope is the same as now?
+What is something you forgave, but did not forget?|What did it teach you?
+Who shaped you most?|What of them do I see in you?
+What makes you feel safe?|When did you last feel that way?
+What do you hope I never stop doing?|When did you first notice it?
+What would you like to thank me for?|Tell me about the moment itself.
+What gave you energy lately, and what took it away?|What would you like less of?
+What do people often get wrong about you?|Did I ever get it wrong too?
+When did you last change your mind about something big?|What convinced you?
+What do you wish you had said sooner to someone?|Can it still be said?
+What are you grateful for that you easily forget?|Who should hear that?
+What was the hardest goodbye we had so far?|What helped afterwards?
+What do you worry about when it is quiet?|What would a friend say to you?
+Which part of yourself are you still getting used to?|What does it need?
+What did your parents do well?|What do you take along from that?
+When do you feel lonely, even with people around?|What would you like me to know then?
+What does home mean to you now?|Is it a place or a person?
+Which fear did you leave behind?|How did you do that?
+What makes you feel taken seriously?|Do I do that enough?
+What do you find beautiful about getting older?|And what do you find hard?
+What would you do if you were sure it would work?|What is stopping you?
+When did you last cry, and what was it about?|What did you need then?
+What kind of day makes you doubt things?|What brings you back?
+What does being faithful to yourself mean?|When was that difficult?
+Which memory would you keep if you could keep only one?|What is in the picture?
+What do you need after an argument?|And what do you think I need?
+What did you have to learn the hard way?|Would you want to have skipped it?
+Who do you miss?|What would you tell them about this year?
+What makes you jealous, even a little?|What is underneath that?
+What do you believe in?|Has that always been so?
+What would you like to be remembered for?|By whom?
+When did you last feel really free?|What did you leave behind for a moment?
+What is a promise you made to yourself?|How is it going?
+How do you show love when you are tired?|How can I recognise it?
+Which moment with me do you still think about?|What did you not say then?
+What do you find difficult to ask for?|Would you ask me now?
+What does success look like to you this year?|And five years ago?
+Which friendship shaped you?|What did you learn from it?
+What do you do with sadness?|What do you want me to do with yours?
+What do you admire in me?|When did you notice it for the first time?
+What would you forgive yourself for?|What would you say to a friend in the same place?
+Which conversation have you been putting off?|What is the first sentence?
+What makes a place feel like ours?|How do we build that from far away?
+What do you hope for that feels too big to say?|Say it anyway.
+What scares you about living in the same place one day?|And what are you most curious about?
+When do you feel proud of us?|What did we do well then?
+What do you want to protect in your life as it is now?|How do I fit in there?
+Which question do you hope I never ask?|Would you like to say why?
+What did you need as a child that you give yourself now?|How do you do that?
+When was I there for you in a way that mattered?|What did it change?
+What do you think about before you fall asleep?|And what would you like to think about?
+Which habit from before me would you never give up?|What does it give you?
+What is something you want us to talk about more often?|Shall we start with a little bit?
+What does rest look like for you?|When did you last have it?
+What do you find hard about my family or friends, or yours?|What would make it easier?
+What has nobody ever asked you?|I am asking you now.
+How do you know that you can trust someone?|When did you know it with me?
+What do you do to seem strong?|What happens if you do not?
+What do you want to give our future selves?|What do we have to do now for that?
+Which goodbye in your life taught you something?|What did it teach you?
+What would you change about how we call?|Shall we try it this week?
+When are you too hard on yourself?|What would I say then?
+What do you love about your life right now?|What does it need to stay that way?
+Which small thing I did meant more than I knew?|Why did it matter so much?
+What do you want to be brave about this year?|How can I stand next to you?
+What would you like to hear from me right now?|May I say it in my own words?`,
+'What if':`What if we lived in the same city from tomorrow?|What do we do on the first evening?
+What if we could swap homes for one week?|What would you find in mine?
+What if you could have dinner with anyone, alive or not?|What do you ask first?
+What if we won a year without work?|Where do we wake up in month six?
+What if we had met as children?|Would we have been friends?
+What if we opened a small place together?|What do people come for?
+What if you could relive one day with me?|Do you change anything?
+What if there were no phones for a month?|How do you reach me?
+What if we had a house by the sea?|What does the kitchen look like?
+What if you could read minds for one day?|Whose do you skip?
+What if every flight between us were free?|How often do you come?
+What if we had to move to a third country?|Which one do we choose?
+What if you could learn one thing overnight?|Who do you show it to first?
+What if we wrote a book about us?|What is the first sentence?
+What if you could send a letter to yourself of ten years ago?|What is the one thing in it?
+What if we had never met?|Where would you be tonight?
+What if you were in charge of our next weekend?|What happens on Saturday morning?
+What if money did not matter?|What do you do on a Monday?
+What if we could only eat one cuisine for a year?|Which one do we pick together?
+What if you could stop time for one hour a day?|What do you use it for?
+What if we got a dog tomorrow?|What is its name, and who gets up?
+What if you had to teach a class?|What is it about?
+What if we threw a party for everyone we love?|What is the music at midnight?
+What if you could move one thing from your city to mine?|Where do we put it?
+What if you woke up fluent in my language?|Who do you call first?
+What if we drove off tonight without a plan?|Which way do we turn?
+What if you could see one day from our future?|Which one would you choose?
+What if you could undo one invention?|What do we do instead?
+What if your job disappeared tomorrow?|What would secretly be nice about it?
+What if we lived a hundred years ago?|How do we stay in touch?
+What if we could have one more hour together on every visit?|What is it for?
+What if you had to live on a boat with me for a year?|What do we argue about?
+What if you could ask your grandparents one question?|What do you think they say?
+What if we both had to cook for ten people tonight?|What is on the table?
+What if you were famous for one thing?|What would you like it to be?
+What if we could plant something that grows with us?|What is it, and where?
+What if you got a day in my body?|What do you try first?
+What if we had a secret room at home?|What is inside?
+What if you could give everybody one good habit?|Do you have it yourself?
+What if it snowed for a week and we could not leave the house?|What is day four like?
+What if you could keep one age forever?|What would you miss?
+What if we had a shop window on a busy street for one day?|What do we show?
+What if you could call me from any place on earth?|Where are you standing?
+What if our story were a song?|How does the chorus feel?
+What if we had to swap one habit?|Which of mine would you take?
+What if you could be somebody else for a weekend?|What do you do with it?
+What if we could only send each other one photo a day?|What was today's?
+What if we travelled by train for a month?|Where do we get off first?
+What if you had a studio, a workshop or a stage of your own?|What do you make there?
+What if you got to name a street?|What does it look like there?
+What if we had one evening with our future selves?|What do they laugh about?
+What if you could take one smell with you everywhere?|Which one is it?
+What if there were a holiday only for us?|On which date, and what do we eat?
+What if you had to describe me to someone who will never meet me?|Where do you start?
+What if we could go back to our first date?|What do you do a little differently?
+What if you had to leave a note in a bottle?|Who do you hope finds it?
+What if we started a club with only two members?|What is the rule?
+What if you could pause one worry for a week?|Which one do you choose?
+What if we could wake up anywhere tomorrow?|What is for breakfast?
+What if tonight were our last evening before I arrive?|What do you do to get ready?`};
+const DECKS={};for(const k in DECK)DECKS[k]=DECK[k].split('\n').map(l=>l.split('|'));
+const DRAW=`bicycle|bicicleta|fiets
+aeroplane|avión|vliegtuig
+suitcase|maleta|koffer
+beach|playa|strand
+umbrella|paraguas|paraplu
+windmill|molino|molen
+paella|paella|paella
+orange|naranja|sinaasappel
+cat|gato|kat
+dog|perro|hond
+house|casa|huis
+tulip|tulipán|tulp
+boat|barco|boot
+sunglasses|gafas de sol|zonnebril
+bed|cama|bed
+kiss|beso|kus
+heart|corazón|hart
+moon|luna|maan
+star|estrella|ster
+sun|sol|zon
+rain|lluvia|regen
+snowman|muñeco de nieve|sneeuwpop
+pizza|pizza|pizza
+cheese|queso|kaas
+coffee|café|koffie
+wine|vino|wijn
+bridge|puente|brug
+tree|árbol|boom
+fish|pez|vis
+elephant|elefante|olifant
+guitar|guitarra|gitaar
+camera|cámara|camera
+phone|teléfono|telefoon
+key|llave|sleutel
+shoe|zapato|schoen
+hat|sombrero|hoed
+snail|caracol|slak
+butterfly|mariposa|vlinder
+giraffe|jirafa|giraf
+cactus|cactus|cactus
+ice cream|helado|ijsje
+cake|tarta|taart
+candle|vela|kaars
+train|tren|trein
+car|coche|auto
+bus|autobús|bus
+mountain|montaña|berg
+island|isla|eiland
+map|mapa|kaart
+clock|reloj|klok
+chair|silla|stoel
+bath|bañera|bad
+toothbrush|cepillo de dientes|tandenborstel
+football|fútbol|voetbal
+crown|corona|kroon
+robot|robot|robot
+ghost|fantasma|spook
+rainbow|arcoíris|regenboog
+castle|castillo|kasteel
+penguin|pingüino|pinguïn
+swimming pool|piscina|zwembad
+pancake|tortita|pannenkoek
+ladder|escalera|ladder
+glasses|gafas|bril
+lion|león|leeuw
+spider|araña|spin
+snake|serpiente|slang
+duck|pato|eend
+cow|vaca|koe
+horse|caballo|paard
+pineapple|piña|ananas
+banana|plátano|banaan
+strawberry|fresa|aardbei
+egg|huevo|ei
+carrot|zanahoria|wortel
+bread|pan|brood
+window|ventana|raam
+door|puerta|deur
+stairs|escaleras|trap
+lamp|lámpara|lamp
+book|libro|boek
+pencil|lápiz|potlood
+scissors|tijeras|schaar
+ring|anillo|ring
+sock|calcetín|sok
+trousers|pantalón|broek
+dress|vestido|jurk
+scarf|bufanda|sjaal
+balloon|globo|ballon
+present|regalo|cadeau
+lighthouse|faro|vuurtoren
+tent|tienda de campaña|tent
+fire|fuego|vuur
+volcano|volcán|vulkaan
+cloud|nube|wolk
+lightning|relámpago|bliksem
+flower|flor|bloem
+mushroom|seta|paddenstoel
+bee|abeja|bij
+octopus|pulpo|inktvis
+whale|ballena|walvis
+turtle|tortuga|schildpad
+rabbit|conejo|konijn
+unicorn|unicornio|eenhoorn
+dragon|dragón|draak
+mermaid|sirena|zeemeermin
+pirate|pirata|piraat
+rocket|cohete|raket
+skateboard|monopatín|skateboard
+traffic light|semáforo|stoplicht`.split('\n').map(l=>l.split('|'));
+const SAME=`Something in a fridge
+Something you take to the beach
+A reason to stay in bed
+Something orange
+A thing people lose all the time
+A typical Dutch thing
+A typical Spanish thing
+Something you do on a first date
+A pizza topping
+An animal in a zoo
+Something in a suitcase
+A thing you find at an airport
+Something that smells good
+Something that is always too expensive
+A romantic city
+Something you say when you are tired
+A famous couple
+Something round
+A thing you would save from a fire
+A reason to be late
+A word for us
+Something in a bathroom
+Something you eat at the cinema
+A present that always works
+Something you can hear at night
+A summer drink
+A thing that grandparents say
+Something soft
+Something you should never do on a plane
+A song everybody knows
+Something green
+A board game or card game
+A thing in our future home
+A place for a first kiss
+Something you do on Sunday
+A scary animal
+A breakfast food
+Something with wheels
+A thing that makes you laugh
+A party snack
+Something you wear in winter
+A place we should go to
+Something on a desk
+A film that makes people cry
+Something that breaks easily
+A sport at the Olympic Games
+Something small that makes you happy
+A thing one of us does too often
+Something you can do with an orange
+A flower
+A job for a child to dream of
+Something you see from the train
+A word that sounds like love
+A bad smell
+Something you share
+A thing you find under the sofa
+An ice cream flavour
+Something you do when nobody is looking
+A holiday country
+What we do first when we see each other`.split('\n'),WHOIS=`falls asleep first during a film
+would get lost in their own city
+cries at a commercial
+says sorry first
+would survive a zombie film
+spends longest in the bathroom
+orders the best food in a restaurant
+would talk to a stranger on a plane
+forgets where the keys are
+would become famous by accident
+laughs at the wrong moment
+is the better dancer
+packs the heaviest suitcase
+would adopt a street cat
+gets hangry first
+would win a cooking competition
+takes the most photos
+is more stubborn
+sends the longest voice messages
+would eat the last piece without asking
+is the better driver
+gets up first on a Sunday
+would get into trouble at the airport
+gives the best presents
+is more romantic
+would win an argument with a lawyer
+sings loudest in the shower
+buys things they do not need
+is the most patient
+would start dancing on a table
+remembers dates best
+is more competitive
+would read the ending first
+is on their phone the most
+would jump into cold water first
+makes the best coffee
+is easier to scare
+would forget their own birthday
+tells the best stories
+steals the blanket
+would be the stricter parent
+could live without internet longest
+is the bigger dreamer
+plans everything
+says I miss you more often
+would cry at the airport first
+is the worst liar
+eats the spiciest food
+would open a restaurant
+has the messiest wardrobe
+is the best at comforting
+would go viral
+snores
+reads the instructions
+would sleep through an alarm
+is more curious
+would spend all the money in one day
+has the better taste in music
+fell in love first
+is thinking of the other one right now`.split('\n');
+let ownq=[],evG='',evGt='';
+let live=new Map,talks=[],liveUp=false,talkUp=false,evS='',evInk=[],evC=0,evDone=false,evN0=0,evHold=null,evTold='',evWait=0;
+const evO=()=>{const h=[...live].find(([k,r])=>k.startsWith('here_')&&k!=='here_'+me&&!r.d.off&&performance.now()-r.t<50000);return h?h[0].slice(5):null};
+const evMate=()=>evO()||other(),evNm=()=>names[evMate()]||'Your other half',evLow=()=>names[evMate()]||'your other half';
+const lv=id=>live.get(id)?.d,lvNew=(id,ms)=>{const r=live.get(id);return!!r&&performance.now()-r.t<ms};
+const evId=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+// One write per document at a time, and always the latest version, so nothing arrives in the wrong order.
+const lvQ=new Map;
+function put(id,v){if(!db||!me||ro)return;const q=lvQ.get(id);if(q){q.next=v;return}const s={next:null};lvQ.set(id,s);db.doc('live/'+id).set({...v,at:Date.now()}).catch(()=>{}).then(()=>{lvQ.delete(id);if(s.next)put(id,s.next)})}
+const slice2=(m,dim)=>`<svg viewBox="0 0 400 400" aria-hidden="true" class="${m?'b':'a'}"><g class="${dim?'dim':''}"${m?' transform="translate(400 0) scale(-1 1)"':''}><use href="#${m?'sR':'sL'}"/></g></svg>`;
+const evWhole=(a,b)=>`<svg viewBox="0 0 400 400" aria-hidden="true">${a?'<use href="#sL"/>':''}${b?'<g transform="translate(400 0) scale(-1 1)"><use href="#sR"/></g>':''}</svg>`;
+function beat(){if(!liveUp)return;put('here_'+me,{off:document.hidden})}
+setInterval(()=>{if(!document.hidden)beat();drawEve()},20000);document.addEventListener('visibilitychange',()=>{beat();if(document.hidden)letGo()});
+function setLive(q){const now=performance.now(),m=new Map;q.docs.forEach(d=>{const v=d.data(),s=JSON.stringify(v),o=live.get(d.id);m.set(d.id,o&&o.s===s?o:{d:v,s,t:liveUp?now:now-Math.max(0,Date.now()-(v.at||0))})});live=m;
+  if(!liveUp&&!q.metadata.fromCache){liveUp=true;beat()}drawEve()}
+function drawEve(){const o=evO();$('duo').classList.toggle('near',!!o);
+  $('both').hidden=!o;$('both').lastElementChild.textContent=evNm()+' is here too';
+  $('eveH').textContent=o?'You are both here':'An evening together';$('eveP').textContent=o?'On a call right now? Pick something to do together.':'For when you are on a call. Talk, play or say goodnight, on both phones at once.';$('eveGo').textContent=o?'Start our evening':'Have a look';
+  if($('dEve').open)evDraw()}
+function evOpen(){evS='choose';evDone=false;put('pick_'+me,{v:''});open('dEve');evDraw()}
+function evGo(s){letGo();evS=s;evDone=false;evWait=performance.now();
+  if(s==='choose')put('pick_'+me,{v:''});if(s!=='play'&&lv('pl_'+me)?.g)put('pl_'+me,{g:''});
+  if(s==='night')evN0=lv('night')?.at||0;
+  if(s==='play'){evG='';evGt=lv('game')?.id||'';if(evO()&&lvNew('game',12e4)&&lv('game')?.g&&lv('pl_'+evO())?.g===lv('game').g&&lvNew('pl_'+evO(),12e4)){evG=lv('game').g}}
+  if(s==='talk'||s==='play'&&evG)evStart();
+  $('dEve').scrollTop=0;evDraw()}
+// Only one phone starts a round, otherwise you would each see a different one. The other waits a moment, and steps in if nothing comes.
+const curTalk=()=>{const l=lv('talk');return l&&lvNew('talk',36e5)?talks.find(t=>t.id===l.id):null},curDraw=()=>lvNew('draw',18e5)?lv('draw'):null;
+function evStart(){const go=()=>{if(evS==='talk'&&!curTalk())newTalk(lv('talk')?.deck||'Light');if(evS==='play'&&evG==='draw'&&!curDraw())newDraw(true);if(evS==='play'&&(evG==='same'||evG==='who')&&!curG())putG(evG,lv('g_'+evG),false,true)};if(!evO()||me<evO())go();else setTimeout(go,3000)}
+async function newTalk(deck){const last=curTalk(),when=new Map,id=evId();[...talks].sort((a,b)=>a.at-b.at).forEach(t=>when.set(t.q,t.at));
+  const mineQ=ownq.filter(x=>x.q&&!when.has(x.q)).map(x=>[x.q,'What is your own answer?',x.by]),list=[...all.filter(w=>!w.stuck).map(w=>[`One day you want to do this: \u201c${w.title}\u201d. What do you picture?`,'When could we do it?']),...all.filter(w=>w.stuck).map(w=>[`What do you remember best about \u201c${w.title}\u201d?`,'Would you do it again?'])].filter(x=>!when.has(x[0]));
+  let L=DECKS[deck]||DECKS.Light;const left=L.filter(x=>!when.has(x[0]));if(left.length)L=left;else L=[...L].sort((a,b)=>when.get(a[0])-when.get(b[0])).slice(0,15);
+  const luck=Math.random();if(mineQ.length&&luck<.34)L=mineQ;else if(list.length&&luck>.88&&deck!=='Deep')L=list;
+  const q=L[Math.random()*L.length|0];
+  if(!await save(()=>db.doc('talks/'+id).set({day:today(),at:Date.now(),deck,q:q[0],more:q[1],from:q[2]||'',a:{}})))return;put('talk',{id,deck});
+  if(last&&!Object.keys(last.a||{}).length)db.doc('talks/'+last.id).delete().catch(()=>{})}
+// The two card games share one engine: a card, two answers that open together, and an orange that grows when you match.
+const GAME={draw:['Draw and guess','One draws, the other sees every line appear and guesses.'],same:['Same thought','You both type one thing. Ten times the same makes a whole orange.'],who:['Who of us?','Point at each other and see if you agree.']},CARDS={same:SAME,who:WHOIS};
+const curG=()=>lvNew('g_'+evG,18e5)?lv('g_'+evG):null,startG=()=>evStart();
+function putG(k,g,hit,first,hand){const n=CARDS[k].length;let used=Array.isArray(g?.used)?g.used:[];if(used.length>=n)used=used.slice(-10);const left=[...Array(n).keys()].filter(i=>!used.includes(i)),i=left[Math.random()*left.length|0],sum=((g?.hits||0)>=10&&hand?0:g?.hits||0)+(hit?1:0);
+  put('g_'+k,{id:evId(),i,hits:!hand&&sum>=10?0:sum,n:(first?0:g?.n||0)+1,used:[...used,i]})}
+function newDraw(first){const o=evMate(),d=lv('draw'),by=first||!d||!o?me:d.by===me?o:me,a=[...DRAW.keys()].sort(()=>Math.random()-.5).slice(0,3);evInk=[];put('draw',{id:evId(),by,opts:a,w:-1,st:'pick'})}
+function evDraw(){const s=evS,D=$('dEve'),o=evO(),nm=esc(evNm()),low=esc(evLow());D.dataset.s=s;$('evK').hidden=s==='choose';let h='';
+  const mine=lv('pick_'+me)?.v,his=o&&lvNew('pick_'+o,6e5)?lv('pick_'+o)?.v:'',goD=lv('go');
+  if(s==='choose'){
+    if(o&&mine&&mine===his){evGo(mine);return}
+    if(o&&goD&&lvNew('go',15000)&&goD.id!==evTold){evTold=goD.id;evGo(goD.v);return}
+    const T={talk:['Talk','One question on both phones. Light, silly or deep.'],play:['Play','Three small games. Pick a different one every night.'],night:['Goodnight','A small way to end the call, every time.']};
+    h=`<h2>What do you feel like?</h2><p class="sm">${o?mine?his?`${nm} would rather do something else. Tap theirs, or wait and see.`:`Now ${low} picks. The same one starts it.`:his?`${nm} picked something. Tap the same one and it starts.`:'You both tap one. Pick the same and it starts.':`${nm} is not in the app right now.`}</p><div style="margin-top:14px">`+
+      Object.entries(T).map(([k,v])=>`<button class="evc ${mine===k||his===k?'on has':''}" data-pk="${k}" aria-pressed="${mine===k}"><b>${v[0]}</b><span>${v[1]}</span>${mine===k||his===k?evWhole(isLeft?mine===k:his===k,isLeft?his===k:mine===k):''}</button>`).join('')+'</div>'+
+      (o?'<button class="evl" data-e="any">Surprise us</button>':`<button class="evb" data-e="call">Ask ${low} to join</button>`);
+    const old=talks.filter(t=>Object.keys(t.a||{}).length>1&&Object.values(t.a).some(x=>x.t)).slice(0,40);
+    if(old.length)h+=`<details class="evo"><summary>What you said before</summary><dl>${old.map(t=>`<dt>${esc(t.q)}</dt>`+Object.entries(t.a).filter(x=>x[1].t).map(([i,x])=>`<dd><b>${esc(i===me?'You':Who(i))}</b> ${esc(x.t)}</dd>`).join('')).join('')}</dl></details>`}
+  if(s==='talk'){const t=curTalk(),a=t?.a||{},hi=Object.keys(a).find(i=>i!==me),A=a[me],B=hi&&a[hi],deck=t?.deck||'Light';
+    h=`<div class="evd">${Object.keys(DECKS).map(k=>`<button data-dk="${k}" aria-pressed="${k===deck}">${k}</button>`).join('')}</div>`;
+    if(!t)h+='<h2>Finding a question</h2>';
+    else{h+=`${t.from?`<p class="sm" style="margin:0 0 10px">A question from ${esc(t.from===me?'you':Who(t.from))}</p>`:''}<h2>${esc(t.q)}</h2><div class="bt">`;
+      if(A&&B)h+=`<div class="eva"><b>You</b>${esc(A.t||'Said out loud')}</div><div class="eva o"><b>${nm}</b>${esc(B.t||'Said out loud')}</div><p class="sm">Keep going: ${esc(t.more)}</p><button class="evb l" data-e="next">Next question</button>`;
+      else if(A)h+=`<div class="eva"><b>You</b>${esc(A.t||'Say it out loud')}</div><p class="sm" role="status">${o?`Waiting for ${low}. The answers open together.`:`${nm} is not in the app right now. Your answer stays here.`}</p><button class="evl" data-e="next">Another question</button>`;
+      else h+=`<p class="sm" role="status">${B?`${nm} has answered`:'You both answer, then they open together'}</p><label for="evA">Your answer</label><textarea id="evA" rows="3" maxlength="400" placeholder="Write it, or just say it out loud"></textarea><button class="evb" data-e="ans">I am ready</button><div class="ev2"><button class="evl" data-e="next">Skip this one</button><button class="evl" data-e="own">Write one yourself</button></div>`;
+      h+='</div>'}}
+  if(s==='play'){const gm=lv('game');if(gm?.id&&gm.id!==evGt&&o){evGt=gm.id;if(GAME[gm.g]&&gm.g!==evG){evG=gm.g;evStart();$('dEve').scrollTop=0}}
+    if((lv('pl_'+me)?.g||'')!==evG||!lvNew('pl_'+me,3e4))put('pl_'+me,{g:evG})}
+  if(s==='play'&&!evG){const at=o&&lvNew('pl_'+o,12e4)?lv('pl_'+o)?.g:'';h=`<h2>Which game tonight?</h2><p class="sm">${at?`${nm} is playing ${GAME[at]?.[0]}.`:o?'Tap one and it opens on both phones.':`${nm} is not in the app right now.`}</p><div style="margin-top:14px">${Object.entries(GAME).map(([k,v])=>`<button class="evc ${at===k?'on':''}" data-g="${k}"><b>${v[0]}</b><span>${v[1]}</span></button>`).join('')}</div>`}
+  if(s==='play'&&(evG==='same'||evG==='who')){const g=curG(),ga=i=>i&&lv('ga_'+i)?.id===g?.id?lv('ga_'+i):null,A=g&&ga(me),B=g&&ga(o||other()),K=CARDS[evG];
+    if(!g)h='<h2>Shuffling the cards</h2>';
+    else{const both=A&&B,hit=both&&(evG==='who'?A.t===B.t:!!plain(A.t)&&plain(A.t)===plain(B.t)),ten=g.hits+(hit?1:0)>=10,mineT=i=>i===me?'Me':nm,hisT=i=>i===me?'You':nm;
+      h=`<div class="evs">${slices(Math.min(10,g.hits+(hit?1:0)))}<span>${ten?'A whole orange!':`${g.hits+(hit?1:0)} of 10`}</span></div><h2>${evG==='who'?'Who of us '+esc(K[g.i])+'?':esc(K[g.i])}</h2><div class="bt">`;
+      if(both)h+=`${hit?`<p class="evw">${evG==='who'?'You agree!':'The same thought!'}</p>`:''}<div class="eva"><b>You</b>${esc(evG==='who'?mineT(A.t):A.t)}</div><div class="eva o"><b>${nm}</b>${esc(evG==='who'?hisT(B.t):B.t)}</div>${!hit&&evG==='same'?'<button class="evl" data-gn="hand" style="display:block;margin-inline:auto">That counts as the same</button>':''}<button class="evb" data-gn="${hit?'hit':'next'}">${ten?'Start a new orange':'Next card'}</button>`;
+      else if(A)h+=`<div class="eva"><b>You</b>${esc(evG==='who'?mineT(A.t):A.t)}</div><p class="sm" role="status">${o?`Waiting for ${low}`:`${nm} is not in the app right now`}</p>`;
+      else h+=`<p class="sm" role="status">${B?`${nm} has answered`:evG==='who'?'You both choose, then it opens':'What does '+low+' type right now?'}</p>`+(evG==='who'?`<div class="evy"><button class="evb" data-wv="${esc(me)}">Me</button><button class="evb" data-wv="${esc(o||other()||'o')}">${nm}</button></div>`:`<form class="evg" id="evF2"><input id="evW2" maxlength="40" required autocomplete="off" aria-label="Your answer" placeholder="One thing"><button class="evb">Send</button></form>`)+'<button class="evl" data-gn="next" style="display:block;margin-inline:auto">Another card</button>';
+      h+='</div>'}}
+  if(s==='play'&&evG==='draw'){const d=curDraw(),w=d&&DRAW[d.w];
+    if(!d)h='<h2>Getting the pencils</h2>';
+    else if(d.st==='pick')h=d.by===me?`<h2>Pick what you draw</h2><p class="sm">${nm} cannot see this.</p><div style="margin-top:14px">${(d.opts||[]).filter(i=>DRAW[i]).map(i=>`<button class="evc" data-wd="${i}"><b>${esc(DRAW[i][0])}</b><span>${esc(DRAW[i][1])}, ${esc(DRAW[i][2])}</span></button>`).join('')}</div>`:`<h2>${nm} is picking a word</h2><p class="sm">You guess. In English, Spanish or Dutch, all three count.</p>`;
+    else{const won=d.st!=='draw',dr=d.by===me;h=`<h2 style="font-size:32px">${won?d.st==='won'?dr?`${nm} got it!`:'You got it!':'Here is what it was':dr?`Draw: ${esc(w?.[0])}`:'What is it?'}</h2>${won&&w?`<p class="sm">${esc(w[0])}, ${esc(w[1])}, ${esc(w[2])}</p>`:''}<svg id="evP" class="${dr&&!won?'me':''}" viewBox="0 0 340 340" role="img" aria-label="The drawing" data-id="${esc(d.id)}"><g id="evI" fill="none" stroke-linecap="round" stroke-linejoin="round"></g></svg>`+
+      (won?'<button class="evb" data-e="round">Swap and play again</button>':dr?`<div class="evp">${INK.slice(0,6).map((c,i)=>`<button data-ec="${i}" aria-label="Colour ${i+1}" aria-pressed="${i===evC}"><i style="background:${c}"></i></button>`).join('')}</div><div id="evG" role="status"></div><div style="display:flex;justify-content:center;gap:26px"><button class="evl" data-e="undo">Undo</button><button class="evl" data-e="clear">Start over</button><button class="evl" data-e="skip">Other word</button></div>`
+      :`<div id="evG"></div><form class="evg" id="evF"><input id="evW" maxlength="40" required autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="Your guess" placeholder="Your guess"><button class="evb">Guess</button></form><button class="evl" data-e="tell">Tell me</button>`)}}
+  if(s==='night'){const nt=lv('night');if(nt?.at&&nt.at!==evN0)evDone=true;const on=evHold,ho=o&&lvNew('hold_'+o,12000)&&lv('hold_'+o)?.on===true;
+    if(on&&ho&&!evDone){evDone=true;put('night',{day:today()});letGo()}
+    const n=tripNow();
+    h=`<h2>${evDone?'Sleep well, you two':'Say goodnight together'}</h2><div class="evn ${evDone?'on':''}">${slice2(false,!evDone&&!(isLeft?on:ho))}${slice2(true,!evDone&&!(isLeft?ho:on))}</div><p style="font-size:20px;text-wrap:balance;min-height:56px;margin:0" role="status">${evDone?n?.n>0?`In ${n.n} ${n.n===1?'day':'days'} you say it in person`:'Until tomorrow':!o?`${nm} is not here right now`:ho?`${nm} is already holding on`:on?`Now ${low}`:'You both keep a thumb on the button'}</p><div class="bt">${evDone?'<button class="evb l" data-e="bye">Goodnight</button>':o?`<button id="evH" class="${on?'dn':''}">Hold your thumb here</button>`:`<button class="evb l" data-e="gn">Leave ${low} a goodnight</button>`}</div>`}
+  const B=$('evB'),keep=['evA','evW','evW2'].map(i=>[i,$(i)?.value,document.activeElement?.id===i]),qk=s+evG+(curTalk()?.id||'')+(curDraw()?.id||'')+(curG()?.id||'');
+  // The button that is being held stays in place, so the thumb never loses it.
+  if(s==='night'&&evHold&&$('evH')&&!evDone){const t=document.createElement('div');t.innerHTML=h;setHtml(B.querySelector('.evn'),t.querySelector('.evn').innerHTML);B.querySelector('[role=status]').textContent=t.querySelector('[role=status]').textContent;$('evH').classList.add('dn');return}
+  if(B._h!==h){const same=B._k===qk;setHtml(B,h);B._k=qk;if(same)keep.forEach(([i,v,f])=>{if($(i)&&v)$(i).value=v;if(f)$(i)?.focus({preventScroll:true})})}
+  if($('evF2'))$('evF2').onsubmit=e=>{e.preventDefault();const g=curG(),v=$('evW2').value.trim();if(g&&v)put('ga_'+me,{id:g.id,t:v})};
+  if(s==='play'&&evG==='draw'){const d=curDraw(),dr=d?.by===me,ik=lv('ink');if($('evI')){if(dr&&d.st==='draw'){if(!evInk.length&&ik?.id===d.id&&!B._w){evInk=ik.ink?.slice()||[];evShow()}evPad()}else setHtml($('evI'),ik?.id===d.id?strokes(ik):'')}
+    if($('evG'))setHtml($('evG'),lv('guess')?.id===d.id?(lv('guess').list||[]).slice(-6).map(g=>`<span>${esc(g)}</span>`).join(''):'')}
+  if($('evF'))$('evF').onsubmit=e=>{e.preventDefault();const d=curDraw(),v=$('evW').value.trim();if(!v||!d)return;const g=lv('guess'),L=[...(g?.id===d.id?g.list||[]:[]),v];$('evW').value='';put('guess',{id:d.id,list:L.slice(-20)});if(DRAW[d.w]?.some(x=>plain(x)===plain(v)))put('draw',{...d,st:'won'})};
+  const H=$('evH');if(H){H.onpointerdown=e=>{e.preventDefault();H.setPointerCapture?.(e.pointerId);if(evHold)return;put('hold_'+me,{on:true});evHold=setInterval(()=>put('hold_'+me,{on:true}),5000);H.classList.add('dn');evDraw()};H.onpointerup=H.onpointercancel=letGo;H.oncontextmenu=e=>e.preventDefault();
+    H.onkeydown=e=>{if((e.key===' '||e.key==='Enter')&&!e.repeat&&!evHold){e.preventDefault();put('hold_'+me,{on:true});evHold=setInterval(()=>put('hold_'+me,{on:true}),5000);evDraw()}};H.onkeyup=letGo}}
+function letGo(){if(!evHold)return;clearInterval(evHold);evHold=null;put('hold_'+me,{on:false});if(evS==='night'&&$('dEve').open)setTimeout(evDraw)}
+const evShow=()=>{if($('evI')){$('evI')._h=null;$('evI').innerHTML=strokes({ink:evInk})}};
+let evT=0;const evSend=()=>{clearTimeout(evT);evT=setTimeout(()=>{const d=curDraw();if(d?.by===me)put('ink',{id:d.id,ink:evInk.map(k=>({...k}))})},180)};
+function evPad(){const P=$('evP');if(P._on)return;P._on=true;evShow();let k=null,l=null;const at=e=>{const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(P.getScreenCTM().inverse());return[p.x,p.y].map(n=>Math.max(0,Math.min(340,Math.round(n))))};
+  P.onpointerdown=e=>{if(!e.isPrimary)return;e.preventDefault();P.setPointerCapture?.(e.pointerId);l=at(e);k={c:evC,w:0,p:l+' '+l};evInk.push(k);evShow();evSend()};
+  P.onpointermove=e=>{if(!k||!e.isPrimary)return;const a=at(e);if(Math.hypot(a[0]-l[0],a[1]-l[1])<3||k.p.length>6000)return;l=a;k.p+=' '+a;$('evI').lastElementChild?.setAttribute('points',k.p);if(!P._t){P._t=setTimeout(()=>{P._t=0;evSend()},120)}};
+  P.onpointerup=P.onpointercancel=()=>{k=null;evSend()}}
+$('evB').onclick=async e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset,D=curDraw();
+  if(d.pk){if(!evO()){toast(`Ask ${evLow()} to join first`);return}put('pick_'+me,{v:lv('pick_'+me)?.v===d.pk?'':d.pk});return}
+  if(d.dk){if(busy)return;busy=true;await newTalk(d.dk);busy=false;return}
+  if(d.wd&&D){evInk=[];put('ink',{id:D.id,ink:[]});put('draw',{...D,w:+d.wd,st:'draw'});return}
+  if(d.ec){evC=+d.ec;$('evB').querySelectorAll('[data-ec]').forEach(x=>x.setAttribute('aria-pressed',+x.dataset.ec===evC));return}
+  const a=d.e;
+  if(a==='any'){const id=evId(),v=Math.random()<.5?'talk':'play';put('go',{id,v})}
+  if(a==='call'){b.disabled=true;await save(()=>db.doc('live/call_'+me).set({at:Date.now()}));b.textContent='Asked!'}
+  if(a==='gn'){b.disabled=true;if(await save(()=>db.doc('live/gn_'+me).set({at:Date.now()})))b.textContent='Sent. Sleep well'}
+  if(a==='ans'){const t=curTalk();if(t&&!busy){busy=true;await save(()=>db.doc('talks/'+t.id).update({a:{[me]:{t:$('evA').value.trim()}}}));busy=false}}
+  if(a==='next'&&!busy){busy=true;b.disabled=true;await newTalk(curTalk()?.deck||'Light');b.disabled=false;busy=false}
+  if(a==='own'){$('owQ').value='';open('dOwn');return}
+  if(d.g){evG=d.g;const id=evId();evGt=id;put('game',{id,g:d.g});startG();evDraw();return}
+  if(d.gn){const g=lv('g_'+evG);if(g)putG(evG,g,d.gn!=='next',false,d.gn==='hand');return}
+  if(d.wv!=null){const g=lv('g_who');if(g)put('ga_'+me,{id:g.id,t:d.wv});return}
+  if(a==='round')newDraw();
+  if(a==='undo'){evInk.pop();evShow();evSend()}if(a==='clear'){evInk=[];evShow();evSend()}
+  if(a==='skip'&&D){evInk=[];put('draw',{...D,id:evId(),st:'pick',opts:[...DRAW.keys()].sort(()=>Math.random()-.5).slice(0,3)})}
+  if(a==='tell'&&D)put('draw',{...D,st:'told'});
+  if(a==='bye')$('dEve').close()};
+$('evK').onclick=()=>{if(evS==='play'&&evG){evG='';evGt=lv('game')?.id||'';$('dEve').scrollTop=0;evDraw()}else evGo('choose')};
+$('fOwn').onsubmit=async e=>{e.preventDefault();const q=$('owQ').value.trim();if(!q||busy)return;busy=true;if(await save(()=>db.collection('ownq').add({q,by:me,at:Date.now()}))){$('dOwn').close();toast('It will pop up on an evening')}busy=false};$('evX').onclick=()=>$('dEve').close();$('dEve').addEventListener('close',()=>{letGo();evS='';if(liveUp){put('pick_'+me,{v:''});if(lv('pl_'+me)?.g)put('pl_'+me,{g:''})}$('evB')._h=null});
+$('both').onclick=$('eveGo').onclick=evOpen;
+
+/* ---------- The next time you see each other ---------- */
+function tripNow(){const L=[...extra.map(p=>({id:p.id,c:'places',name:p.name,day:p.date})),...items.filter(x=>x.w==='dates').map(x=>({id:x.id,c:'items',name:x.title,day:x.day,end:x.end}))].filter(x=>isDay(x.day)),t=today();
+  const inIt=L.find(x=>isDay(x.end)&&x.day<=t&&x.end>=t);if(inIt)return{...inIt,n:0};const x=L.filter(x=>x.day>=t).sort((a,b)=>a.day<b.day?-1:1)[0];return x?{...x,n:num(x.day)-num(t)}:null}
+const dayNm=d=>new Date(d+'T12:00').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'});
+function drawTrip(){const x=tripNow(),T=$('trip');T.hidden=!ready||(!x&&ro);T.className=!x?'no':x.n<1?'w':'';
+  setHtml(T,!x?'<span>When do you see each other again?</span><i>Pick a date</i>':x.n<1?`<b>${x.day===today()?'Today':'Together'}</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20C6 15.500 3.500 12.500 3.500 9A4.300 4.300 0 0 1 12 7.500 4.300 4.300 0 0 1 20.500 9C20.500 12.500 18 15.500 12 20Z"/></svg>`:`<b>${x.n}</b><span>${x.n===1?'day':'days'} until you see each other<small>${esc(x.name)}, ${esc(dayNm(x.day))}</small></span>`)}
+$('trip').onclick=()=>{const x=tripNow();$('tpN').value=x?.name||(isLeft?'Barcelona':'Amsterdam');$('tpD').value=x?.day||'';$('tpD').min=x&&x.day<today()?x.day:today();$('tpE').value=x?.end||'';$('tpEb').hidden=x?.c==='places';$('tpX').hidden=!x;$('dTrip').dataset.i=x?x.c+'/'+x.id:'';open('dTrip')};
+$('fTrip').onsubmit=async e=>{e.preventDefault();if(busy)return;const i=$('dTrip').dataset.i,name=$('tpN').value.trim(),day=$('tpD').value,end=$('tpE').value;if(!name||!isDay(day))return;if(end&&end<day){toast('The last day is before the first day.');return}busy=true;
+  if(await save(()=>i.startsWith('places/')?db.doc(i).update({name,date:day}):i?db.doc(i).update({title:name,day,end}):db.collection('items').add({w:'dates',by:me,at:Date.now(),title:name,day,end}))){$('dTrip').close();drawTrip()}busy=false};
+$('tpX').onclick=async()=>{const i=$('dTrip').dataset.i;if(!i||busy)return;busy=true;const old=items.find(x=>'items/'+x.id===i);if(await save(()=>i.startsWith('places/')?db.doc(i).update({date:''}):db.doc(i).delete())){$('dTrip').close();if(old){const{id,...v}=old;toast('Date removed','Undo',()=>save(()=>db.doc(i).set(v)))}}busy=false};
+
 /* ---------- Pick one for us ---------- */
 let lastPick;
 function pick(){const a=all.filter(w=>!w.stuck&&(!page||pl(w.page).id===page)),b=a.filter(w=>w.id!==lastPick),w=(b.length?b:a)[Math.random()*(b.length||a.length)|0];if(!w)return;lastPick=w.id;const c=card(w,false);c.classList.add('pop');$('one').replaceChildren(c);$('pMsg').textContent='Tap it to see the details.';$('pGo').disabled=a.length<2}
@@ -1037,12 +1732,15 @@ drawToday();draw();window.speechSynthesis?.addEventListener?.('voiceschanged',()
   if(!db){clearTimeout(slow);$('count').textContent='Your list could not open';note('Log in again to see your list.');return}
   me=await user?.id?.()??null;if(await user?.isOwner?.()===false){isLeft=false;$('cA').textContent='Barcelona';$('cB').textContent='Amsterdam'}ro=await user?.can?.('data.write')===false;
   const lost=()=>{clearTimeout(slow);ready=false;note('The connection was lost. Reload the page to try again.')};
-  const who2=async ids=>{ids=[...new Set(ids)].filter(i=>i&&!(i in names));if(!ids.length||!user?.profiles)return;const p=await user.profiles(ids).catch(()=>({}));ids.forEach(i=>names[i]=String(p[i]?.name||'').split(' ')[0]);drawToday();if($('dView').open)fill()};
+  const who2=async ids=>{ids=[...new Set(ids)].filter(i=>i&&!(i in names));if(!ids.length||!user?.profiles)return;const p=await user.profiles(ids).catch(()=>({}));ids.forEach(i=>names[i]=String(p[i]?.name||'').split(' ')[0]);drawToday();drawEve();if($('dView').open)fill()};
   db.collection('places').onSnapshot(q=>{extra=q.docs.map(d=>({...d.data(),id:d.id})).sort((a,b)=>(a.created||0)-(b.created||0));draw()},lost);
   for(const[c,set]of[['quiz',v=>quiz=v],['evening',v=>eve=v],['love',v=>love=v],['mood',v=>moods=v]])db.collection(c).orderBy('day','desc').limit(1000).onSnapshot(q=>{set(q.docs.map(d=>d.data()));drawToday();who2([...quiz,...eve,...love,...moods].map(a=>a.by))},lost);
   db.collection('widgets').onSnapshot(q=>{onW=q.docs.filter(d=>d.data().on===true).map(d=>d.id);drawWidgets()},lost);
   for(const[c,set]of[['items',v=>items=v],['games',v=>games=v]])db.collection(c).orderBy('at','desc').limit(1000).onSnapshot(q=>{set(q.docs.map(d=>({...d.data(),id:d.id})));drawWidgets();draw();who2([...items,...games].map(x=>x.by))},lost);
   if(me)db.collection('data/users/'+me).onSnapshot(q=>{myKg=q.docs.map(d=>({...d.data(),id:d.id})).filter(x=>isDay(x.day)&&x.kg>0);drawWidgets()},()=>{});
+  db.collection('live').onSnapshot(q=>{setLive(q);who2(q.docs.map(d=>d.id).filter(i=>i.startsWith('here_')).map(i=>i.slice(5)))},()=>{});
+  db.collection('ownq').orderBy('at','desc').limit(500).onSnapshot(q=>{ownq=q.docs.map(d=>d.data())},()=>{});
+  db.collection('talks').orderBy('at','desc').limit(1000).onSnapshot(q=>{talks=q.docs.map(d=>({...d.data(),id:d.id}));drawEve()},()=>{});
   db.collection('people').onSnapshot(q=>{people=q.docs.map(d=>({...d.data(),id:d.id}));drawToday()},lost);
   db.collection('wishes').onSnapshot(q=>{
     if(!q.metadata.fromCache){clearTimeout(slow);ready=true;note(ro?'You can look around, but only Editors can add and complete wishes.':'')}
