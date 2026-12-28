@@ -349,6 +349,8 @@ dialog:not(#dEve):not(:has(textarea:not([hidden] *,[hidden]),input:not([hidden] 
 .night .gg button:not([data-act=talk]){background:#3b1a3c;color:var(--ink)}.night .gg button:not([data-act=talk]):nth-child(4n+2),.night .gg button:not([data-act=talk]):nth-child(4n+5){background:#57264a}.night .gg button:not([data-act=talk]) span{color:var(--soft)}.night .gg .dk{stroke:#ffb46e}
 #evB .pad{margin-top:12px}#evB #pad{max-height:min(46vh,430px)}#evB .pens{margin-bottom:12px}#evB .pens div:first-child [data-c]{width:100%;max-width:44px}#evB .evw2{margin-top:16px;padding:8px;border-radius:28px;background:#fffaf3}#evB .whole{display:block;width:100%;height:auto;border-radius:22px;background:#fff}#evB figure{margin:16px 0 0}#evB figcaption{margin-top:6px;font-size:15px}
 #evB .wd{justify-content:flex-start;margin:22px 0!important;font-size:34px;letter-spacing:0}#evB .wd u{min-width:26px}#evB .kb button{min-height:52px;background:#fff8ee;font-size:19px}#evB .kb .yes{background:#d5dbab;opacity:1}#evB .kb .no{background:none;color:#b98a68}
+.qz{display:grid;gap:8px;margin:10px 0 12px}.qz button{display:flex;flex-wrap:wrap;align-items:center;gap:6px;min-height:58px;padding:10px 12px 10px 22px;border:0;border-radius:29px;background:#fff8ee;color:#4a1c0a;font:500 18px/1.2 var(--head);letter-spacing:-.015em;text-align:left;cursor:pointer;opacity:1}.qz b{flex:1 1 40%;font-weight:500}.qz i,.qz u{padding:5px 11px;border-radius:99px;background:#fffaf3;font:500 14px/1.2 "Inter Tight",sans-serif;letter-spacing:0;text-decoration:none}.qz i{background:none;padding-inline:4px}.qz .me{background:#ffbb82}.qz .yes{background:#d5dbab;color:#2c3612}.qz .no{background:#f3c0ad;color:#5b1408}.qz.set button:not(.me),.qz.open button:not(.yes,.no){opacity:.6}
+.gg button[data-e=any]{grid-column:1/-1;position:relative;min-height:96px;justify-content:center;padding:18px 150px 18px 20px}.gg [data-e=any] svg{position:absolute;right:4px;top:50%;margin:-38px 0 0}.gg [data-e=any] b{margin:0}
 .evt20{display:grid;grid-template-columns:repeat(10,1fr);gap:7px;margin-bottom:26px}.evt20 i{aspect-ratio:1;border-radius:50%;background:#fff3e2}.evt20 .on{background:#f0762a}.ev3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.ev3 .evb{padding-inline:6px;min-height:76px}.evy.t.s .evb{font-size:23px;line-height:1.12;padding:14px 20px}.gg.off [data-e]{pointer-events:auto}
 #evB h2.q{font-size:32px;line-height:1.12;letter-spacing:-.03em}.evy.t{grid-template-columns:1fr}.evy.t .evb{min-height:104px;margin-top:0;font-size:28px;letter-spacing:-.03em}.eve{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:14px;padding-top:12px}.eve svg{width:min(62vw,250px);height:auto;animation:ripe .9s cubic-bezier(.2,1.3,.4,1)}@keyframes ripe{from{transform:scale(.3) rotate(-90deg);opacity:0}}.eve p{margin:0;font-size:19px;line-height:1.35;max-width:300px;text-wrap:balance}
 .evr{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:28px}.evr span{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:12px 18px;border-radius:22px;background:#fff8ee;font-weight:500;overflow:hidden}.evr span+span{background:#ffd2a3}.evr b{font-size:32px;line-height:1;font-weight:500;letter-spacing:-.04em}
@@ -407,7 +409,7 @@ html.night{color-scheme:dark;--paper:#2a1030;--card:#43203f;--ink:#ffeedd;--soft
 </dialog>
 <div id="toast" role="status" hidden><span></span><button hidden></button></div>
 
-<script src="supabase.js"></script><script src="config.js"></script><script src="store.js?v=18"></script>
+<script src="supabase.js"></script><script src="config.js"></script><script src="store.js?v=19"></script>
 <script>
 {
 /* ---------- Things you can easily change ---------- */
@@ -1897,9 +1899,10 @@ hang:s('<g fill="none" stroke="#e8601f" stroke-width="5" stroke-linecap="round">
 pers:s('<circle cx="66" cy="33" r="22" fill="#e8601f"/><path d="M24 86a42 30 0 0 1 84 0Z" fill="#a8330a"/><path d="M59 28a7.500 7.500 0 1 1 10.500 7c-2.500 1.200-3 2.300-3 4.500M66.500 45.500v.1" fill="none" stroke="#fff0dc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>'),
 half:s('<g transform="translate(34 6) scale(.195)"><use href="#iL"/></g><path class="dk" d="M80 7A38 38 0 0 1 80 83" fill="none" stroke="#a8330a" stroke-width="4" stroke-linecap="round" stroke-dasharray=".1 9"/>'),
 any:s('<use href="#iB" x="18" y="34"/><use href="#iB" x="56" y="34"/><use href="#iB" x="37" y="4"/>'),
+quiz:s('<path d="M52 12h46v24a23 23 0 0 1-46 0Z" fill="#e8601f"/><path d="M52 18H36c0 16 6 24 18 25M98 18h16c0 16-6 24-18 25" fill="none" stroke="#ffb25e" stroke-width="5.500" stroke-linecap="round"/><path d="M75 58v13M58 79h34" fill="none" stroke="#a8330a" stroke-width="8" stroke-linecap="round"/><path d="M66 33l6.500 6.500L85 27" fill="none" stroke="#fff0dc" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>'),
 draw:s('<path d="M18 58C34 8 52 12 48 42S70 78 84 44 106 18 112 40 122 60 134 48" fill="none" stroke="#e8601f" stroke-width="7" stroke-linecap="round"/>')}))(x=>`<svg viewBox="0 0 150 90" aria-hidden="true">${x}</svg>`);
 // What you can do together. Whoever taps starts it on both phones.
-const ACT={talk:['Talk','300 questions. Light, silly, deep or what if.','300 questions, from silly to deep'],who:['Who of us?','Point at each other and see if you agree.','Do you agree?'],that:['This or that','Two choices, one tap. Do you pick the same?','Two choices, one tap'],desc:['Say it without saying it','Describe a word out loud, the other one guesses.','Explain, guess, swap'],race:['Go and get it','Find something at home. The first one back wins.','First one back wins'],same:['Same thought','You both type one thing. Is it the same?','You both type one thing'],draw:['Draw and guess','One draws, the other sees every line appear.','Every line appears live'],hang:['Guess the word','','A wrong letter costs a slice'],pers:['Who am I?','','Twenty questions'],half:['The other half','','You each draw one half']};
+const ACT={talk:['Talk','300 questions. Light, silly, deep or what if.','300 questions, from silly to deep'],who:['Who of us?','Point at each other and see if you agree.','Do you agree?'],quiz:['The big quiz','','First to 10 right wins'],that:['This or that','Two choices, one tap. Do you pick the same?','Two choices, one tap'],desc:['Say it without saying it','Describe a word out loud, the other one guesses.','Explain, guess, swap'],race:['Go and get it','Find something at home. The first one back wins.','First one back wins'],same:['Same thought','You both type one thing. Is it the same?','You both type one thing'],draw:['Draw and guess','One draws, the other sees every line appear.','Every line appears live'],hang:['Guess the word','','A wrong letter costs a slice'],pers:['Who am I?','','Twenty questions'],half:['The other half','','You each draw one half']};
 let halfN=0,halfT=null;const hisHalf=n=>ours('half').find(x=>x.round===n&&x.by!==me);
 function evGo(k,init){calm();if(k==='half'){halfN=roundNow();halfT=hisHalf(halfN)||null;ink=[]}if(k==='choose'){evS='choose';evG='';if(lv('pl_'+me)?.g)put('pl_'+me,{g:''});if($('dEve').open){$('dEve').close();return}evDraw();return}
   evS=k==='talk'?'talk':'play';evG=k==='talk'?'':k;evInk=[];if(!$('dEve').open)open('dEve');evStart(k,init);$('dEve').scrollTop=0;evDraw()}
@@ -1915,7 +1918,196 @@ async function newTalk(deck){const last=curTalk(),when=new Map,id=evId();[...tal
   if(!await save(()=>db.doc('talks/'+id).set({day:today(),at:Date.now(),deck,q:q[0],more:q[1],from:q[2]||'',a:{}})))return;put('talk',{id,deck});
   if(last&&!Object.keys(last.a||{}).length)db.doc('talks/'+last.id).delete().catch(()=>{})}
 // The games share one engine: a card, a score that fills an orange, and an ending.
-const CARDS={same:SAME,who:WHOIS,that:[...THAT,...PAIRS.filter(x=>x[0]!=='Live by the sea').map(x=>[...x,1])],desc:DESC,race:FIND},AGREE=['same','who','that'];
+// General knowledge. The first answer is the right one, the app mixes them.
+const QUIZQ=`What is the capital of Australia?|Canberra|Sydney|Melbourne|Perth
+What is the capital of Canada?|Ottawa|Toronto|Montreal|Vancouver
+What is the capital of Turkey?|Ankara|Istanbul|Izmir|Antalya
+What is the capital of Morocco?|Rabat|Casablanca|Marrakesh|Fez
+What is the capital of New Zealand?|Wellington|Auckland|Christchurch|Queenstown
+What is the capital of Iceland?|Reykjavik|Oslo|Nuuk|Helsinki
+What is the capital of Hungary?|Budapest|Bucharest|Prague|Vienna
+What is the capital of Vietnam?|Hanoi|Ho Chi Minh City|Bangkok|Da Nang
+What is the capital of Peru?|Lima|Cusco|Quito|La Paz
+What is the capital of the Netherlands?|Amsterdam|The Hague|Rotterdam|Utrecht
+Which river runs through Paris?|The Seine|The Rhône|The Loire|The Thames
+Which river runs through Budapest?|The Danube|The Rhine|The Vistula|The Elbe
+What is the largest ocean on Earth?|The Pacific|The Atlantic|The Indian Ocean|The Arctic
+What is the smallest country in the world?|Vatican City|Monaco|San Marino|Malta
+Which country has the largest land area?|Russia|Canada|China|The United States
+On which continent is Egypt mostly located?|Africa|Asia|Europe|South America
+Which mountain is the highest above sea level?|Mount Everest|K2|Mont Blanc|Kilimanjaro
+In which country is Kilimanjaro?|Tanzania|Kenya|Ethiopia|Uganda
+In which country would you find Machu Picchu?|Peru|Bolivia|Mexico|Ecuador
+In which country would you find Petra?|Jordan|Egypt|Lebanon|Morocco
+In which country would you find Angkor Wat?|Cambodia|Thailand|Vietnam|Indonesia
+Which sea lies between Europe and Africa?|The Mediterranean|The Black Sea|The Red Sea|The Baltic Sea
+What is the highest mountain in Spain?|Teide|Mulhacén|Aneto|Montserrat
+On which island is Teide?|Tenerife|Mallorca|Gran Canaria|Ibiza
+In which Spanish city is the Alhambra?|Granada|Seville|Córdoba|Málaga
+In which Spanish city is the Prado museum?|Madrid|Barcelona|Bilbao|Valencia
+In which Spanish city is the Guggenheim Museum designed by Frank Gehry?|Bilbao|Madrid|San Sebastián|Zaragoza
+Who designed the Sagrada Família as we know it?|Antoni Gaudí|Salvador Dalí|Joan Miró|Santiago Calatrava
+In which Spanish town do people throw tomatoes at La Tomatina?|Buñol|Pamplona|Ronda|Toledo
+Which city is known for running with the bulls at San Fermín?|Pamplona|Seville|Burgos|Salamanca
+Which Dutch city has the largest port in Europe?|Rotterdam|Amsterdam|Vlissingen|Den Helder
+In which Dutch city does the government sit?|The Hague|Amsterdam|Utrecht|Arnhem
+Which Dutch city has the Dom Tower?|Utrecht|Groningen|Maastricht|Haarlem
+What is the Dutch king’s birthday party called?|King’s Day|Orange Day|Tulip Day|Crown Day
+On which date is Sant Jordi celebrated in Catalonia?|23 April|11 September|24 June|6 January
+What do people traditionally give each other on Sant Jordi?|Books and roses|Oranges and wine|Chocolate and candles|Shoes and hats
+Who painted The Night Watch?|Rembrandt|Vermeer|Van Gogh|Frans Hals
+Who painted Girl with a Pearl Earring?|Johannes Vermeer|Rembrandt|Jan Steen|Piet Mondrian
+Who painted Guernica?|Pablo Picasso|Salvador Dalí|Francisco Goya|Joan Miró
+Who painted Las Meninas?|Diego Velázquez|Francisco Goya|El Greco|Pablo Picasso
+Who painted the melting clocks in The Persistence of Memory?|Salvador Dalí|René Magritte|Joan Miró|Max Ernst
+Who painted The Starry Night?|Vincent van Gogh|Claude Monet|Paul Cézanne|Edvard Munch
+Who painted The Scream?|Edvard Munch|Gustav Klimt|Egon Schiele|Vincent van Gogh
+Who painted The Kiss, full of gold leaf?|Gustav Klimt|Edvard Munch|Henri Matisse|Marc Chagall
+In which museum does the Mona Lisa hang?|The Louvre|The Uffizi|The Prado|The Vatican Museums
+Who painted the ceiling of the Sistine Chapel?|Michelangelo|Raphael|Leonardo da Vinci|Caravaggio
+In which city is the Uffizi gallery?|Florence|Rome|Venice|Milan
+Who wrote Don Quixote?|Miguel de Cervantes|Lope de Vega|Federico García Lorca|Gabriel García Márquez
+Who wrote Romeo and Juliet?|William Shakespeare|Charles Dickens|Jane Austen|Oscar Wilde
+Who wrote Pride and Prejudice?|Jane Austen|Emily Brontë|Virginia Woolf|Mary Shelley
+Who wrote Frankenstein?|Mary Shelley|Bram Stoker|Edgar Allan Poe|Emily Brontë
+Who wrote The Little Prince?|Antoine de Saint-Exupéry|Jules Verne|Victor Hugo|Albert Camus
+Who wrote One Hundred Years of Solitude?|Gabriel García Márquez|Isabel Allende|Pablo Neruda|Jorge Luis Borges
+Who wrote 1984?|George Orwell|Aldous Huxley|Ray Bradbury|H. G. Wells
+In which city did Anne Frank write her diary?|Amsterdam|Berlin|Rotterdam|Frankfurt
+Which detective lives at 221B Baker Street?|Sherlock Holmes|Hercule Poirot|Miss Marple|Philip Marlowe
+Which Roman emperor wrote the Meditations?|Marcus Aurelius|Nero|Augustus|Hadrian
+Who was the teacher of Alexander the Great?|Aristotle|Socrates|Plato|Epicurus
+Who was the teacher of Plato?|Socrates|Aristotle|Pythagoras|Homer
+Which planet is closest to the Sun?|Mercury|Venus|Mars|Earth
+Which planet is the largest in our solar system?|Jupiter|Saturn|Neptune|Uranus
+Which planet is known as the Red Planet?|Mars|Venus|Mercury|Jupiter
+Which planet is the hottest in our solar system?|Venus|Mercury|Mars|Jupiter
+How long does sunlight take to reach Earth?|About 8 minutes|About 8 seconds|About 8 hours|About 1 second
+Who was the first person to walk on the Moon?|Neil Armstrong|Buzz Aldrin|Yuri Gagarin|Michael Collins
+In which year did people first walk on the Moon?|1969|1959|1972|1981
+Who was the first human in space?|Yuri Gagarin|Neil Armstrong|Valentina Tereshkova|John Glenn
+What is the chemical symbol for gold?|Au|Ag|Go|Gd
+What is the chemical symbol for iron?|Fe|Ir|In|I
+What is H₂O better known as?|Water|Salt|Oxygen|Hydrogen
+Which gas makes up most of the air we breathe?|Nitrogen|Oxygen|Carbon dioxide|Argon
+What is the hardest natural material?|Diamond|Quartz|Granite|Steel
+At how many degrees Celsius does water boil at sea level?|100|90|120|212
+How many bones does an adult human body usually have?|206|106|306|412
+What is the largest organ of the human body?|The skin|The liver|The lungs|The brain
+Which organ pumps blood through your body?|The heart|The lungs|The kidneys|The liver
+How many chambers does a human heart have?|4|2|3|6
+Where in the body is the smallest bone?|In the ear|In the hand|In the foot|In the nose
+How many teeth does an adult usually have, wisdom teeth included?|32|28|30|36
+Which vitamin does your skin make in sunlight?|Vitamin D|Vitamin C|Vitamin A|Vitamin B12
+Which blood type is known as the universal donor for red blood cells?|O negative|AB positive|A positive|B negative
+Who discovered penicillin?|Alexander Fleming|Louis Pasteur|Marie Curie|Robert Koch
+Who came up with the theory of general relativity?|Albert Einstein|Isaac Newton|Niels Bohr|Galileo Galilei
+Which two sciences did Marie Curie win Nobel Prizes in?|Physics and chemistry|Physics and medicine|Chemistry and medicine|Physics and mathematics
+Which book made Charles Darwin famous?|On the Origin of Species|The Selfish Gene|Principia|Silent Spring
+What is the largest animal that has ever lived, as far as we know?|The blue whale|The African elephant|The megalodon|The T. rex
+Which land animal is the fastest?|The cheetah|The lion|The horse|The greyhound
+Which animal is the tallest?|The giraffe|The elephant|The ostrich|The camel
+How many hearts does an octopus have?|3|1|2|8
+How many legs does a spider have?|8|6|10|12
+What do you call a baby kangaroo?|A joey|A cub|A pup|A kit
+Which bird cannot fly but swims very well?|The penguin|The pelican|The seagull|The heron
+Which mammal can truly fly?|The bat|The flying squirrel|The colugo|The sugar glider
+What is a group of lions called?|A pride|A pack|A herd|A school
+What do pandas mostly eat?|Bamboo|Fish|Berries|Honey
+Why are flamingos pink?|Because of their food|Because of the sun|Because of cold water|Because they are born pink
+Which insect makes honey?|The bee|The wasp|The ant|The butterfly
+From which plant does tequila come?|Agave|Corn|Sugar cane|Aloe vera
+What is the main ingredient of hummus?|Chickpeas|Lentils|White beans|Aubergine
+What is the main ingredient of guacamole?|Avocado|Cucumber|Green pepper|Peas
+Which spice gives paella its yellow colour?|Saffron|Cumin|Cinnamon|Nutmeg
+From which Spanish region does paella come?|Valencia|Galicia|Andalusia|The Basque Country
+What are calçots?|A kind of spring onion|A kind of sausage|A kind of cheese|A kind of mushroom
+What is gazpacho?|A cold soup|A sweet pastry|A fish dish|A kind of ham
+Which nut is used to make marzipan?|Almond|Hazelnut|Walnut|Pistachio
+What is sushi rice seasoned with?|Rice vinegar|Soy sauce|Fish sauce|Lemon juice
+From which country does the croissant’s ancestor, the kipferl, come?|Austria|France|Italy|Belgium
+Which country does feta come from?|Greece|Italy|Bulgaria|Cyprus
+Which Dutch town gave its name to a famous yellow cheese?|Gouda|Delft|Leiden|Zwolle
+What is tofu made from?|Soybeans|Rice|Milk|Wheat
+Which fruit has its seeds on the outside?|The strawberry|The raspberry|The kiwi|The fig
+Which fruit is dried to make raisins?|Grapes|Plums|Apricots|Figs
+In which year did the Berlin Wall fall?|1989|1979|1991|1961
+In which year did the Second World War end?|1945|1939|1943|1950
+In which year did the First World War begin?|1914|1918|1905|1939
+In which year did the Titanic sink?|1912|1902|1922|1898
+In which year did Columbus first reach the Americas?|1492|1592|1392|1776
+In which year did the French Revolution begin?|1789|1689|1848|1815
+In which year did the euro notes and coins arrive?|2002|1995|1999|2008
+Which ancient city was buried when Vesuvius erupted in the year 79?|Pompeii|Carthage|Troy|Sparta
+Which empire built the Colosseum?|The Roman Empire|The Greek Empire|The Ottoman Empire|The Persian Empire
+Who was the first president of the United States?|George Washington|Abraham Lincoln|Thomas Jefferson|John Adams
+Which country gave the Statue of Liberty to the United States?|France|The United Kingdom|Italy|Spain
+Which queen of Egypt had a relationship with Julius Caesar?|Cleopatra|Nefertiti|Hatshepsut|Isis
+Who invented the printing press with movable type in Europe?|Johannes Gutenberg|Leonardo da Vinci|Galileo Galilei|Thomas Edison
+Which brothers made the first successful powered aeroplane flight?|The Wright brothers|The Montgolfier brothers|The Lumière brothers|The Grimm brothers
+Which wall was built to protect the north of Roman Britain?|Hadrian’s Wall|The Great Wall|The Berlin Wall|Trajan’s Wall
+Which composer wrote the Ninth Symphony with Ode to Joy?|Beethoven|Mozart|Bach|Vivaldi
+Who composed The Four Seasons?|Vivaldi|Mozart|Chopin|Verdi
+In which city was Mozart born?|Salzburg|Vienna|Prague|Munich
+How many keys does a standard piano have?|88|76|66|100
+How many strings does a violin have?|4|5|6|3
+How many strings does a standard guitar have?|6|4|5|8
+Which band wrote Bohemian Rhapsody?|Queen|The Beatles|Pink Floyd|Led Zeppelin
+From which city were The Beatles?|Liverpool|London|Manchester|Birmingham
+Which Swedish group won Eurovision in 1974 with Waterloo?|ABBA|Roxette|Ace of Base|Europe
+Which dance comes from Buenos Aires?|Tango|Salsa|Samba|Flamenco
+From which region of Spain does flamenco come?|Andalusia|Catalonia|Galicia|Asturias
+Who directed Jaws and E.T.?|Steven Spielberg|George Lucas|James Cameron|Ridley Scott
+Who directed Pulp Fiction?|Quentin Tarantino|Martin Scorsese|David Fincher|Joel Coen
+Who directed Volver?|Pedro Almodóvar|Alejandro Amenábar|Luis Buñuel|Guillermo del Toro
+In which film does Jack meet Rose on a ship?|Titanic|Poseidon|Atonement|The Notebook
+What is the name of Harry Potter’s owl?|Hedwig|Errol|Crookshanks|Fawkes
+What is the name of the toy cowboy in Toy Story?|Woody|Buzz|Andy|Rex
+In which country is The Lord of the Rings trilogy mostly filmed?|New Zealand|Ireland|Scotland|Canada
+How many players of one team are on the field in football?|11|10|9|12
+How many rings are on the Olympic flag?|5|4|6|7
+In which city were the 1992 Summer Olympics?|Barcelona|Seoul|Atlanta|Sydney
+Which country won the men’s football World Cup in 2010?|Spain|The Netherlands|Germany|Brazil
+Who scored the winning goal in the 2010 World Cup final?|Andrés Iniesta|David Villa|Xavi|Fernando Torres
+In which sport do you win a yellow jersey in France?|Cycling|Rowing|Running|Skiing
+On which surface is Roland Garros played?|Clay|Grass|Hard court|Carpet
+How long is a marathon?|42.195 km|40 km|45.5 km|38.6 km
+In which sport can you score a hole in one?|Golf|Tennis|Cricket|Polo
+How many squares does a chessboard have?|64|49|81|100
+Which chess piece can only move diagonally?|The bishop|The rook|The knight|The king
+How many dots are there in total on one dice?|21|18|24|20
+How many minutes are there in a full day?|1440|1240|2400|1640
+What is the square root of 144?|12|14|11|16
+How many sides does a hexagon have?|6|5|7|8
+What is 15 percent of 200?|30|15|25|35
+Which number is written as L in Roman numerals?|50|100|500|10
+What do you get when you mix blue and yellow paint?|Green|Purple|Orange|Brown
+How many colours are traditionally named in a rainbow?|7|5|6|9
+How many time zones does mainland China officially use?|1|3|5|2
+What does the www in a web address stand for?|World Wide Web|World Web Window|Wide World Web|Web With Words
+Which company made the first iPhone?|Apple|Nokia|BlackBerry|Samsung
+What is the currency of Japan?|Yen|Won|Yuan|Baht
+What is the currency of Switzerland?|Swiss franc|Euro|Krone|Pound
+What was the currency of Spain before the euro?|The peseta|The peso|The escudo|The lira
+What was the currency of the Netherlands before the euro?|The guilder|The mark|The franc|The crown
+Which language has the most native speakers?|Mandarin Chinese|English|Spanish|Hindi
+What is the official language of Brazil?|Portuguese|Spanish|Brazilian|French
+Which language is spoken in Barcelona next to Spanish?|Catalan|Basque|Galician|Occitan
+What does the Dutch word gezellig describe?|A cosy, warm feeling|A strong wind|A steep staircase|A long queue
+What does the Spanish word sobremesa mean?|Staying at the table to talk|A tablecloth|A midnight snack|The bill
+Who founded psychoanalysis?|Sigmund Freud|Carl Jung|Ivan Pavlov|B. F. Skinner
+Which animals did Pavlov study when he discovered conditioning?|Dogs|Cats|Pigeons|Rats
+Which star sign comes first in the zodiac?|Aries|Leo|Capricorn|Pisces
+Which month has 28 days in most years?|February|April|June|November
+Which flower was so popular in the Netherlands in the 1630s that prices exploded?|The tulip|The rose|The sunflower|The daffodil
+Which Greek god ruled the sea?|Poseidon|Zeus|Hades|Apollo
+Which goddess gave Athens its name?|Athena|Aphrodite|Hera|Artemis
+What is the name of the winged horse in Greek myths?|Pegasus|Cerberus|Medusa|Minotaur
+In which country did the Olympic Games begin?|Greece|Italy|France|Egypt
+Which colour is in the middle of the Spanish flag?|Yellow|Red|White|Orange
+Which colours are on the Dutch flag?|Red, white and blue|Orange, white and blue|Red, white and green|Orange, white and green
+Which leaf is on the Canadian flag?|Maple|Oak|Birch|Ivy`.split('\n').map(l=>l.split('|'));
+const CARDS={quiz:QUIZQ,same:SAME,who:WHOIS,that:[...THAT,...PAIRS.filter(x=>x[0]!=='Live by the sea').map(x=>[...x,1])],desc:DESC,race:FIND},AGREE=['same','who','that'];
 const curG=()=>lvNew('g_'+evG,18e5)?lv('g_'+evG):null;
 const pickI=(k,g)=>{const n=CARDS[k].length;let used=Array.isArray(g?.used)?g.used:[];if(used.length>=n)used=used.slice(-10);const left=[...Array(n).keys()].filter(i=>!used.includes(i)),i=left[Math.random()*left.length|0];return{i,used:[...used,i]}};
 function newG(k){const g=lv('g_'+k);if(k==='half')return;if(k==='hang'||k==='pers'){const o=evMate();put('g_'+k,{id:evId(),by:g?.st==='end'&&o&&g.by===me?o:me,st:'set',word:'',letters:[],n:0,last:''});return}put('g_'+k,{id:evId(),...pickI(k,g),hits:0,n:1,st:'run',best:g?.best||0,by:me,t0:Date.now(),w:{},won:''})}
@@ -1926,6 +2118,7 @@ const score=n=>`<div class="evs">${slices(Math.min(10,n))}<span>${n>=10?'A whole
 const calm=()=>{cRun++;$('conf').style.display='none'};
 const party=id=>{if(evEnd!==id){evEnd=id;setTimeout(confetti,250)}};
 const ending=(t,x,pic=true)=>`<div class="eve">${pic?evWhole(1,1):''}<h2>${t}</h2><p>${x}</p></div><div class="bt"><button class="evb" data-e="again">Play again</button><button class="evl" data-e="other" style="display:block;margin-inline:auto">Something else</button></div>`;
+const qzNow=(g,A,B,o)=>{const w={...g.w};if(A&&B)for(const[i,x]of[[me,A],[o,B]])if(+x.t===0)w[i]=(w[i]||0)+1;return w};
 function evDraw(){const s=evS,k=act(),D=$('dEve'),o=evO(),nm=esc(evNm()),low=esc(evLow());D.dataset.s=s;strip();let h='';
   if(s==='choose'){const his=o&&lvNew('pl_'+o,12e4)?lv('pl_'+o)?.g||'':'',row=([k,v])=>`<button class="${his===k?'on':''}" data-act="${k}">${PIC[k]}<b>${v[0]}</b><span>${his===k?`${nm} is in here. Join`:v[2]}</span></button>`,E=Object.entries(ACT);
     h=`<h2>${o?'You are both here':'A moment together'}</h2><p class="sm">${o?'Tap one and it opens on both your phones.':`Nice for when you are on a call. ${nm} is not in the app right now.`}</p>${o?'':`<button class="evb" data-e="call">Ask ${low} to join</button>`}<div class="gg ${o?'':'off'}">${E.map(row).join('')}<button data-e="any">${PIC.any}<b>Surprise us</b><span>Let the oranges choose</span></button></div>`;
@@ -1947,7 +2140,8 @@ function evDraw(){const s=evS,k=act(),D=$('dEve'),o=evO(),nm=esc(evNm()),low=esc
     if(k==='hang'){const S=hangState(g),i=g.by!==me;h=g.lost?ending('No slices left','The word was \u201c'+esc(g.word)+'\u201d. Next time!',0):ending(i?'You got it!':nm+' got it!',`\u201c${esc(g.word)}\u201d, with ${10-S.bad.length} ${S.bad.length===9?'slice':'slices'} left.`)}
     else if(k==='pers')h=g.lost?ending('It was '+esc(g.word),'A hard one! Now swap.',0):ending(g.by===me?nm+' got it!':'You got it!',`It was ${esc(g.word)}, in ${g.n} ${g.n===1?'question':'questions'}.`);
     else 
-    if(k==='race')h=ending(`${esc(nmU(g.won))} wins!`,`${esc(nmU(me))} ${g.w?.[me]||0}, ${nm} ${g.w?.[oid]||0}. Well run, both of you.`);
+    if(k==='quiz'){const a=g.w?.[me]||0,b=g.w?.[oid]||0;h=ending(a===b?'You both win!':`${esc(nmU(a>b?me:oid))} wins!`,a===b?`Both ${a} right, after ${g.n} questions. What a match.`:`${esc(nmU(me))} ${a}, ${nm} ${b}, after ${g.n} questions. ${Math.abs(a-b)<3?'So close!':'Congratulations!'}`)}
+    else if(k==='race')h=ending(`${esc(nmU(g.won))} wins!`,`${esc(nmU(me))} ${g.w?.[me]||0}, ${nm} ${g.w?.[oid]||0}. Well run, both of you.`);
     else{const m=Math.floor((g.ms||0)/6e4),sec=Math.round((g.ms||0)/1000)%60;h=ending('Congratulations!',k==='desc'?`You made a whole orange: ten words in ${m?`${m} ${m===1?'minute':'minutes'} and `:''}${sec} seconds.${g.rec?' Your fastest one so far!':''}`:`You made a whole orange. Ten times the same, in ${g.n} cards.`)}}
   else if(AGREE.includes(k)&&g){const ga=i=>i&&lv('ga_'+i)?.id===g.id?lv('ga_'+i):null,A=ga(me),B=ga(oid),c=CARDS[k][g.i],both=A&&B,hit=both&&(k==='same'?!!plain(A.t)&&plain(A.t)===plain(B.t):A.t===B.t),now=g.hits+(hit?1:0),mineT=x=>esc(k==='who'?x.t===me?'Me':evNm():k==='that'?c[+x.t]||'':x.t),hisT=x=>esc(k==='who'?x.t===me?'You':evNm():k==='that'?c[+x.t]||'':x.t);
     h=score(now)+`<h2>${k==='who'?'Who of us '+esc(c)+'?':k==='that'?c[2]?'Would you rather?':esc(c[0]+' or '+c[1][0].toLowerCase()+c[1].slice(1))+'?':esc(c)}</h2><div class="bt">`;
@@ -1956,6 +2150,8 @@ function evDraw(){const s=evS,k=act(),D=$('dEve'),o=evO(),nm=esc(evNm()),low=esc
     else h+=`<p class="sm" role="status">${B?`${nm} has answered`:k==='same'?'What does '+low+' type right now?':'You both choose, then it opens'}</p>`+(k==='who'?`<div class="evy"><button class="evb" data-wv="${esc(me)}">Me</button><button class="evb" data-wv="${esc(oid||'o')}">${nm}</button></div>`:k==='that'?`<div class="evy t${c[2]?' s':''}"><button class="evb" data-wv="0">${esc(c[0])}</button><button class="evb l" data-wv="1">${esc(c[1])}</button></div>`:`<form class="evg" id="evF2"><input id="evW2" maxlength="40" required autocomplete="off" aria-label="Your answer" placeholder="One thing"><button class="evb">Send</button></form>`)+'<button class="evl" data-gn="next" style="display:block;margin-inline:auto">Another card</button>';
     h+='</div>'}
   else if(k==='desc'&&g){const c=DESC[g.i],my=g.by===me;h=score(g.hits)+(my?`<p class="sm" style="margin:0 0 8px">Explain this to ${low}, without saying it</p><h2>${esc(c[0])}</h2><p class="sm">${esc(c[1])}, ${esc(c[2])}. Those are not allowed either.</p><div class="bt"><button class="evb" data-gn="hit" style="min-height:92px;font-size:24px">${nm} got it!</button><button class="evl" data-gn="next" style="display:block;margin-inline:auto">Skip this word</button></div>`:`<h2>Listen to ${low}</h2><p class="sm">Say every guess out loud. English, Spanish and Dutch all count. After this one it is your turn to explain.</p>`)}
+  else if(k==='quiz'&&g){const c=QUIZQ[g.i],ga=i=>i&&lv('ga_'+i)?.id===g.id?lv('ga_'+i):null,A=ga(me),B=ga(oid),both=A&&B,w=qzNow(g,A,B,oid),end=(w[me]||0)>=10||(w[oid]||0)>=10,ok=A&&+A.t===0,ok2=B&&+B.t===0;
+    h=`<div class="evr"><span>${esc(nmU(me))}<b>${w[me]||0}</b></span><span>${nm}<b>${w[oid]||0}</b></span></div><p class="sm" style="margin:0 0 8px">Question ${g.n}, first to 10 wins</p><h2 class="q">${esc(c[0])}</h2><div class="bt">${both?`<p class="evw" role="status">${ok&&ok2?'You both know it!':ok?'You got it!':ok2?`${nm} got it!`:'Nobody knew this one'}</p>`:`<p class="sm" role="status">${A?o?`Waiting for ${low}`:`${nm} is not in the app right now`:B?`${nm} has answered`:'You both choose, then it opens'}</p>`}<div class="qz ${both?'open':A?'set':''}">${mix([0,1,2,3],g.i+g.n*7).map(i=>{const y=A&&+A.t===i,z=both&&+B.t===i;return`<button data-qz="${i}" ${A?'disabled':''} class="${both?i===0?'yes':y||z?'no':'':y?'me':''}"><b>${esc(c[i+1])}</b>${both&&i===0?'<i>Correct</i>':''}${y?'<u>You</u>':''}${z?`<u>${nm}</u>`:''}</button>`}).join('')}</div>${both?`<button class="evb" data-e="qnext">${end?'See who won':'Next question'}</button>`:'<button class="evl" data-e="qskip" style="display:block;margin-inline:auto">Skip this question</button>'}</div>`}
   else if(k==='race'&&g){const W=g.w||{};h=`<div class="evr"><span>${esc(nmU(me))}<b>${W[me]||0}</b></span><span>${nm}<b>${W[oid]||0}</b></span></div><p class="sm" style="margin:0 0 8px">${g.won?'First to five wins':'Go and get'}</p><h2>${g.won?`${esc(nmU(g.won))} ${g.won===me&&!names[me]?'were':'was'} first!`:esc(FIND[g.i][0].toLowerCase()+FIND[g.i].slice(1))}</h2><div class="bt">${g.won?'<p class="sm" style="margin:0 0 6px">Show each other what you found.</p><button class="evb" data-e="rnext">Next one</button>':'<button class="evb" data-e="have" style="min-height:120px;border-radius:36px;font-size:28px">I have it!</button><button class="evl" data-gn="next" style="display:block;margin-inline:auto">Nobody has this one</button>'}</div>`}
   else if((k==='hang'||k==='pers')&&g){const my=g.by===me,H=k==='hang',S=H&&g.word?hangState(g):null;
     if(g.st==='set')h=my?`<h2>${H?'Think of a word':'Think of someone'}</h2><p class="sm">${H?`Or a short sentence. ${nm} guesses it letter by letter.`:`Someone famous, or someone you both know. ${nm} cannot see it.`}</p><form id="evF4" class="bt"><label for="evW4">${H?'Your word':'Who is it?'}</label><input id="evW4" maxlength="${H?32:60}" required autocomplete="off" spellcheck="false"><button class="evb">Start</button></form>`:`<h2>${nm} is thinking of ${H?'a word':'someone'}</h2><p class="sm">Get ready, you are the one who guesses.</p>`;
@@ -2006,6 +2202,9 @@ $('evB').onclick=$('evHome').onclick=async e=>{const b=e.target.closest('button'
   if(a==='own'){$('owQ').value='';open('dOwn');return}
   if(d.gn){const g=curG();if(g)nextG(evG,g,d.gn==='hit');return}
   if(d.wv!=null){const g=curG();if(g)put('ga_'+me,{id:g.id,t:d.wv});return}
+  if(d.qz){const g=curG(),x=lv('ga_'+me);if(g&&x?.id!==g.id)put('ga_'+me,{id:g.id,t:+d.qz});return}
+  if(a==='qskip'){const g=curG();if(g)put('g_quiz',{...g,id:evId(),...pickI('quiz',g)});return}
+  if(a==='qnext'){const g=curG(),o=evMate(),A=lv('ga_'+me),B=o&&lv('ga_'+o);if(!g||A?.id!==g.id||B?.id!==g.id)return;const w=qzNow(g,A,B,o);put('g_quiz',Object.values(w).some(n=>n>=10)?{...g,id:evId(),w,st:'end'}:{...g,id:evId(),...pickI('quiz',g),w,n:g.n+1});return}
   if(a==='have'){const g=curG();if(g&&!g.won)put('g_race',{...g,won:me,w:{...g.w,[me]:(g.w?.[me]||0)+1}});return}
   if(a==='rnext'){const g=curG();if(!g)return;if(Object.values(g.w||{}).some(n=>n>=5)){const w=Object.entries(g.w).sort((x,y)=>y[1]-x[1])[0][0];put('g_race',{...g,id:evId(),st:'end',won:w})}else nextG('race',{...g,hits:0},false);return}
   if(a==='nhalf'){const id=evId();evTold=id;put('go',{id,by:me,k:'half'});evGo('half');return}
