@@ -30,10 +30,10 @@ label{display:block;font-weight:500;margin:14px 0 6px}label small{font-weight:40
 <body>
 <style>
 html.locked,html.locked body{overflow:hidden;height:100%}#login{position:fixed;inset:0;z-index:50;overflow:auto;background:linear-gradient(180deg,#ffbb82,#ffd9b8)}#login>div{min-height:100%;max-width:420px;margin:auto;padding:36px 24px;display:flex;flex-direction:column;justify-content:center}
-#login b{font:500 clamp(62px,19vw,96px)/.84 var(--head);letter-spacing:-.052em;color:var(--big);margin:18px 0 26px -.04em}#login img{width:112px;height:112px;border-radius:28px}#lgMsg{margin-top:16px;font-weight:500;color:#8d210a;min-height:1.5em}#lgMsg.ok{color:#7c3413}#lgForm .btn{width:100%;margin-top:20px}#acc{margin-top:44px}#acc form{padding-bottom:12px}
+#login b{font:500 clamp(62px,19vw,96px)/.84 var(--head);letter-spacing:-.052em;color:var(--big);margin:18px 0 26px -.04em}#login img{width:112px;height:112px;border-radius:28px}#lgMsg{margin-top:16px;font-weight:500;color:#8d210a;min-height:1.5em}#lgMsg.ok{color:#7c3413}#lgForm .btn{width:100%;margin-top:20px}#nf{margin-top:44px}#acc{margin-top:0}#nf>p{margin:0 0 4px}#nf>.row{margin-top:12px}#nf{padding-bottom:6px}.nfr{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:52px;margin:0;font-weight:500;cursor:pointer}.nfr input{appearance:none;-webkit-appearance:none;flex:none;width:52px;height:32px;min-height:0;margin:0;padding:0;border:0;border-radius:99px;background:#d9b79c;position:relative;cursor:pointer;transition:background .2s}.nfr input::after{content:"";position:absolute;left:3px;top:3px;width:26px;height:26px;border-radius:50%;background:#fff;transition:transform .2s}.nfr input:checked{background:var(--go)}.nfr input:checked::after{transform:translateX(20px)}#nfAsk{margin-top:26px;padding:20px 22px;border-radius:26px;background:var(--card)}#nfAsk b{display:block;font-size:20px;font-weight:500;letter-spacing:-.02em;line-height:1.25}#nfAsk .row{margin-top:14px}#nfAskMsg:empty{display:none}#acc form{padding-bottom:12px}
 </style>
 <div id="login"><div><img src="icon-192.png" alt="" width="112" height="112"><b>media naranja</b>
-  <form id="lgForm" hidden><label for="lgMail">Email</label><input id="lgMail" type="email" required autocomplete="username" autocapitalize="none"><label for="lgPass">Password</label><input id="lgPass" type="password" required autocomplete="current-password"><button class="btn go" id="lgGo">Come in</button></form>
+  <form id="lgForm" hidden><label for="lgMail">Email</label><input id="lgMail" type="email" name="email" required autocomplete="username" autocapitalize="none"><label for="lgPass">Password</label><input id="lgPass" type="password" name="password" required autocomplete="current-password"><button class="btn go" id="lgGo">Come in</button></form>
   <p id="lgMsg" role="status"></p></div></div>
 <script>document.documentElement.classList.add('locked')</script>
 
@@ -120,6 +120,7 @@ h1 span{display:block}
       <div class="part"><h3 id="nT">A little note</h3><div id="notes"></div><form id="fNote"><textarea id="mNote" rows="1" maxlength="240" aria-labelledby="nT" placeholder="Write something sweet"></textarea><button aria-label="Send note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V5M5.500 11.500L12 5l6.500 6.500"/></svg></button></form><button class="txt" id="nEdit" hidden>Change my note</button>
         <details id="oldNotes" class="why" hidden><summary>Earlier notes</summary><dl id="onList"></dl></details></div></div>
     </section>
+    <div id="nfAsk" hidden><b>Want to know when <span id="nfWho"></span> leaves you something?</b><div class="row"><button type="button" class="btn go" id="nfYes">Yes, notify me</button><button type="button" class="btn" id="nfLater">Not now</button></div><p id="nfAskMsg" class="hint" role="status"></p></div>
     <section id="week" aria-label="This week"><div id="wkTop"><h2 id="wkName">This week</h2><div><button id="wkPrev" aria-label="Earlier week">‹</button><button id="wkNext" aria-label="Later week">›</button></div></div><div id="days"></div><p id="wkText" role="status"></p></section>
     <div id="cards">
       <button class="card" id="oKnow" data-open="dKnow"><b>How well do you know me?</b><span id="tKnow"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8.500 7H17v8.500"/></svg></button>
@@ -132,7 +133,7 @@ h1 span{display:block}
 <section id="own"><div class="wrap"><h2>Make it yours</h2><p class="meta">Little extras for the two of you. Add one, or none at all.</p>
   <div id="mine"></div>
   <button id="addW" data-open="dGal"><i aria-hidden="true"></i><span><b>Add a widget</b><small>Games, photos, recipes, dates and more</small></span></button>
-  <details id="acc" class="why"><summary>Your login</summary><form id="pwForm"><label for="pwNew">New password <small>At least 8 characters</small></label><input id="pwNew" type="password" minlength="8" required autocomplete="new-password"><div class="row"><button class="btn go">Save password</button><button type="button" class="btn" id="lgOut">Log out</button></div><p id="pwMsg" class="hint" role="status"></p></form></details></div></section>
+  <details id="nf" class="why"><summary>Notifications</summary><p id="nfT"></p><div class="row"><button type="button" class="btn go" id="nfOn" hidden>Turn on</button></div><div id="nfSet" hidden><label class="nfr"><span>Little notes and hearts</span><input type="checkbox" role="switch" data-g="notes" checked></label><label class="nfr"><span>Daily question and word quiz</span><input type="checkbox" role="switch" data-g="daily" checked></label><label class="nfr"><span>Drawings, pictures, letters and games</span><input type="checkbox" role="switch" data-g="widgets" checked></label><div class="row"><button type="button" class="btn go" id="nfTest">Send me a test</button><button type="button" class="btn" id="nfOff">Turn off</button></div></div><p id="nfMsg" class="hint" role="status"></p></details><details id="acc" class="why"><summary>Your login</summary><form id="pwForm"><label for="pwNew">New password <small>At least 8 characters</small></label><input id="pwNew" type="password" minlength="8" required autocomplete="new-password"><div class="row"><button class="btn go">Save password</button><button type="button" class="btn" id="lgOut">Log out</button></div><p id="pwMsg" class="hint" role="status"></p></form></details></div></section>
 <style>
 #note{background:#ffeeb3;color:#1d1d1b;padding:12px 0;font-weight:600}
 #bar{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1.5px solid var(--line)}
@@ -283,7 +284,7 @@ dialog:not(.sheet){padding:22px 20px 26px!important}dialog:not(.sheet) .x{top:16
 </dialog>
 <div id="toast" role="status" hidden><span></span><button hidden></button></div>
 
-<script src="supabase.js"></script><script src="config.js"></script><script src="store.js"></script>
+<script src="supabase.js"></script><script src="config.js"></script><script src="store.js?v=2"></script>
 <script>
 {
 /* ---------- Things you can easily change ---------- */

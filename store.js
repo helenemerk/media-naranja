@@ -39,7 +39,7 @@
     if (first) fire(); else touched.forEach(fire);
   }
   // Shows your change at once, sends it, and puts things back if sending fails.
-  async function write(c, id, next, send) {
+  async function write(c, id, next, send, patch) {
     const k = key(c, id), old = docs.get(k);
     pending.set(k, (pending.get(k) || 0) + 1);
     if (next) put(c, id, next); else docs.delete(k);
@@ -48,12 +48,13 @@
     try { ({ error } = await send()); } catch (e) { error = e; }
     const n = pending.get(k) - 1; n ? pending.set(k, n) : pending.delete(k);
     if (error) { if (old) docs.set(k, old); else docs.delete(k); fire(c); throw code(error); }
+    if (next) try { news(c, id, old?.data, next, patch); } catch { /* a notification may never get in the way of saving */ }
   }
   const ref = (c, id) => ({
     id, path: c + '/' + id,
     async get() { const d = docs.get(key(c, id)); return d ? snap(d) : { id, exists: false, data: () => undefined, metadata: { fromCache: !loaded, hasPendingWrites: false } }; },
     set: data => write(c, id, data, () => sb.from('docs').upsert({ c, id, data, at: new Date().toISOString() }, { onConflict: 'c,id' })),
-    update: data => { const d = docs.get(key(c, id)); return d ? write(c, id, merge(d.data, data), () => sb.rpc('merge_doc', { p_c: c, p_id: id, p_data: data })) : Promise.reject({ code: 'invalid_argument', message: 'missing' }); },
+    update: data => { const d = docs.get(key(c, id)); return d ? write(c, id, merge(d.data, data), () => sb.rpc('merge_doc', { p_c: c, p_id: id, p_data: data }), data) : Promise.reject({ code: 'invalid_argument', message: 'missing' }); },
     delete: () => write(c, id, null, () => sb.from('docs').delete().eq('c', c).eq('id', id))
   });
   const fresh = () => (crypto.randomUUID?.() || Date.now().toString(36) + Math.random().toString(36).slice(2) + Math.random().toString(36).slice(2)).replace(/-/g, '');
@@ -89,13 +90,92 @@
   };
   window.claude = { ready, use: async n => { await ready; return { db, assets, user }[n] || null; } };
 
+  /* ---------- notifications: only for things made for the other, or when it is their turn ---------- */
+  const other = () => pair.find(p => p.uid && p.uid !== me.id), sentAt = {};
+  function news(c, id, old, d, patch) {
+    const has = (a, b) => !!docs.get(key(a, b)), theirs = id.split('_')[0] + '_' + other()?.uid;
+    const isNew = !old && (!(d.at > 0) || Date.now() - d.at < 60000);   // "Undo" puts old things back, and that is no news
+    let t, g = 'widgets', tag = c, wait = 0;
+    if (c === 'mood') { if (d.note && d.note !== old?.note) { t = 'left you a little note.'; g = 'notes'; wait = 5; } }
+    else if (c === 'love') { if (!old) { t = 'is thinking of you.'; g = 'notes'; } }
+    else if (c === 'quiz') { if (!old) { t = has('quiz', theirs) ? 'answered today\u2019s question too. Come and compare!' : 'answered today\u2019s question. Your turn?'; g = 'daily'; } }
+    else if (c === 'evening') { if (!old) { t = has('evening', theirs) ? 'finished the word quiz too. Who did better?' : 'finished the word quiz. Your turn?'; g = 'daily'; } }
+    else if (c === 'games') {
+      tag = 'games_' + d.w;
+      if (isNew) t = d.w === 'hang' ? 'made a word for you to guess.' : 'is thinking of someone. Can you guess who?';
+      else if (d.w === 'hang' && patch?.done === 'won') t = 'guessed your word!'; else if (d.w === 'hang' && patch?.done === 'lost') t = 'ran out of orange slices on your word.';
+    } else if (c === 'items') {
+      tag = d.w;
+      if (d.w === 'half' && isNew) t = has('items', 'half_' + d.round + '_' + other()?.uid) ? 'drew the other half. Come and see it whole!' : 'made a drawing. Can you draw the other half?';
+      else if (d.w === 'photo' && isNew) t = 'sent you a picture.';
+      else if (d.w === 'open' && isNew) t = 'wrote you a letter for the right moment.';
+      else if (d.w === 'open' && patch?.opened) t = 'opened one of your letters.';
+      else if (d.w === 'jar' && isNew) { t = 'put something sweet in the jar for you.'; wait = 10; }
+      else if (d.w === 'wyr' && isNew) { t = 'answered a Would you rather. What would you pick?'; wait = 10; }
+      else if (d.w === 'whoq' && isNew) { t = !d.guess ? 'asked you a question in Who am I?' : d.a === 'yes' ? 'guessed who you were thinking of!' : 'made a guess in Who am I?'; if (!d.guess) wait = 2; }
+      else if (d.w === 'whoq' && patch?.a) t = 'answered you in Who am I?';
+    }
+    if (!t || !other() || Date.now() - (sentAt[tag + t] || 0) < wait * 60000) return;
+    sentAt[tag + t] = Date.now(); helper({ do: 'send', text: t, group: g, tag }).catch(() => {});
+  }
+  // The small sender in Supabase. "keepalive" lets it finish when the app is closed right after.
+  async function helper(body) {
+    const { data } = await sb.auth.getSession(), token = data?.session?.access_token;
+    const r = await fetch(clean(cfg.url).replace(/\/(rest\/v1)?\/?$/, '') + '/functions/v1/notify', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json', apikey: clean(cfg.key), Authorization: 'Bearer ' + token }, body: JSON.stringify(body) }).catch(() => null);
+    const j = r ? await r.json().catch(() => ({})) : {};
+    if (!r || !r.ok || j.error) throw { status: r?.status || 0, ...j };
+    return j;
+  }
+  const can = 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window;
+  const keep = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); v === null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch { return null; } };
+  const groups = [...document.querySelectorAll('#nf [data-g]')], offs = () => groups.filter(x => !x.checked).map(x => x.dataset.g);
+  let phone = null;
+  const nfSay = t => { $('nfMsg').textContent = t || ''; };
+  const why = e => e?.status === 404 || !e?.status ? 'The sender in Supabase does not answer. Check that it is called "notify", and that you have internet.' : e.status === 401 ? 'The sender in Supabase does not accept your login (401).' : e.error === 'setup' ? 'The sender works, but its storage does not. Run the notification text in the SQL Editor. (' + (e.note || '') + ')' : 'That did not work (' + e.status + '). Please try again.';
+  function drawNf() {
+    const on = !!phone && can && Notification.permission === 'granted', no = can && Notification.permission === 'denied', ios = /iPhone|iPad/.test(navigator.userAgent);
+    $('nfOn').hidden = on || no || !can; $('nfSet').hidden = !on;
+    $('nfT').textContent = on ? 'They are on for this phone. Choose what you want to hear about.' : no ? 'Your phone blocks them for this app. You can change that in the settings of your phone, under Notifications.' : can ? 'Get a small message when ' + (other()?.name || 'your other half') + ' does something for you. It never shows what was written.' : ios ? 'Open the app with the orange icon on your home screen. Notifications only work there.' : 'This browser cannot show notifications.';
+    $('nfAsk').hidden = on || no || !can || !!keep('nfNo'); $('nfWho').textContent = other()?.name || 'your other half';
+  }
+  async function turnOn() {
+    if (await Notification.requestPermission() !== 'granted') { drawNf(); return; }
+    const { key: k } = await helper({ do: 'key' }), reg = await navigator.serviceWorker.ready;
+    const raw = Uint8Array.from(atob(k.replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0));
+    let s = await reg.pushManager.getSubscription();
+    if (s && s.options?.applicationServerKey && btoa(String.fromCharCode(...new Uint8Array(s.options.applicationServerKey))) !== btoa(String.fromCharCode(...raw))) { await s.unsubscribe(); s = null; }
+    s = s || await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: raw });
+    await helper({ do: 'on', sub: s.toJSON(), off: offs() }); phone = s; keep('nfPhone', me.id);
+  }
+  async function forget() { const s = phone; phone = null; keep('nfPhone', null); if (s) { await helper({ do: 'off', endpoint: s.endpoint }).catch(() => {}); await s.unsubscribe().catch(() => {}); } }
+  async function bootNf() {
+    try { const o = JSON.parse(keep('nfOff') || '[]'); groups.forEach(x => { x.checked = !o.includes(x.dataset.g); }); } catch { /* all on */ }
+    drawNf(); if (!can) return;
+    try {
+      const reg = await navigator.serviceWorker.register('sw.js'); const s = await reg.pushManager.getSubscription();
+      if (s && keep('nfPhone') === me.id && Notification.permission === 'granted') { phone = s; helper({ do: 'on', sub: s.toJSON(), off: offs() }).catch(() => {}); }
+    } catch { /* no notifications in this browser */ }
+    drawNf();
+  }
+  const clickOn = async e => {
+    const b = e.currentTarget; b.disabled = true; nfSay('One moment'); $('nfAskMsg').textContent = '';
+    try { await turnOn(); nfSay(phone ? 'Done! Send yourself a test to see how it looks.' : ''); if (phone && b.id === 'nfYes') { $('nf').open = true; $('nf').scrollIntoView({ block: 'center' }); } }
+    catch (x) { const t = x?.status !== undefined ? why(x) : 'Your phone did not allow it. Please try again.'; nfSay(t); $('nfAskMsg').textContent = t; }
+    b.disabled = false; drawNf();
+  };
+  $('nfOn').onclick = $('nfYes').onclick = clickOn;
+  $('nfLater').onclick = () => { keep('nfNo', '1'); drawNf(); };
+  $('nfOff').onclick = async () => { await forget(); keep('nfNo', '1'); nfSay('They are off for this phone.'); drawNf(); };
+  $('nfTest').onclick = async () => { nfSay('Sending'); try { const r = await helper({ do: 'test', endpoint: phone?.endpoint }); nfSay(r.sent ? 'Sent! It should arrive within a few seconds.' : r.phones ? 'The phone company refused it (' + (r.out?.[0]?.status || 0) + ' ' + (r.out?.[0]?.note || '') + ').' : 'This phone is not known yet. Turn them off and on again.'); } catch (x) { nfSay(why(x)); } };
+  groups.forEach(x => { x.onchange = async () => { keep('nfOff', JSON.stringify(offs())); try { await helper({ do: 'on', sub: phone.toJSON(), off: offs() }); nfSay('Saved'); } catch (e) { nfSay(why(e)); } }; });
+
   /* ---------- who is here ---------- */
   async function who() { const { data, error } = await sb.rpc('couple'); if (error) throw error; pair = data || []; return pair; }
   async function enter(session) {
     me = session.user;
     try { await who(); } catch (e) { show(true); say(e.code === 'PGRST202' ? 'The storage is not set up yet. Run the text file in Supabase first.' : 'No connection right now. Check your internet and try again.'); return; }
     if (!pair.some(p => p.uid === me.id)) { await sb.auth.signOut({ scope: 'local' }); show(true); say('This login is not one of the two people of this app.'); return; }
-    show(false); if (started) return; started = true; start();
+    show(false); setTimeout(() => { $('lgPass').value = ''; }, 1500); if (started) return; started = true; start(); bootNf();
     const pull = () => load().catch(() => {});
     await pull(); if (!loaded) { const t = setInterval(() => loaded ? clearInterval(t) : pull(), 4000); }
     sb.channel('ours').on('postgres_changes', { event: '*', schema: 'public', table: 'docs' }, p => {
@@ -119,9 +199,9 @@
     let r; try { r = await sb.auth.signInWithPassword({ email: clean($('lgMail').value), password: $('lgPass').value }); } catch (x) { r = { error: x }; }
     b.disabled = false;
     if (r.error) { say(r.error.status === 400 ? 'That email and password do not match.' : 'No connection right now. Check your internet and try again.'); return; }
-    $('lgPass').value = ''; say(''); if (started) location.reload(); else enter(r.data.session);
+    say(''); if (started) location.reload(); else enter(r.data.session);
   };
-  $('lgOut').onclick = async () => { await sb.auth.signOut({ scope: 'local' }); location.reload(); };
+  $('lgOut').onclick = async () => { await forget(); await sb.auth.signOut({ scope: 'local' }); location.reload(); };
   $('pwForm').onsubmit = async e => {
     e.preventDefault(); const p = $('pwNew').value; $('pwMsg').textContent = 'One moment';
     const { error } = await sb.auth.updateUser({ password: p }).catch(x => ({ error: x }));
