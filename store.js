@@ -104,20 +104,12 @@
     }
     else if (c === 'quiz') { if (!old) { t = has('quiz', theirs) ? 'answered today\u2019s question too. Come and compare!' : 'answered today\u2019s question. Your turn?'; g = 'daily'; } }
     else if (c === 'evening') { if (!old) { t = has('evening', theirs) ? 'finished the word quiz too. Who did better?' : 'finished the word quiz. Your turn?'; g = 'daily'; } }
-    else if (c === 'games') {
-      tag = 'games_' + d.w;
-      if (isNew) t = d.w === 'hang' ? 'made a word for you to guess.' : 'is thinking of someone. Can you guess who?';
-      else if (d.w === 'hang' && patch?.done === 'won') t = 'guessed your word!'; else if (d.w === 'hang' && patch?.done === 'lost') t = 'ran out of orange slices on your word.';
-    } else if (c === 'items') {
+    else if (c === 'items') {
       tag = d.w;
-      if (d.w === 'half' && isNew) t = has('items', 'half_' + d.round + '_' + other()?.uid) ? 'drew the other half. Come and see it whole!' : 'made a drawing. Can you draw the other half?';
-      else if (d.w === 'photo' && isNew) t = 'sent you a picture.';
+      if (d.w === 'photo' && isNew) t = 'sent you a picture.';
       else if (d.w === 'open' && isNew) t = 'wrote you a letter for the right moment.';
       else if (d.w === 'open' && patch?.opened) t = 'opened one of your letters.';
       else if (d.w === 'jar' && isNew) { t = 'put something sweet in the jar for you.'; wait = 10; }
-      else if (d.w === 'wyr' && isNew) { t = 'answered a Would you rather. What would you pick?'; wait = 10; }
-      else if (d.w === 'whoq' && isNew) { t = !d.guess ? 'asked you a question in Who am I?' : d.a === 'yes' ? 'guessed who you were thinking of!' : 'made a guess in Who am I?'; if (!d.guess) wait = 2; }
-      else if (d.w === 'whoq' && patch?.a) t = 'answered you in Who am I?';
     }
     if (!t || !other() || Date.now() - (sentAt[tag + t] || 0) < wait * 60000) return;
     sentAt[tag + t] = Date.now(); helper({ do: 'send', text: t, group: g, tag }).then(r => lastOne(r.sent ? 'arrived' : r.phones ? 'refused' : 'none'), e => lastOne(why(e)));
@@ -134,7 +126,7 @@
   const lastOne = v => { if (v) keep('nfLast', JSON.stringify([v, Date.now()])); let x; try { x = JSON.parse(keep('nfLast')); } catch { /* nothing sent yet */ } if (!x) return; const n = other()?.name || 'your other half', at = new Date(x[1]).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
     $('nfLast').textContent = 'Your last one, at ' + at + ': ' + (x[0] === 'arrived' ? 'sent to the phone of ' + n + '.' : x[0] === 'none' ? n + ' has notifications off, or has not turned them on yet.' : x[0] === 'refused' ? 'the phone company refused it.' : x[0]); };
   // A phone can keep an old version of the app for days. This looks for a newer one and opens it when you are not busy.
-  const V = 16; let looked = 0;
+  const V = 17; let looked = 0;
   async function newer() {
     if (document.hidden || Date.now() - looked < 300000) return; looked = Date.now();
     try {
