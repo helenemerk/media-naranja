@@ -328,10 +328,29 @@ html:not(.night) #pgList{--paper:#fbdfc0;--line:#e8c39c}html:not(.night) #pgList
 /* the jar: a note that already starts for you */
 .jn{padding:20px 22px 14px;border-radius:26px;background:#ffe3c4}.jn label{display:block;margin:0!important;font:500 30px/1.05 var(--head);letter-spacing:-.04em;color:var(--big)}.jn textarea{display:block;width:100%;min-height:74px;margin:6px 0 0;padding:4px 0;border:0;border-radius:0;outline:0;box-shadow:none!important;background:none;color:inherit;font:400 24px/1.3 var(--head);letter-spacing:-.02em;resize:none}.jn textarea::placeholder{color:#8a4f3099}.jn:focus-within{box-shadow:inset 0 0 0 2.500px #f0762a}.night .jn{background:#efd2b5}
 #wfeed .slip b{display:block;margin-bottom:4px;font-weight:500;color:#9c2f08}#wfeed .ln b{font-weight:400;color:var(--soft)}
+/* how are you today: always room for two lines, so the box stays still */
+#td #faces>div{grid-template-rows:1fr auto auto 1fr;height:60px;align-content:center}#td #faces svg{grid-row:1/5;align-self:center}#td #faces b{grid-column:2;grid-row:2;line-height:1.14;text-wrap:balance}#td #faces small,#td #faces small:only-of-type:nth-child(2){grid-column:2;grid-row:3;align-self:start;line-height:1.25}#td #faces small:only-of-type:nth-child(2){grid-row:2/4;align-self:center}@media(max-width:374px){#td #faces>div{grid-template-columns:42px minmax(0,1fr);gap:0 8px}#td #faces svg{width:42px}#td #faces b{font-size:14px;letter-spacing:-.03em}#td #faces small{font-size:13px}}
+/* scores */
+.gg em{margin-top:7px;padding:4px 10px;border-radius:99px;background:#c23f0e14;color:#9c2f08;font-style:normal;font-size:13px;font-weight:600;line-height:1.25}.night .gg em{background:#ffffff1a;color:#ffd9b5}
+.eve.sc>svg{width:min(40vw,156px)}.eve.sc{gap:10px}.rk{width:100%;margin-top:8px;padding:16px 18px 16px;border-radius:28px;background:#fff8ee;color:#4a1c0a}.eve .rk p{max-width:none;font-size:16px;line-height:1.35}.rk>b{display:block;margin:7px 0 3px;font:500 22px/1.15 var(--head);letter-spacing:-.03em;color:#b0360a}.rk5{display:inline-flex;gap:5px}.eve .rk5 svg,.rk5 svg{width:26px;height:26px;margin:0;animation:none;opacity:.2;filter:saturate(.35)}.rk5 .on{opacity:1!important;filter:none!important}
+.rkb{display:flex;justify-content:center;align-items:flex-end;gap:7px;margin-top:12px}.rkb u{display:grid;justify-items:center;gap:4px;min-width:26px;font-size:13px;text-decoration:none;color:#8a4f30}.rkb i{display:block;width:16px;border-radius:8px;background:#ffd2a3}.rkb .b i{background:#8d9e58}.rkb .c{font-weight:700;color:#4a1c0a}.rkb .c:not(.b) i{background:#ee6a26}
+.rkv{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;margin-bottom:6px}.rkv span{font-weight:500;overflow:hidden;text-overflow:ellipsis}.rkv b{display:block;font:500 44px/1 var(--head);letter-spacing:-.05em;color:#b0360a}.rkv i{font-style:normal;font-size:14px;color:#8a4f30}.rkd{display:flex;justify-content:center;gap:6px;margin-top:10px}.rkd u{width:28px;height:28px;display:grid;place-items:center;border-radius:50%;background:#ffbb82;font-size:13px;font-weight:600;text-decoration:none}.rkd .o{background:#ccd0a4}.rkd .t{background:#ffe9d2}
+.scO{position:relative;display:block;width:100%;margin-top:10px;padding:18px 20px 19px;border:0;border-radius:28px;background:#ffd3a6;color:#4a1c0a;text-align:left;font:inherit;cursor:pointer}.scO b{display:block;font-size:20px;font-weight:500;letter-spacing:-.03em}.scO>span:not(.rk5){font-size:14px;color:#7c3f22}.scO .rk5{position:absolute;right:18px;top:50%;translate:0 -50%;gap:0}.scO .rk5 svg{width:24px;height:24px;margin-left:-6px}.night .scO{background:#57264a;color:var(--ink)}.night .scO>span:not(.rk5){color:var(--soft)}
+#scB{display:block}.scr{display:grid;width:100%;grid-template-columns:64px minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:14px 0;border-bottom:1.5px solid var(--line)}.scr:last-child{border:0}.scr>svg{width:64px;height:40px;border-radius:12px}.scr b{font-weight:500}.scr>div>b{display:block;font-size:18px;letter-spacing:-.025em;line-height:1.15}.scr small{display:block;font-size:14px;color:var(--soft)}.scr>div:nth-of-type(2){text-align:right}.scr .rk5 svg{width:18px;height:18px}.scr .rk5{gap:2px}.scv{display:block;font-size:15px}.scr p{grid-column:2/4;margin:2px 0 0;font-size:14px;color:var(--soft)}
+/* good enough */
+#dGood{inset:0!important;width:100%!important;max-width:none!important;height:100dvh!important;max-height:none!important;margin:0!important;padding:0!important;border:0;border-radius:0!important;background:#f6ead7;color:#4a1c0a;overflow:auto;overscroll-behavior:contain}.gdh{position:sticky;top:0;z-index:3;display:flex;justify-content:space-between;align-items:center;max-width:520px;margin:auto;padding:14px 18px 4px;background:inherit}#dGood .gdh{background:#f6ead7}.gdh button{min-width:48px;min-height:48px;padding:0 6px;border:0;background:none;color:inherit;font:500 17px var(--head);cursor:pointer}.gdh button:last-child{font-size:30px;font-weight:400}.gdh span{position:absolute;opacity:0;pointer-events:none}
+#gdB{max-width:520px;margin:auto;padding:10px 20px calc(44px + env(safe-area-inset-bottom,0px))}#gdB h2{font-size:clamp(44px,13vw,56px);line-height:.95;letter-spacing:-.055em;color:#b0360a}#gdB .gl{margin:12px 0 20px;font-size:18px;line-height:1.4;text-wrap:pretty}.gc{margin:0 0 12px;padding:22px 22px 24px;border-radius:30px;background:#fffaf3}.gc>i{display:block;margin-bottom:7px;font-style:normal;font-size:15px;color:#8a4f30}.gc h3{font:500 28px/1.08 var(--head);letter-spacing:-.04em;margin:0 0 10px;text-wrap:balance}.gc p{margin:0 0 14px;font-size:17px;line-height:1.5;text-wrap:pretty}.gc p:last-child{margin-bottom:0}.gc .gs{display:block;margin:-4px 0 14px;font-size:13px;color:#8a5c40}
+.gc.dk{background:#5f6d35;color:#fbf6e4}.gc.dk>i{color:#e4e6c6}.gc.dk .evb{background:#fbf6e4;color:#3c4620}.gc.dk .evl{color:#fbf6e4}#gdB .evb{width:100%;margin-top:4px}#gdB .evb.l{margin-top:10px}#gdB .evl{display:block;margin:8px auto -8px}.gop{display:grid;gap:8px}.gop button{min-height:54px;padding:13px 20px;border:0;border-radius:27px;background:#ffecd6;color:#4a1c0a;font:500 17px/1.2 var(--head);text-align:left;cursor:pointer}.dk .gop button{background:#fbf6e4;color:#3c4620}.gdone{display:flex;align-items:center;gap:14px;font-size:17px;line-height:1.35}.gdone svg{flex:none;width:52px;animation:ripe .6s cubic-bezier(.2,1.3,.4,1)}.gok{display:flex;align-items:center;gap:8px;font-weight:600;color:#5f6d35}.gok svg{width:20px;height:20px;fill:none!important;stroke:currentColor!important}.gok svg path{stroke:currentColor!important;fill:none!important}
+#gdF{display:grid;gap:10px}#gdF input{min-height:54px;padding:12px 20px;border:0;border-radius:27px;background:#ffecd6}#gdF .btn{justify-self:start}
+.gur{position:relative;display:block;width:100%;margin:0 0 12px;padding:20px 24px 21px;border:0;border-radius:30px;background:#ffbb82;color:#4a1c0a;text-align:left;font:inherit;cursor:pointer}.gur b{display:block;font:500 25px/1.1 var(--head);letter-spacing:-.04em}.gur span{display:block;margin-top:5px;font-size:16px}.gst{display:flex;gap:6px;width:104px;margin-bottom:18px}.gst i{flex:1;height:4px;border-radius:9px;background:#ffffff40}.gst .on{background:#ffb46e}
+.gsun{height:150px;margin:6px 0 18px;overflow:hidden;border-radius:26px 26px 0 0;border-bottom:3px solid #fbf6e4;background:linear-gradient(#7c8a4d,#a9ae6d);text-align:center}.gsun svg{width:176px;margin-top:14px;transform:translateY(100%);transition:transform 1s linear}
+.gch{display:flex;justify-content:space-between;align-items:center}.gch b{font-weight:500;font-size:18px}.gch button{width:44px;height:44px;border:0;border-radius:50%;background:#ffecd6;color:inherit;font-size:22px;cursor:pointer}.gch button:disabled{opacity:.3}.gtr{display:block;width:100%;height:auto;margin:4px 0 6px}.gc .gn,.gn{margin:0 0 12px;font-size:15px;line-height:1.4;color:#7a4a30}.gwk{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin:4px 0 14px;text-align:center;font-size:14px;color:#8a4f30}.gwk svg{display:block;width:100%;max-width:38px;margin:0 auto 3px}.gwk .t{font-weight:700;color:#b0360a}.gwk .f{opacity:.45}.gdot{fill:#ecd2b2}
+.grm{display:block;width:100%;height:auto;margin-top:16px}.grl{display:flex;justify-content:space-between;margin:4px 0 10px;font-size:14px;color:#8a4f30}.gsw{display:flex;justify-content:space-between;align-items:center;gap:18px;margin:0;cursor:pointer}.gsw b{display:block;font-weight:500;font-size:19px;letter-spacing:-.02em}.gsw small{display:block;margin-top:3px;font-size:14px;line-height:1.35}.gsw input{flex:none;width:28px;height:28px;accent-color:#c23f0e}.g2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:16px}.g2 p{font-size:16px!important;line-height:1.35!important;margin:9px 0 0!important}#gdB .why{margin-top:0;border-color:#e3cba9}#gdB .why p{font-size:16px;line-height:1.5}#gdB .why a{color:#b0360a}.gend{display:grid;justify-items:start;margin-top:14px}.ghero{margin:-6px auto 8px;max-width:330px}
+.night #dGood,.night #dGood .gdh{background:#241426;color:#f7e6d3}.night #gdB h2{color:#ffb87a}.night .gc{background:#3a2138}.night .gc.dk{background:#4c582b}.night .gc>i,.night .gc .gs,.night .gc .gn,.night .gn,.night .gwk,.night .grl{color:#dbb9a0}.night .gc:not(.dk) .gop button,.night #gdF input,.night .gch button{background:#563250;color:#f7e6d3}.night .gwk .t{color:#ffb87a}.night .gdot{fill:#6b4a62}.night .gok{color:#c3cf8f}.night #gdB .why{border-color:#5a3a55}.night #gdB .why a{color:#ffb87a}.night .gur{background:#b9571f;color:#fff3e4}.night #gdB>.evb{background:#ffb46e;color:#3a1206}
 /* pop-ups */
-dialog::backdrop{background:#ffb27a73;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}.night dialog::backdrop{background:#1a082099}html:not(.night) dialog:not(#dEve){background:#fffaf3}dialog:not(#dEve){box-shadow:0 18px 60px #8f2c0826}
-dialog:not(#dEve):not(:has(textarea:not([hidden] *,[hidden]),input:not([hidden] *,[hidden]):not([type=range],[type=checkbox],[type=radio],[type=date],[type=file],[type=hidden]))){inset:auto 0 0!important;width:100%!important;max-width:560px!important;max-height:88dvh!important;margin:0 auto!important;border-radius:36px 36px 0 0!important;padding-bottom:max(26px,env(safe-area-inset-bottom,0px))!important}
-dialog:not(#dEve):not(:has(textarea:not([hidden] *,[hidden]),input:not([hidden] *,[hidden]):not([type=range],[type=checkbox],[type=radio],[type=date],[type=file],[type=hidden])))[open]{animation:sheet .42s cubic-bezier(.2,.9,.25,1)}@keyframes sheet{from{transform:translateY(100%)}}@media(prefers-reduced-motion:reduce){dialog[open]{animation:none!important}}
+dialog::backdrop{background:#ffb27a73;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}.night dialog::backdrop{background:#1a082099}html:not(.night) dialog:not(#dEve,#dGood){background:#fffaf3}dialog:not(#dEve,#dGood){box-shadow:0 18px 60px #8f2c0826}
+dialog:not(#dEve,#dGood):not(:has(textarea:not([hidden] *,[hidden]),input:not([hidden] *,[hidden]):not([type=range],[type=checkbox],[type=radio],[type=date],[type=file],[type=hidden]))){inset:auto 0 0!important;width:100%!important;max-width:560px!important;max-height:88dvh!important;margin:0 auto!important;border-radius:36px 36px 0 0!important;padding-bottom:max(26px,env(safe-area-inset-bottom,0px))!important}
+dialog:not(#dEve,#dGood):not(:has(textarea:not([hidden] *,[hidden]),input:not([hidden] *,[hidden]):not([type=range],[type=checkbox],[type=radio],[type=date],[type=file],[type=hidden])))[open]{animation:sheet .42s cubic-bezier(.2,.9,.25,1)}@keyframes sheet{from{transform:translateY(100%)}}@media(prefers-reduced-motion:reduce){dialog[open]{animation:none!important}}
 .sheet:not(#dEve):not(:has(textarea:not([hidden] *,[hidden]),input:not([hidden] *,[hidden]):not([type=range],[type=checkbox],[type=radio],[type=date],[type=file],[type=hidden])))::before{content:"";position:sticky;z-index:9;display:block;top:10px;width:40px;height:5px;margin:10px auto -5px;border-radius:9px;background:#f3cfa9}
 #dKnow .hd{padding:14px 16px 4px 24px;touch-action:none}#dKnow .hd b{font:400 15px/1.3 var(--body,inherit);letter-spacing:0;color:#8a4f30}#dKnow .box{padding:0 24px 24px}#kBox{display:flex;flex-direction:column}#kBox h3{order:-2;margin:2px 0 8px;font-size:clamp(28px,8.400vw,36px);line-height:1.04;letter-spacing:-.045em;color:var(--big);text-wrap:balance}#kBox .ask{order:-1;margin:0 0 4px;font-size:16px;font-weight:400;color:inherit}#kBox .steps{order:-3;display:flex;gap:6px;width:96px;margin:0 0 14px;padding:0}#kBox .steps li{flex:1;height:4px;min-height:0;padding:0;border:0;border-radius:9px;font-size:0;background:#ffe3c6}#kBox .steps li.on,#kBox .steps li.cur{background:var(--hot)}
 .sheet .opts button{min-height:56px;padding:15px 22px;border-radius:28px;background:#ffecd6;font-size:17px}.sheet .opts .yes{background:#d5dbab}.sheet .opts .no{background:#f3c0ad}.sheet .opts button:active:not(:disabled){background:#c23f0e;color:#fff6ea}.night .sheet .opts button:not(.yes,.no){background:#f0d3b4}.night dialog .em{fill:#f6e0c8}
@@ -376,6 +395,8 @@ html.night{color-scheme:dark;--paper:#2a1030;--card:#43203f;--ink:#ffeedd;--soft
 <dialog class="sheet" id="dWord" aria-label="How do you say it?"><div class="hd"><b>How do you say...</b><button class="x" data-close aria-label="Close">×</button></div><section class="box" id="wBox"></section></dialog>
 
 <dialog class="sheet" id="dGal" aria-label="Add a widget"><div class="hd"><b>Add a widget</b><button class="x" data-close aria-label="Close">×</button></div><section class="box"><div id="gal" style="width:100%"></div></section></dialog>
+<dialog class="sheet" id="dScore" aria-labelledby="scT"><div class="hd"><b id="scT">Your scores</b><button class="x" data-close aria-label="Close">×</button></div><section class="box" id="scB"></section></dialog>
+<dialog id="dGood" aria-labelledby="gdT"><div class="gdh"><button data-close>Back</button><span id="gdT">Good enough</span><button data-close aria-label="Close">×</button></div><div id="gdB"></div></dialog>
 <dialog class="sheet" id="dWid" aria-labelledby="wT"><div class="hd"><b id="wT"></b><button class="x" data-close aria-label="Close">×</button></div><section class="box"><form id="wf"></form><div id="wfeed"></div><button class="txt" id="wOff">Remove this widget</button></section></dialog>
 <dialog id="dEdit" aria-labelledby="eT"><button class="x" data-close aria-label="Close">×</button>
   <h2 id="eT">Add a wish</h2>
@@ -409,7 +430,7 @@ html.night{color-scheme:dark;--paper:#2a1030;--card:#43203f;--ink:#ffeedd;--soft
 </dialog>
 <div id="toast" role="status" hidden><span></span><button hidden></button></div>
 
-<script src="supabase.js"></script><script src="config.js"></script><script src="store.js?v=20"></script>
+<script src="supabase.js"></script><script src="config.js"></script><script src="store.js?v=21"></script>
 <script>
 {
 /* ---------- Things you can easily change ---------- */
@@ -944,7 +965,7 @@ $('fin').onsubmit=async e=>{e.preventDefault();if(busy)return;const id=cur,w=all
 
 /* ---------- Widgets: extra cards you can add at the bottom. What is added is shared, removing one keeps what is in it. ---------- */
 const goalYear=()=>{const d=new Date;return d.getFullYear()+(d.getMonth()>9?1:0)};
-const WI={who:`<g ${s}><path d="M18 30c20-8 44-8 64 0 2 34-10 54-32 60C28 84 16 64 18 30z" fill="#f6b545"/><path d="M32 46q7-6 14 0M54 46q7-6 14 0" fill="none"/><path d="M36 64q14 12 28 0" fill="none"/></g>`,
+const WI={good:`<g ${s}><path d="M50 8v12"/><g transform="rotate(-9 50 54)"><rect x="15" y="22" width="70" height="62" rx="8" fill="#ccd0a4"/><rect x="26" y="33" width="48" height="40" rx="4" fill="#fff"/><circle cx="50" cy="55" r="11" fill="#f0762a"/><path d="M50 44c1-5 5-7 9-6" fill="none"/></g></g>`,who:`<g ${s}><path d="M18 30c20-8 44-8 64 0 2 34-10 54-32 60C28 84 16 64 18 30z" fill="#f6b545"/><path d="M32 46q7-6 14 0M54 46q7-6 14 0" fill="none"/><path d="M36 64q14 12 28 0" fill="none"/></g>`,
 photo:`<g ${s}><rect x="10" y="30" width="80" height="54" rx="12" fill="#ea9c7e"/><path d="M34 30l6-12h20l6 12" fill="#ea9c7e"/><circle cx="50" cy="57" r="17" fill="#fff"/><circle cx="50" cy="57" r="8" fill="#f6b545"/></g>`,
 dates:`<g ${s}><rect x="14" y="20" width="72" height="66" rx="12" fill="#fff"/><path d="M14 40h72V32a12 12 0 0 0-12-12H26a12 12 0 0 0-12 12z" fill="#c23a2a"/><path d="M32 12v14M68 12v14" fill="none"/><path d="M50 76C38 68 35 62 37 56c2-6 10-7 13-1 3-6 11-5 13 1 2 6-1 12-13 20z" fill="#ea9c7e"/></g>`,
 goals:`<g ${s}><path d="M50 10l12 26 28 3-21 19 6 28-25-14-25 14 6-28-21-19 28-3z" fill="#f6b545"/></g>`,
@@ -956,7 +977,7 @@ pack:`<g ${s}><path d="M36 26v-8a6 6 0 0 1 6-6h16a6 6 0 0 1 6 6v8" fill="none"/>
 half:`<g ${s}><path d="M46 14a36 36 0 0 0 0 72z" fill="#f6b545"/><path d="M56 14a36 36 0 0 1 0 72z" fill="#fff" stroke-dasharray="1 7"/><path d="M62 74l22-34 9 6-22 34-10 4z" fill="#ea9c7e"/></g>`,
 rather:`<g ${s}><path d="M50 10v80" fill="none"/><path d="M50 18h28l12 11-12 11H50z" fill="#f6b545"/><path d="M50 46H22L10 57l12 11h28z" fill="#ea9c7e"/></g>`,watch:D.film,recipe:D.book,sport:D.bike,food:D.food};
 const WID=[{id:'open',g:'Share',n:'Open when',d:'Little letters that wait for the right moment.'},{id:'jar',g:'Share',n:'Jar of reasons',d:'Every note starts with \u201cI love you because\u201d. You only finish it.'},{id:'sky',g:'Share',n:'Two skies',d:'Your weather and theirs, next to each other.'},{id:'photo',g:'Share',n:'A picture for you',d:'Send each other a photo, just because.'},{id:'dates',g:'Share',n:'When we meet',d:'A calendar with the days you will be together.'},{id:'recipe',g:'Share',n:'Our recipes',d:'Keep the dishes you both like.'},
-{id:'gift',g:'Share',n:'Gift list',d:'What you would like, for both of you to see. And a secret list with ideas, just for you.'},{id:'pack',g:'Keep track',n:'Packing list',d:'What to bring next time, and who brings it.'},{id:'watch',g:'Keep track',n:'Watch list',d:'Films and series for two, with a rating from each of you.'},{id:'goals',g:'Keep track',get n(){return'Goals for '+goalYear()},d:'Write them down and tick them off.'},{id:'sport',g:'Keep track',n:'We moved today',d:'Note the sports you did.'},{id:'food',g:'Keep track',n:'What we ate',d:'Your meals, with a picture if you like.'},{id:'weight',g:'Keep track',n:'My weight',d:'A private log. Only you can see your own numbers.'}];
+{id:'gift',g:'Share',n:'Gift list',d:'What you would like, for both of you to see. And a secret list with ideas, just for you.'},{id:'pack',g:'Keep track',n:'Packing list',d:'What to bring next time, and who brings it.'},{id:'watch',g:'Keep track',n:'Watch list',d:'Films and series for two, with a rating from each of you.'},{id:'goals',g:'Keep track',get n(){return'Goals for '+goalYear()},d:'Write them down and tick them off.'},{id:'sport',g:'Keep track',n:'We moved today',d:'Note the sports you did.'},{id:'food',g:'Keep track',n:'What we ate',d:'Your meals, with a picture if you like.'},{id:'weight',g:'Keep track',n:'My weight',d:'A log with a line over time. For both of you to see, or only for you. You choose.'},{id:'good',g:'For you',n:'Good enough',d:'For when things have to feel just right. A small OCD exercise and something to read, every day.'}];
 // Fields of the simple widgets: id, label, kind, required
 const FORM={gift:[['title','What would you like?','text',1],['link','Link','url']],open:[['title','Open when...','text',1],['text','Your letter','area',1],['photo','Photo','photo']],jar:[['text','One reason','area',1]],pack:[['title','What should not be forgotten?','text',1],['who','Who brings it?','sel',1,()=>[[me,'Me'],[other()||'them',mate()[0].toUpperCase()+mate().slice(1)],['any','Either of us']]]],watch:[['title','Film or series','text',1],['kind','What is it?','sel',1,()=>[['film','A film'],['series','A series']]],['link','Link','url']],photo:[['photo','Photo','photo',1],['text','Say something','area']],recipe:[['title','Name of the dish','text',1],['text','Ingredients and steps','area'],['link','Link','url'],['photo','Photo','photo']],goals:[['title','What do you want to do?','text',1],['both','Whose goal is it?','pick',1]],
 sport:[['title','What did you do?','text',1],['mins','Minutes','num'],['day','When','date',1]],food:[['title','What did you eat?','text',1],['photo','Photo','photo'],['day','When','date',1]],dates:[['title','Where or what?','text',1],['day','From','date',1],['end','Until','date']]};
@@ -965,7 +986,7 @@ let ink=[],inkC=0,inkW=0,askOpen=null,drawn=null,isLeft=true;
 const INK=['#451a10','#e8571a','#f6b545','#c23a2a','#7f8f5a','#5b8fc4','#ea9c7e'],INKW=[5,13];
 const LETTERS=['you miss me','you had a bad day','you cannot sleep','you are on the plane','you need a laugh','we just had a fight','you are proud of something','you feel far away'];
 const SKIES=[['sun','Sunny'],['part','A bit of both'],['cloud','Cloudy'],['rain','Rainy'],['storm','Stormy'],['snow','Snowy'],['fog','Foggy']];
-const PROMPTS=['Our future house','Us at eighty','The worst date ever','A dog that is also a sandwich','Your mother at a festival','The perfect breakfast','A monster under the bed, but friendly','Our wedding cake','The two of us as fruit','A very fancy cat','Our car after a road trip','A pirate on holiday','What love looks like','The plane that brings us together','A cactus with a job','Your boss as an animal','Our Sunday morning','A robot who cooks paella','The ugliest Christmas jumper','A stoic philosopher at the gym','Our first fight','A canal boat with too many people','The beach on a stormy day','A dragon who is afraid of heights','Our band on tour','A chair with feelings','The dish that went wrong','A cow on a bicycle','Us as superheroes','The view from our balcony'];
+const PROMPTS=['Our future house','Us at eighty','The worst date ever','A dog that is also a sandwich','Your mother at a festival','The perfect breakfast','A monster under the bed, but friendly','Our wedding cake','The two of us as fruit','A very fancy cat','Our car after a road trip','A pirate on holiday','What love looks like','The plane that brings us together','A cactus with a job','Your boss as an animal','Our Sunday morning','A robot who cooks paella','The ugliest Christmas jumper','A stoic philosopher at the gym','Our first fight','A canal boat with too many people','The beach on a stormy day','A dragon who is afraid of heights','Our band on tour','A chair with feelings','The dish that went wrong','A cow on a bicycle','Us as superheroes','The view from our balcony',"A hotel run by cats","Our first flat together","A bicycle for three","The moon on holiday","A fish that is afraid of water","The biggest sandwich in the world","A tree full of oranges, and one surprise","A dragon at the dentist","Our wedding cake, a bit too high","The neighbours as superheroes","A snowman in Barcelona","A windmill that can fly","The inside of your head on Monday","A shop that sells clouds","An elephant in a very small car","Us as two pirates","The queue at the airport","A robot making paella","A giraffe in a lift","The secret life of socks","A castle for a mouse","Our pet, ten years from now","An octopus playing in a band","The perfect Sunday","A bed that sails across the sea","A monster that only eats homework","The view from our future window","A penguin at the beach","A festival on another planet","The king of the pancakes","A snail that won a race","Our car, if we built it ourselves","A lion with a new haircut","Grandma on a skateboard","A picnic that goes wrong","A house in a teapot","A whale in the canal","The first day of summer","A very polite ghost","Two halves of an orange, holding hands"];
 const PAIRS=`Always be ten minutes late|Always be an hour early
 Live by the sea|Live in the middle of the city
 Never eat cheese again|Never eat bread again
@@ -1011,7 +1032,42 @@ Always win arguments|Never have them
 Go back to being sixteen|Jump ahead to sixty
 Eat paella with ketchup|Eat stroopwafels with garlic
 Have a personal chef|Have a personal driver
-Be woken by a kiss|Be woken by the smell of breakfast`.split('\n').map(l=>l.split('|'));
+Be woken by a kiss|Be woken by the smell of breakfast
+Have a dog that talks|Have a cat that cooks
+Know every song by heart|Know every joke in the world
+Live in a lighthouse|Live in a treehouse
+Always have cold feet|Always have warm hands that sweat
+Get a kiss every hour|Get a massage every day
+Be late for our wedding|Forget the rings
+Only eat with chopsticks|Only drink with a spoon
+Have your own museum|Have your own festival
+Share one bathroom with ten people|Have no bathroom door
+Be able to talk to animals|Be able to talk to babies
+Never queue again|Never do the dishes again
+Watch the same film every week|Listen to one song every day
+Swim in cold water every morning|Run up ten flights of stairs every evening
+Have a holiday without photos|Have photos without the holiday
+Always smell of garlic|Always smell of perfume
+Move every year|Never move again
+Be the funniest person in the room|Be the kindest person in the room
+Have a chauffeur who sings|Have a cook who cries
+Get lost in Venice|Get stuck in the Alps
+Have Sunday twice a week|Never have Monday
+Do all our calls on a bike|Do all our calls in the bath
+Have a tail|Have rabbit ears
+Forget my birthday once|Mix up my name once
+Travel to the past to meet me as a child|Travel to the future to see us old
+Give up your pillow|Give up your blanket
+Sit next to a crying baby|Sit next to someone who wants to talk
+Eat dinner in a tree|Eat dinner under water
+Have a secret garden|Have a secret library
+Only wear orange|Only wear grey
+Have a robot that cleans|Have a robot that tells stories
+Be a famous chef with no taste|Be a famous singer who cannot dance
+Celebrate Christmas in the summer|Celebrate your birthday in the snow
+Read every message out loud|Sing every message you send
+Always find a parking place|Always get the best table
+Have breakfast with a king|Have dinner with a clown`.split('\n').map(l=>l.split('|'));
 const hasPic=x=>okId(x.photo),wById=id=>WID.find(w=>w.id===id),ours=w=>items.filter(x=>x.w===w),short=d=>isDay(d)?new Date(d+'T12:00').toLocaleDateString('en-GB',{day:'numeric',month:'short'}):'';
 const wArt=(id,cls='')=>`<svg class="${cls}" viewBox="0 0 100 100" aria-hidden="true">${WI[id]}</svg>`;
 const mate=()=>{const o=other();return o&&names[o]?names[o]:'your partner'};
@@ -1022,7 +1078,8 @@ function tease(id){const L=ours(id);
   if(id==='photo'){const x=L[0];return x?`From ${x.by===me?'you':mate()}, ${x.day===day?'today':short(x.day)}`:'Send the first one'}
   if(id==='goals'){const y=L.filter(x=>x.year===goalYear());return y.length?`${y.filter(x=>x.done).length} of ${y.length} done`:'Write your first one'}
   if(id==='recipe')return L.length?`${L.length} saved`:'Add your favourite';
-  if(id==='weight')return'Only for you';
+  if(id==='weight')return kgPub()?'For both of you':'Only for you';
+  if(id==='good')return goodTease();
   if(id==='gift'){const n=L.filter(x=>x.by!==me).length;return n?`${n} ${n===1?'wish':'wishes'} from ${mate()}`:'What would you like?'}
   if(id==='open'){const n=L.filter(x=>x.by!==me&&!x.opened).length;return n?`${n} ${n===1?'letter':'letters'} for you`:'Write a letter'}
   if(id==='jar'){const n=L.filter(x=>x.by!==me).length;return n?`${n} ${n===1?'reason':'reasons'} for you`:'Drop in the first one'}
@@ -1032,7 +1089,7 @@ function tease(id){const L=ours(id);
   const t=L.filter(x=>x.day===day);return t.length?t[0].title:'Nothing noted today'}
 function drawWidgets(){const on=WID.filter(w=>onW.includes(w.id));
   setHtml($('mine'),on.map((w,i)=>{const p=['photo','food','recipe'].includes(w.id)&&ours(w.id).find(hasPic);return`<button class="card wc c${i%4}" data-w="${w.id}"><b>${esc(w.n)}</b><span>${esc(tease(w.id))}</span>${p?`<img src="${photoUrl(p.photo)}" alt="">`:wArt(w.id,'wi')}</button>`}).join(''));
-  setHtml($('gal'),['Share','Keep track'].map(g=>`<h3>${g}</h3><ul>${WID.filter(w=>w.g===g).map(w=>{const o=onW.includes(w.id);return`<li>${wArt(w.id)}<span><b>${esc(w.n)}</b>${esc(w.d)}</span><button class="btn ${o?'is':'go'}" data-t="${w.id}" aria-pressed="${o}" aria-label="${esc(w.n)}${o?', added. Tap to remove':', add'}">${o?check+'Added':'Add'}</button></li>`}).join('')}</ul>`).join(''));
+  setHtml($('gal'),['Share','For you','Keep track'].map(g=>`<h3>${g}</h3><ul>${WID.filter(w=>w.g===g).map(w=>{const o=onW.includes(w.id);return`<li>${wArt(w.id)}<span><b>${esc(w.n)}</b>${esc(w.d)}</span><button class="btn ${o?'is':'go'}" data-t="${w.id}" aria-pressed="${o}" aria-label="${esc(w.n)}${o?', added. Tap to remove':', add'}">${o?check+'Added':'Add'}</button></li>`}).join('')}</ul>`).join(''));
   if(curW&&$('dWid').open)feedW()}
 $('mine').onclick=e=>{const b=e.target.closest('[data-w]');if(b)openW(b.dataset.w)};
 const setW=(id,on)=>save(()=>db.collection('widgets').doc(id).set({on,by:me,at:Date.now()}));
@@ -1042,13 +1099,208 @@ async function flip(id,on){if(wBusy.has(id))return false;wBusy.add(id);const was
 $('gal').onclick=async e=>{const b=e.target.closest('[data-t]');if(!b)return;const id=b.dataset.t,y=$('dGal').scrollTop;const p=flip(id,!onW.includes(id));$('dGal').scrollTop=y;$('gal').querySelector(`[data-t="${id}"]`)?.focus({preventScroll:true});await p};
 
 /* the pop-up of one widget: a form that stays put and a feed that follows the data */
-let gTab='wish',myGifts=[];
-function openW(id){curW=id;gTab='wish';wEdit=null;wFile=null;wMonth=0;askOpen=null;drawn=null;$('dWid').dataset.w=id;$('wT').textContent=wById(id).n;formW();feedW();open('dWid')}
+let gTab='wish',myGifts=[],kgSet=null,privOk=false;
+// Weight is for both of you, unless you say so. Numbers from when this was always private stay private until you choose.
+const kgPub=()=>kgSet?kgSet.pub:!myKg.length,kgOf=i=>{const S=items.filter(x=>x.w==='weight'&&x.by===i&&x.kg>0&&isDay(x.day));if(i!==me)return S;const m=new Map([...S,...myKg].map(x=>[x.day,x]));return[...m.values()]};
+const kgPut=(pub,x)=>pub?db.doc('items/kg_'+me+'_'+x.day).set({w:'weight',by:me,at:Date.now(),day:x.day,kg:x.kg}):db.collection('data/users/'+me).doc('kg_'+x.day).set({kg:x.kg,day:x.day});
+const kgDel=x=>x.id.startsWith('kg_'+me)?db.doc('items/'+x.id).delete():db.collection('data/users/'+me).doc(x.id).delete();
+async function kgMove(pub){if(busy||!privOk||pub===kgPub())return;busy=true;const L=kgOf(me).filter(x=>x.id.startsWith('kg_'+me)!==pub);const ok=await save(async()=>{await db.collection('data/users/'+me).doc('set_kg').set({kgset:true,pub});for(const x of L){await kgPut(pub,x);await kgDel(x)}});busy=false;if(ok){kgSet={pub};toast(pub?'You can both see it now':'Only you can see it now');formW();feedW()}}
+/* Good enough: a quiet corner for when things have to be just right. No numbers and no streaks on purpose, because those can become a ritual too.
+   Everything here is private. Only the tree can be shared, and only if you choose that. */
+const GRP=s=>s.split('\n').map(l=>l.split('|')),GR=GRP(`Not finished|Some minds are ruled less by fear than by an itch: something is not right yet. It feels like tension, not like panic. More than half of the people with OCD know this feeling. It has a name, “just right”, and it is not a character flaw.|I
+Why it keeps coming back|You fix the thing and the itch goes away. For a moment. That short relief is exactly what teaches your head to send the itch again next time. So the way out is not fixing better. It is fixing less.|I
+Give it a name|The first step is to call it what it is. Not “I have to change this”, but “there is that urge again”. You do not have to argue with it. Naming it already puts a little space between you and it.|S
+A feeling is not a task|An urge can feel as real as a phone that rings. But you are allowed to hear it and not pick up. It may ring for a while. Phones do that.|
+It is your brain, not you|The second step: remember where it comes from. It is a signal that got stuck, not a message about who you are or what you should do next.|S
+Go and do something else|The third step is the one that does the work: put your attention on something real while the urge is still there. A walk, a call, a game, that package. You do not wait until it is quiet. You go anyway.|S
+What is it worth?|The fourth step comes by itself after a while. You start to see the urge for what it is: loud, but not important. Like an advert before a video.|S
+Start low on the ladder|Nobody begins with the hardest thing. Think of a ladder: at the bottom something that itches a little, at the top something you cannot imagine yet. You start where it is just uncomfortable enough.|C
+Less is also a step|If leaving it completely is too much, do it less. Fix one thing instead of all of them. Look once instead of again and again. A smaller ritual is already a crack in it.|C
+Do not swap|Watch out for the clever trick: not doing the ritual, but quietly doing a different one. In your head, or with your hands. If it is meant to make the itch go away, it is the same thing in another coat.|C
+Do not push the thought away|Try not to think of an orange. See? Pushing makes it stick. Let the thought sit there like a strange guest at a party. You do not have to talk to it, and you do not have to throw it out.|C
+The opposite|There are two good answers to an urge. One: notice it and do nothing. Two: do the opposite, on purpose. If it wants the picture straight, you hang it a little crooked. The second one is braver, and often funnier.|N
+Do not repair it later|If you left something “wrong” on purpose, let it stay wrong. Fixing it an hour later tells your head that it was right to complain. And if you did fix it? No drama. Wait a bit, and make it wrong again.|N
+Setbacks are part of it|There will be days when it wins. That says nothing about the days before. Everybody who gets better at this has them. Be as kind to yourself as you would be to a friend.|N
+Asking “is this okay?”|Asking someone if something is right can be a ritual too. It feels good for a minute, and then the question comes back. You can also ask for something else: a hug, or some company.|N
+Looking it up|Searching the internet until you are sure is the same itch behind a screen. “Maybe it is, maybe it is not” is a complete answer. Not a nice one, but a complete one.|N
+Maybe|The word maybe is a muscle. Maybe it is right, maybe it is not. The more often you leave a maybe alone, the less it weighs.|N
+It gets louder first|When you do not give in, the urge often gets louder before it gets quieter. That does not mean that you are doing it wrong. A child in a supermarket also cries hardest just before it stops.|
+Practice beats insight|You can understand all of this in an evening. It changes by doing it, small and often. Every time you leave something as it is, your head learns a little.|S
+Numbers are patient|Numbers are popular with this kind of itch, because they are so neat. They can be even, or fit, or match. But the number does not know that. It is fine with being any number.|
+New year, new itch|When something big changes, like a year, your head may want everything else to change along with it. That is a lot of work for a calendar.|
+What does it cost?|Not as a reproach, just as a question: what did the last ritual take? Ten minutes, a good mood, the thing you really wanted to do? That is what you are winning back.|
+Two kinds of important|Some things feel important. Some things are important. They are not always the same things. The itch is very good at the first kind.|
+You can bring it along|You do not have to be rid of the feeling before you begin. Put it in your bag and take it with you. It is allowed to come. It is just not allowed to drive.|
+Good enough is a skill|Good enough is not lazy. It is choosing where your attention goes. Some things deserve everything you have. Most things do not.|
+Your own ladder|What itches for you does not itch for someone else. So your ladder looks like nobody else’s. Think of one thing that is on the lowest step for you. Only think of it.|C
+Notice where it lives|Next time, look where you feel it. In your chest, your hands, behind your eyes? Look at it with a bit of curiosity, like at weather. You do not need to do anything with it.|S
+Be proud of small things|Did you leave something? Tell yourself that it was hard and that you did it. That sounds childish, but it is part of the method, and it helps.|C
+Perfect has no end|If something has to feel perfect, there is no moment when it is done. You decide when it is done. That can be earlier than your head thinks.|I
+The five percent|You do not have to beat it. Give a little less than yesterday, or a bit later than yesterday. That is what progress looks like from close by.|
+Somebody next to you|You can ask someone to help without letting them reassure you. For example: “Can you stay on the phone while I leave this?” That is not weak. That is smart.|N
+A plan for hard moments|It is easier when you are tired, busy or alone? No, harder. If you know when you are vulnerable, decide now what you will do then. One sentence is enough.|N
+The itch in disguise|Sometimes it says: “I am only being tidy”, or “I just like it better this way”. Check it with one question: could I also leave it? If that feels impossible, it was the itch.|
+Boredom is good news|If leaving something starts to feel boring, it worked. Then you can take a step up the ladder. Boring is the best sign there is.|C
+Nobody checks|Most of the things that have to be right are only seen by you. That makes them annoying, but also very practical. You can practise all day and nobody notices.|
+Also on a good day|Practising on an easy day is worth just as much. You do not only learn to swim when you fall in the water.|
+Time after|Think of something you would like to do with the time and the space that come back. It does not have to be big. That is what this is really about.|
+It does not define you|You are not a person made of rituals who sometimes has a day off. You are you, and sometimes there is an itch. That order matters.|S
+You may skip this|This page too. If you notice that you have to open it, or that you feel bad about a day without it, then leave it closed for a day. That is a perfect exercise.|
+What you already know|You know it now: name it, let it itch, do something real, be kind if it does not work. The rest is repeating, on ordinary days, not perfectly.|`),GS=GRP(`1|Leave one thing crooked|Move a cup, a book or a picture a little out of line. Leave it like that until tomorrow.
+1|Just say it|The next time you feel an urge, say to yourself: “There is the itch.” You do not have to do anything else.
+1|Wait one song|When you want to fix something small, put on a song first. After the song you decide.
+1|Stop halfway|Stop reading an article or a page in the middle. Close it. Leave it unfinished.
+1|One sock different|Put on two socks that do not match. Go through your day with them.
+1|Strange time|Set an alarm or a timer for an odd time, not a round one. Let it be odd.
+1|Leave one tab|Close your browser with one tab still open that does not belong there. Or leave one notification unread.
+1|The wrong spoon|Use the cup, spoon or chair that you never choose. Do not swap back halfway.
+1|One look|Pick something you like to check twice, something small and harmless. Today you look once.
+1|Uneven on purpose|Put your things on the table in a way that does not line up. Then have dinner there.
+1|Send it like that|Send a message to a friend without reading it again.
+1|Let the volume be|Put the volume on a number that you would normally avoid. Leave it for the whole song.
+1|Another route|Take a slightly different way to somewhere you go often. No need to make up for it on the way back.
+1|A messy corner|Choose one small corner and do not tidy it today. You are allowed to look at it.
+1|A smile for the itch|Give the urge a silly name. Next time you can say: “Hello, there you are again.”
+1|Eat it in the wrong order|Begin with what you normally keep for last.
+2|One typing mistake|Leave a small typing mistake in a message to someone you like. Do not correct it, do not explain it.
+2|A number that does not fit|Is there a list or a count that has to be a certain number? Add one, or take one away. Leave it for today.
+2|Wait a cup of tea|Do you feel that something must be changed now? Make tea and drink it first. All of it. Then decide.
+2|Half a job|Tidy half a drawer or half a table. Then stop, exactly when you would like to go on.
+2|Do the opposite|Pick one thing that your head wants straight, even or closed. Make it crooked, odd or open. Walk away.
+2|No going back|Once today, leave the room without going back for the small thing that does not feel right.
+2|Post it imperfect|Share or save a photo without editing it, straightening it or choosing for ten minutes.
+2|Leave the odd one|If you see a row that is not complete, let it be incomplete. Even if you have the missing one.
+2|First things first|Do one real thing before you fix anything that only feels wrong. Then see if it still matters.
+2|Without asking|Do you want to ask someone if something is okay? Do not ask today. Say to yourself: “Maybe.”
+2|Touch it once|If something has to be done again until it feels right, do it once. Let it feel wrong, and walk on.
+2|One less|Do a habit that you always do a fixed number of times, just one time less.
+2|Mix them|Put things that belong sorted by colour or size a little mixed up. Leave them until the weekend.
+2|Write it badly|Write a note or a shopping list in ugly handwriting. Use it like that.
+2|The first one|Take the first one from the shelf in the shop. Not the one behind it.
+2|Tell someone|Tell somebody you trust about one thing that itched today. Not to hear that it is okay. Just to have said it.
+2|The bed with a fold|Make your bed with one fold in it. Sleep in it tonight.
+2|Start in the middle|Begin a list, a drawer or a cleaning job in the middle instead of at the beginning.
+3|Leave it for a week|Pick one thing online or at home that does not “match”, and leave it for a week. You do not have to check on it.
+3|The profile|Open a profile or page of yours that has to be right. Change nothing. Close it again.
+3|The wrong number stays|Choose a number somewhere that bothers you, like a count or a volume. Leave it wrong until next week.
+3|Two urges, no answer|Today you let two urges go by without doing anything. You may choose which ones.
+3|Crooked and visible|Hang or put something crooked in a place where you see it every day. Let it hang.
+3|Say it out loud|Say to someone: “This does not feel right, and I am going to leave it.” Then leave it.
+3|Undo a ritual|Did you fix something today? Make it wrong again. No hurry, no anger. Just wrong again.
+3|Send the second best|Hand in, send or finish something when it is good enough, well before it feels perfect.
+3|A walk around the block|When the urge is strong, go outside first. Take it with you. When you are back you may decide.
+3|Skip a favourite|Choose a small ritual that you do almost every day, and skip it once. Notice what happens, also if nothing happens.
+3|Leave a gap|Take one thing out of a collection, a row or a series, and put it in another room.
+3|Finish without checking|Pack a bag or finish a form without checking it one more time. Choose something where a mistake is harmless.
+3|Maybe, all day|Answer every “is this right?” in your head today with one word: “Maybe.” And go on with what you were doing.
+3|Real thing first|Take the thing that has been waiting the longest. Do only the first small piece of it, before anything else.`),GY=GRP(`1|Leave one old number|The year changes, and your head may want to change other things with it. Pick one small thing that still has the old number, and leave it.
+1|The new year does not mind|Choose one list, playlist or folder that does not match the new year at all. Let it be out of step.
+2|Skip one update|Is there something that you want to change because of the new year, and only because of that? Leave it until February.
+2|Any number will do|Give something a number today that has nothing to do with the year. A list, an alarm, a goal. Any number.
+2|Spend the time|Think of one thing you wanted to change for the new year, just because it had to fit. Use that time for something you really want or need.
+3|Break the match|Find something that matches the year perfectly, and spoil it a little. Take one away, or add one. Leave it.`),GT=GRP(`Be on the same team|It is the two of you against the itch, not you against {n}. You can even give the itch a name together, so you can laugh about it.
+Support, not reassurance|“I can see that this is annoying for you” helps. “It is fine, really, it is right like that” feels kind, but it makes the question come back.
+Ask first|Do not become the teacher. Ask: “Do you want me to help with this, or just to be here?”
+Do not argue with it|You will not win with logic, and most people with OCD already know that it is not logical. Talk about something else, or do something together.
+Do not join in|Try not to check, count or fix things along with {n}. Agree on it together first, on a calm day, so that it does not come as a surprise.
+Slowly is fine|If you used to help with rituals, do not stop from one day to the next. Agree on one small thing at a time.
+Notice what went well|“You left it, I saw that.” One sentence is enough. No big applause, then it becomes a performance.
+A bad day is a bad day|Setbacks are part of it. Do not ask what went wrong. Ask what would be nice now.
+Not in the heat of the moment|Talk about OCD when it is quiet, not in the middle of an urge. In the moment short and warm is best.
+Offer something real|“Shall we order that package together now, while we are on the phone?” works better than “you still have to do that”.
+Do not count along|Do not ask how many times or how many days. Numbers can become part of the itch.
+Let it be {n}’s|This page belongs to {n}. If it stays closed for a week, that is allowed. Do not remind, ask how things are instead.
+Read a little about it|If you understand how it works, you take it less personally. The sources are at the bottom of this page.
+Wait together|An urge passes more easily with company. Stay on the phone, tell something about your day, and do not talk about the urge.
+A joke is allowed|If {n} can laugh about it, you can too. Only laugh about the itch, never about the person.
+Look after yourself|You do not have to solve this. You may also be tired of it. Talk to a friend, and keep doing things that are only yours.
+Say no kindly|“I love you, and that is why I will not check it for you.” Then offer something else: a hug, a walk, a film.
+Suggest help at the right time|If it takes a lot of time or makes {n} unhappy, a psychologist who works with ERP can really help. Offer to look for one together.
+Ask about the time that comes back|“What would you like to do with a free evening?” That is a nicer conversation than one about symptoms.
+Trust the small steps|From far away it looks like nothing happens. Leaving one small thing alone can be a big thing on the inside.`),GSRC={"I": ["IOCDF, “Just Right” OCD fact sheet", "https://iocdf.org/wp-content/uploads/2018/06/Just-Right-OCD-Fact-Sheet-2.pdf"], "N": ["Cardiff and Vale NHS, OCD self-help guide", "https://cavuhb.nhs.wales/files/obsessive-compulsive-disorder/ocd-self-help-guide/"], "C": ["CNTW NHS, Obsessions and compulsions", "https://selfhelp.cntw.nhs.uk/self-help-guides/obsessions-and-compulsions/print/550"], "S": ["Jeffrey Schwartz, the four steps (Brain Lock)", "https://www.psychologytoday.com/au/blog/use-your-mind-change-your-brain/201106/you-are-not-your-brain"], "M": ["Mind, helping someone with OCD", "https://www.mind.org.uk/information-support/types-of-mental-health-problems/obsessive-compulsive-disorder-ocd/for-friends-family/"]},GSPOT=[[176,141],[133,46],[162,108],[247,113],[246,174],[137,123],[110,124],[155,76],[221,110],[249,83],[181,66],[189,93],[189,119],[130,86],[162,34],[157,167],[222,69],[254,149],[232,132],[109,172],[192,169],[189,40],[218,169],[137,150],[103,82],[208,137],[277,130],[72,116],[72,89],[90,147],[272,105]];
+const GTREE='<path d="M176 262C171 236 180 214 170 190C164 176 150 168 138 158M171 200C178 182 196 176 210 160M172 214C168 206 160 200 150 198" fill="none" stroke="#8a5a3a" stroke-width="11" stroke-linecap="round"/><path d="M148 266C160 258 190 258 206 266" fill="none" stroke="#8a5a3a" stroke-width="7" stroke-linecap="round" opacity=".55"/><ellipse cx="170" cy="78" rx="74" ry="56" fill="#93a45c"/><ellipse cx="104" cy="112" rx="62" ry="46" fill="#849650"/><ellipse cx="238" cy="108" rx="64" ry="48" fill="#8a9b55"/><ellipse cx="140" cy="146" rx="70" ry="40" fill="#9cad66"/><ellipse cx="212" cy="150" rx="66" ry="40" fill="#93a45c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(172 37) rotate(19)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(162 38) rotate(132)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(168 132) rotate(99)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(98 92) rotate(98)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(222 55) rotate(59)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(243 81) rotate(142)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(180 29) rotate(117)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(132 119) rotate(88)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(213 120) rotate(20)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(155 135) rotate(68)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(235 98) rotate(46)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(145 32) rotate(24)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(180 120) rotate(21)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(187 118) rotate(8)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(240 64) rotate(39)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(235 100) rotate(34)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(125 46) rotate(52)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(94 86) rotate(15)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(231 62) rotate(151)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(108 105) rotate(12)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(170 23) rotate(43)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(222 100) rotate(7)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(214 55) rotate(146)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(155 36) rotate(121)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(237 90) rotate(125)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(180 121) rotate(168)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(100 146) rotate(8)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(127 79) rotate(26)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(91 67) rotate(6)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(68 149) rotate(59)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(163 95) rotate(58)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(61 84) rotate(53)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(113 71) rotate(29)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(82 147) rotate(177)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(129 153) rotate(53)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(47 131) rotate(161)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(157 108) rotate(147)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(117 75) rotate(81)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(126 145) rotate(40)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(57 91) rotate(175)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(55 84) rotate(106)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(56 136) rotate(121)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(143 146) rotate(139)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(91 71) rotate(38)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(66 92) rotate(36)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(116 75) rotate(99)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(48 118) rotate(135)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(153 131) rotate(88)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(142 136) rotate(9)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(160 108) rotate(71)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(148 146) rotate(162)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(143 149) rotate(145)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(280 132) rotate(22)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(274 86) rotate(17)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(220 140) rotate(148)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(297 130) rotate(103)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(296 94) rotate(99)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(267 79) rotate(39)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(211 137) rotate(147)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(229 74) rotate(136)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(293 108) rotate(93)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(190 125) rotate(144)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(255 72) rotate(113)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(251 62) rotate(71)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(208 66) rotate(56)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(242 62) rotate(138)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(286 89) rotate(72)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(231 153) rotate(112)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(271 78) rotate(89)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(302 120) rotate(36)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(189 139) rotate(82)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(299 122) rotate(9)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(280 87) rotate(27)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(237 144) rotate(94)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(287 92) rotate(91)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(271 65) rotate(118)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(216 148) rotate(41)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(245 142) rotate(51)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(138 177) rotate(125)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(144 183) rotate(27)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(140 176) rotate(100)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(104 116) rotate(158)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(163 175) rotate(125)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(84 132) rotate(149)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(99 126) rotate(3)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(187 157) rotate(63)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(179 112) rotate(96)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(133 181) rotate(51)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(73 132) rotate(124)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(165 114) rotate(24)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(116 116) rotate(57)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(205 135) rotate(107)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(125 117) rotate(158)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(207 133) rotate(72)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(105 120) rotate(179)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(156 185) rotate(157)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(90 157) rotate(75)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(190 141) rotate(47)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(90 133) rotate(142)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(121 179) rotate(57)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(138 113) rotate(165)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(101 173) rotate(20)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(172 112) rotate(66)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(114 119) rotate(6)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(193 178) rotate(111)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(236 181) rotate(11)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(220 118) rotate(26)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(246 173) rotate(150)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(276 159) rotate(127)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(264 129) rotate(145)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(205 185) rotate(104)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(239 185) rotate(147)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(213 186) rotate(169)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(219 184) rotate(88)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(183 183) rotate(99)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(161 147) rotate(64)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(234 114) rotate(1)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(223 110) rotate(105)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(237 181) rotate(0)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(169 165) rotate(172)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(194 118) rotate(109)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(153 168) rotate(160)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(243 177) rotate(122)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(151 169) rotate(95)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(215 118) rotate(38)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(209 189) rotate(128)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(203 182) rotate(87)" fill="#94a55e"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(252 178) rotate(58)" fill="#7f914c"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(168 173) rotate(115)" fill="#a8b873"/><path d="M0 -8C5 -4 5 4 0 8C-5 4 -5 -4 0 -8Z" transform="translate(167 140) rotate(37)" fill="#94a55e"/>';
+let gd={set:null,days:{},weeks:{},real:null},gU=null,gM=0,gTip=0,gPick=false,gT=0,gMore='';
+const gDoc=id=>db.collection('data/users/'+me).doc(id),gHash=s=>{let n=7;for(const c of s)n=(n*31+c.charCodeAt(0))%1000003;return n},gWeek=d=>shift(d,-((new Date(d+'T12:00').getDay()+6)%7));
+try{gU=JSON.parse(localStorage.getItem('mnUrge')||'null')}catch{}
+const gKeep=()=>{try{gU?localStorage.setItem('mnUrge',JSON.stringify(gU)):localStorage.removeItem('mnUrge')}catch{}};
+function goodIn(P){const s={set:null,days:{},weeks:{},real:null};for(const x of P){if(x.ge==='set')s.set=x;else if(x.ge==='day')s.days[x.day]=x;else if(x.ge==='week')s.weeks[x.day]=x;else if(x.ge==='real')s.real=x}gd=s;if($('dGood').open)drawGood()}
+const gVal=x=>x?x.step||x.real||x.urge?2:x.read?1:0:0,gHis=()=>items.find(x=>x.w==='good'&&x.by!==me);
+const goodTease=()=>{const r=gd.set?.role;return!r?'For when it has to feel just right':r==='help'?'A small tip for you':gVal(gd.days[day])>1?'Done for today':'Something small for today'};
+async function gSave(id,d){if(!me)return false;return save(()=>gDoc(id).set(d))}
+async function gDay(p){const{id:_,...c}=gd.days[day]||{};const d={...c,ge:'day',day,...p};gd.days[day]=d;drawGood();const ok=await gSave('ge_d_'+day,d);if(ok)gShare();return ok}
+async function gSet(p){const{id:_,...c}=gd.set||{};const d={level:1,ease:0,share:false,...c,ge:'set',...p};gd.set=d;drawGood();return gSave('ge_set',d)}
+// Only which days had a blossom or an orange. Never a word of what you did or wrote.
+async function gShare(){if(!gd.set?.share)return;const days={};Object.keys(gd.days).sort().slice(-100).forEach(d=>{const v=gVal(gd.days[d]);if(v)days[d]=v});await save(()=>db.doc('items/good_'+me).set({w:'good',by:me,at:Date.now(),days}))}
+// Today's exercise: not one you just had, at your own level, and around New Year also something about the new number.
+function gStep(){const t=gd.days[day]||{};const get=k=>({k,x:(k[0]==='Y'?GY:GS)[+k.slice(1)]});if(t.ex&&get(t.ex).x)return get(t.ex);
+  const lv=gd.set?.level||1,had=Object.values(gd.days).filter(d=>d.day<day&&d.ex).sort((a,b)=>a.day<b.day?1:-1).slice(0,40).map(d=>d.ex),pool=(A,c,f)=>A.map((x,i)=>[c+i,x]).filter(([k,x])=>f(+x[0])&&!had.includes(k)).map(x=>x[0]);
+  const md=day.slice(5),se=md>='12-20'||md<='01-31'?pool(GY,'Y',l=>l<=(had.length?lv+1:1)):[];let L=pool(GS,'S',l=>l===lv);if(!L.length)L=GS.map((x,i)=>'S'+i).filter(k=>+GS[+k.slice(1)][0]===lv);if(se.length&&(!had.length||gHash(day+'y')%4<3)&&!t.alt)L=se;
+  const n=gHash(day+me);let k=L[n%L.length];if(t.alt){L=L.filter(x=>x!==t.alt);k=L[n%L.length]||k}return get(k)}
+const gRead=()=>{const n=Object.values(gd.days).filter(d=>d.read&&d.day!==day).length;return GR[n%GR.length]};
+const gBloom='<g fill="#fffaf3" stroke="#eec9a0" stroke-width=".8"><circle cx="0" cy="-5" r="4.200"/><circle cx="4.800" cy="-1.500" r="4.200"/><circle cx="3" cy="4" r="4.200"/><circle cx="-3" cy="4" r="4.200"/><circle cx="-4.800" cy="-1.500" r="4.200"/></g><circle r="2.600" fill="#f0a43c"/>';
+const gTree=(V,name)=>`<svg class="gtr" viewBox="0 0 340 272" role="img" aria-label="${esc(name)}">${GTREE}${V.map((v,i)=>{const[x,y]=GSPOT[i%31];return v>1?`<use href="#iB" x="${x-14+i*7%5}" y="${y-14}" transform="rotate(0)" style="--i:${i}" class="gfr" width="34" height="34"/>`:`<g transform="translate(${x} ${y}) rotate(${i*47%90})">${gBloom}</g>`}).join('')}</svg>`;
+function gGrow(D,own){const b=new Date(day+'T12:00'),m=new Date(b.getFullYear(),b.getMonth()+gM,1,12),k=`${m.getFullYear()}-${String(m.getMonth()+1).padStart(2,'0')}`,V=Object.keys(D).filter(d=>d.startsWith(k)&&D[d]).sort().map(d=>D[d]),mo=gWeek(day),name=m.toLocaleDateString('en-GB',{month:'long'}),first=Object.keys(D).filter(d=>D[d]).sort()[0]||day;
+  return`<div class="gch"><button data-gm="-1" aria-label="Month before" ${first.slice(0,7)<k?'':'disabled'}>\u2039</button><b>${name}</b><button data-gm="1" aria-label="Next month" ${gM<0?'':'disabled'}>\u203a</button></div>${gTree(V,'Tree of '+name)}<p class="gn">${V.length?own?'A blossom for reading, an orange for doing something.':'A blossom is a day of reading, an orange a day of doing.':own?gM?'A quiet month.':'Your tree is waiting. The first thing you do hangs something in it.':'Nothing in it yet this month.'}</p><div class="gwk">${[0,1,2,3,4,5,6].map(i=>{const d=shift(mo,i),v=D[d]||0;return`<span class="${d===day?'t':''} ${d>day?'f':''}"><svg viewBox="-17 -17 34 34" role="img" aria-label="${v>1?'done':v?'read':d>day?'still to come':'a free day'}">${v>1?'<use href="#iB" x="-17" y="-17"/><path d="M-6 .5L-1.500 5L7 -4.500" fill="none" stroke="#fffaf3" stroke-width="3.400" stroke-linecap="round" stroke-linejoin="round"/>':v?`<g transform="scale(1.500)">${gBloom}</g>`:'<circle r="4" class="gdot"/>'}</svg>${'MTWTFSS'[i]}</span>`}).join('')}</div>`}
+const ROOM=['Hardly any','A little','Quite a bit','A lot','Almost all of it'];
+function gRoom(){const w=gWeek(day),W=Object.values(gd.weeks).sort((a,b)=>a.day<b.day?-1:1).slice(-12),c=gd.weeks[w],late=num(day)-num(w)>=4,ask=!c&&(late||!W.length);let g='';
+  if(W.length>1){const P=W.map((x,i)=>[14+i/(W.length-1)*292,20+x.room*20]),L=P.map((p,i)=>{if(!i)return`M${p[0]} ${p[1]}`;const q=P[i-1],m=(p[0]+q[0])/2;return`C${m} ${q[1]} ${m} ${p[1]} ${p[0]} ${p[1]}`}).join('');g=`<svg class="grm" viewBox="0 0 320 122" role="img" aria-label="Room in your head, from the first weeks until now"><path d="${L}L306 118L14 118Z" fill="#ffd3a6" opacity=".75"/><path d="${L}" fill="none" stroke="#e8601f" stroke-width="4" stroke-linecap="round"/><circle cx="${P.at(-1)[0]}" cy="${P.at(-1)[1]}" r="7" fill="#e8601f" stroke="#fffaf3" stroke-width="3"/></svg><div class="grl"><span>First weeks</span><span>Now</span></div><p class="gn">The higher the line, the more room there was for other things. It goes up and down for everybody.</p>`}
+  return`<section class="gc"><h3>Room in your head</h3>${ask?`<p>How much of your week went to the itch?</p><div class="gop">${ROOM.map((x,i)=>`<button data-gr="${i}">${x}</button>`).join('')}</div>`:c?`<p>This week: <b>${ROOM[c.room].toLowerCase()}</b>. I will ask again next week.</p>${c.room>2?'<p>That sounds like a heavy week. You do not have to carry that alone. A psychologist who knows OCD can really help, and there is more about that at the bottom of this page.</p>':''}`:'<p>One small question, at the end of the week.</p>'}${g}</section>`}
+const GW=[['One song',2.1e5],['A cup of tea',4.2e5],['A walk around the block',7.8e5]];
+function gUrge(){const s=gU?.s||0,re=gd.real?.text;
+  if(!s)return`<button class="gur" data-gu="1"><b>An urge right now?</b><span>Four small steps, together with this page</span></button>`;
+  const bar=`<div class="gst" role="img" aria-label="Step ${s} of 4">${[1,2,3,4].map(i=>`<i class="${i<=s?'on':''}"></i>`).join('')}</div>`,x='<button class="evl" data-gu="0">Stop here</button>';
+  if(s===1)return`<section class="gc dk">${bar}<h3>Say what it is</h3><p>Something does not feel right, and your head wants you to fix it. That is a feeling, not a task. Say it to yourself: \u201cThere is the itch.\u201d</p><button class="evb" data-gu="2">I said it</button>${x}</section>`;
+  if(s===2)return`<section class="gc dk">${bar}<h3>Let it wait</h3><p>You do not have to decide never. Only not now. How long can it wait?</p><div class="gop">${GW.map((w,i)=>`<button data-gw="${i}">${w[0]}</button>`).join('')}</div>${x}</section>`;
+  if(s===3)return`<section class="gc dk">${bar}<h3>Do something real</h3><p>${re?`What about this one: <b>${esc(re)}</b>? You can take the feeling with you.`:'Call someone, go outside, or do something small that has been waiting. You can take the feeling with you.'}</p><div class="gsun"><svg viewBox="0 0 400 400" aria-hidden="true" id="gSun"><use href="#iL"/><use href="#iR"/></svg></div><p>When the orange has come up, you decide again. It may get louder first. That is normal.</p><button class="evb" data-gu="4">I am ready now</button>${x}</section>`;
+  return`<section class="gc dk">${bar}<h3>And now?</h3><p>Every answer here counts.</p><div class="gop"><button data-ge="quiet">It got quieter, I left it</button><button data-ge="left">It is still there, and I left it</button><button data-ge="did">I did it in the end</button></div></section>`}
+const gSrc=k=>GSRC[k]?`<small class="gs">Based on: ${GSRC[k][0]}</small>`:'';
+const gInfo=help=>`<details class="why"><summary>${help?'When more help is a good idea':'When to look for more help'}</summary><p>This page uses ideas from real self-help guides, but it is not a treatment and it cannot tell you whether something is OCD. A doctor or psychologist can.</p><p>Look for help if it takes more than an hour a day, if it gets in the way of sleep, work or people, or if this page makes it worse. Ask for <b>CBT with ERP</b>. That is the treatment that is recommended first. In Spanish: exposici\u00f3n con prevenci\u00f3n de respuesta. In Dutch: exposure met responspreventie.</p><p>The exercises are for things that only feel wrong. Not for medicine, or for things that are really about safety.</p><p>Do you ever think about hurting yourself? Call 112 if it is urgent. In Spain you can call 024 day and night, in the Netherlands 113 or 0800-0113.</p></details><details class="why"><summary>Where this comes from</summary><p>The texts are written for this app, based on these guides:</p>${Object.values(GSRC).map(s=>`<p><a href="${s[1]}" target="_blank" rel="noopener">${s[0]}</a></p>`).join('')}</details>`;
+function drawGood(){const o=other(),nm=esc(o?Who(o):'your partner'),Nm=nm[0].toUpperCase()+nm.slice(1),r=gd.set?.role,keep=$('gdR')?.value,foc=document.activeElement?.id==='gdR';let h;
+  if(ro||!me)h='<h2>Good enough</h2><p class="gl">Log in to use this page.</p>';
+  else if(!privOk)h='<h2>Good enough</h2>';
+  else if(!r)h=`<h2>Good enough</h2><p class="gl">A quiet corner for when things have to feel just right, even, finished or matching. Every day something short to read and one small exercise. A few minutes, and you can skip any day.</p><div class="ghero">${gTree([2,1,2,2,1,2],'A tree with a few oranges')}</div><button class="evb" data-gx="me">This is for me</button><button class="evb l" data-gx="help">I want to help ${nm}</button><p class="gn">What you do here is only for you. You can choose later if ${nm} may see your tree.</p>`;
+  else if(r==='help'){const t=GT[(num(day)+gTip)%GT.length],H=gHis();
+    h=`<h2>Next to ${nm}</h2><p class="gl">You do not have to solve it. Being on the same side already helps.</p><section class="gc dk"><i>Something for today</i><h3>${t[0].replaceAll('{n}',nm)}</h3><p>${t[1].replaceAll('{n}',nm)}</p><button class="evl" data-gx="tip">Another one</button></section>${H?`<section class="gc"><h3>${Nm}\u2019s tree</h3>${gGrow(H.days||{},false)}</section>`:`<section class="gc"><h3>${Nm}\u2019s tree</h3><p>${Nm} can choose to share a tree here. If you do not see one, that is fine too. It is not something to ask for.</p></section>`}<section class="gc"><h3>In short</h3><div class="g2"><div><b>This helps</b><p>Naming the itch together</p><p>A hug, a walk, some company</p><p>\u201cI can see that this is hard\u201d</p><p>Patience with a bad day</p></div><div><b>Rather not</b><p>Saying again and again that it is okay</p><p>Checking or fixing along</p><p>Arguing with logic</p><p>Asking about it every day</p></div></div>${gSrc('M')}</section>${gInfo(true)}<div class="gend"><button class="txt" data-gx="role">This page is for me instead</button><button class="txt" data-gx="off">Remove this widget</button></div>`}
+  else{const t=gd.days[day]||{},R=gRead(),S=gStep(),D={};Object.keys(gd.days).forEach(d=>D[d]=gVal(gd.days[d]));
+    const said={easy:'Then it is almost boring. That is the best sign there is.',ok:'Exactly the kind that counts. You felt it, and you left it.',hard:'Trying is practising too. The next one will be a bit smaller.'}[t.step];
+    h=`<h2>Good enough</h2><p class="gl">${t.step?'That was it for today. The rest of the day is yours.':'A few minutes, or nothing at all. Both are fine.'}</p>
+    ${gU?.s?gUrge():''}
+    <section class="gc dk"><i>Today\u2019s small step</i><h3>${esc(S.x[1])}</h3><p>${esc(S.x[2])}</p>${t.step?`<div class="gdone"><svg viewBox="0 0 34 34" aria-hidden="true"><use href="#iB"/><path d="M11 17.500L15.500 22L24 12.500" fill="none" stroke="#fffaf3" stroke-width="3.400" stroke-linecap="round" stroke-linejoin="round"/></svg><span>${said}</span></div>`:gPick?`<p><b>How was it?</b></p><div class="gop"><button data-gf="easy">That was easy</button><button data-gf="ok">It itched, and I left it</button><button data-gf="hard">Too much for today</button></div>`:`<button class="evb" data-gx="did">I did it</button>${t.alt?'':'<button class="evl" data-gx="alt">Not this one</button>'}`}</section>
+    <section class="gc"><i>To read</i><h3>${esc(R[0])}</h3><p>${esc(R[1])}</p>${gSrc(R[2])}${t.read?`<p class="gok">${check}Read</p>`:'<button class="btn go" data-gx="read">I read it</button>'}</section>
+    <section class="gc"><i>One real thing</i>${gd.real?`<h3>${esc(gd.real.text)}</h3><p>This one has been waiting. Give it the time that the itch wants to have. Only the first small piece is fine too.</p><div class="row"><button class="btn go" data-gx="real">It is done</button><button class="txt" data-gx="unreal">Take it off</button></div>`:`<h3>${t.real?'Done. That was a real one.':'What has been waiting for you?'}</h3><p>${t.real?'Is there another one? Later is fine too.':'Something that really matters, but keeps moving to tomorrow. Just one.'}</p><form id="gdF"><input id="gdR" maxlength="80" autocomplete="off" aria-label="One real thing" placeholder="Order that package"><button class="btn go">Keep it here</button></form>`}</section>
+    ${gU?.s?'':gUrge()}
+    <section class="gc"><h3>Your tree</h3>${gGrow(D,true)}<p class="gn">Empty days are part of it. You cannot fill them in later, and you do not have to.</p></section>
+    ${gRoom()}
+    <section class="gc"><label class="gsw"><span><b>Let ${nm} see my tree</b><small>Only the oranges and blossoms. Never what you wrote or answered.</small></span><input type="checkbox" id="gdS" ${gd.set.share?'checked':''}></label></section>
+    ${gInfo(false)}<div class="gend"><button class="txt" data-gx="role">I want to help ${nm} instead</button><button class="txt" data-gx="off">Remove this widget</button></div>`}
+  const op=[...$('gdB').querySelectorAll('details')].map(d=>d.open);
+  if($('gdB')._h!==h){$('gdB')._h=h;$('gdB').innerHTML=h;[...$('gdB').querySelectorAll('details')].forEach((d,i)=>{if(op[i])d.open=true});if($('gdR')&&keep)$('gdR').value=keep;if(foc)$('gdR')?.focus({preventScroll:true})}
+  if($('gdF'))$('gdF').onsubmit=async e=>{e.preventDefault();const text=$('gdR').value.trim();if(!text)return;$('gdR').value='';gd.real={ge:'real',text,at:Date.now()};drawGood();await gSave('ge_real',gd.real)};
+  if($('gdS'))$('gdS').onchange=async e=>{const on=e.target.checked;await gSet({share:on});if(on){await gShare();toast(`${Nm} can see your tree now`)}else if(await save(()=>db.doc('items/good_'+me).delete()))toast('Only you can see it now')};
+  gTime()}
+// The orange comes up while you wait. No clock and no numbers.
+function gTime(){clearTimeout(gT);if(gU?.s!==3||!$('dGood').open)return;const q=Math.min(1,(Date.now()-gU.t)/gU.len),s=$('gSun');if(s)s.style.transform=`translateY(${(1-q)*100}%)`;if(q>=1){gU.s=4;gKeep();drawGood();return}gT=setTimeout(gTime,1000)}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)gTime()});
+$('dGood').addEventListener('close',()=>{clearTimeout(gT);gPick=false;gM=0;strip();drawWidgets()});
+$('gdB').onclick=async e=>{const b=e.target.closest('button');if(!b||b.type==='submit'&&b.form)return;const d=b.dataset,x=d.gx;
+  if(d.gm){gM=Math.min(0,gM+ +d.gm);drawGood();return}
+  if(d.gu){const s=+d.gu;gU=s?{...gU,s}:null;gKeep();drawGood();if(s===1)$('gdB').querySelector('.gst')?.closest('section').scrollIntoView({block:'center',behavior:'smooth'});return}
+  if(d.gw){gU={s:3,t:Date.now(),len:GW[+d.gw][1]};gKeep();drawGood();return}
+  if(d.ge){const a=d.ge;gU=null;gKeep();const u=gd.days[day]?.urge||[];await gDay({urge:[...u,a].slice(-20)});toast(a==='did'?'You waited first. That is practising too.':a==='left'?'You left it while it was still there. That is the hardest one.':'You left it. Your head has learned something.');return}
+  if(d.gf){const f=d.gf,S=gStep(),c=gd.set||{};gPick=false;let ease=(c.ease||0)+(f==='easy'?1:f==='ok'?.5:-1),level=c.level||1;if(ease>=2&&level<3){level++;ease=0}else if(ease<=-2){level=Math.max(1,level-1);ease=0}await gDay({step:f,ex:S.k});await gSet({level,ease});return}
+  if(d.gr){const w=gWeek(day),v={ge:'week',day:w,room:+d.gr};gd.weeks[w]=v;drawGood();await gSave('ge_w_'+w,v);return}
+  if(x==='me'||x==='help'){await gSet({role:x});$('dGood').scrollTop=0;return}
+  if(x==='role'){if(gd.set?.role==='me'&&gd.set.share)await save(()=>db.doc('items/good_'+me).delete());await gSet({role:gd.set?.role==='me'?'help':'me',share:false});$('dGood').scrollTop=0;return}
+  if(x==='tip'){gTip++;drawGood();return}if(x==='did'){gPick=true;drawGood();return}if(x==='alt'){await gDay({alt:gStep().k});return}if(x==='read'){await gDay({read:true});return}
+  if(x==='real'){gd.real=null;await gDay({real:true});await save(()=>gDoc('ge_real').delete());return}
+  if(x==='unreal'){const{id:_,...v}=gd.real;gd.real=null;drawGood();if(await save(()=>gDoc('ge_real').delete()))toast('Taken off','Undo',()=>gSave('ge_real',v));return}
+  if(x==='off'){$('dGood').close();if(await flip('good',false))toast('Good enough is off your page','Undo',()=>flip('good',true))}};
+function openW(id){if(id==='good'){gM=0;gPick=false;gTip=0;drawGood();open('dGood');strip();drawGood();return}curW=id;gTab='wish';wEdit=null;wFile=null;wMonth=0;askOpen=null;drawn=null;$('dWid').dataset.w=id;$('wT').textContent=wById(id).n;formW();feedW();open('dWid')}
 // A note in the jar already says "I love you because". You only write what comes after it.
 const LOVE='I love you because',because=t=>{t=String(t||'').trim().replace(/^i\s+love\s+you\s*,?\s*because\s*(of\s+)?/i,(m,o)=>o||'').trim();return t.replace(/^(You|Your|You\u2019re|You're|We|With|When|The|This|That|Every|Even|It|My|Our|Nobody|No|Of|And|She|He|They|There|Because)(?=[\s,.!]|$)/,w=>w.toLowerCase()).replace(/^because\s+/,'')};
 const noteOf=x=>x.b||/^\s*i\s+love\s+you\s*,?\s*because\b/i.test(x.text||'')?`<b>${LOVE}</b> ${esc(because(x.text))}`:esc(x.text);
 function formW(){const f=FORM[curW],x=wEdit&&items.find(i=>i.id===wEdit),F=$('wf');F.hidden=!f&&curW!=='weight'||ro||!me;
-  if(curW==='weight')F.innerHTML=`<div class="two"><div><label for="w_kg">Weight in kg</label><input id="w_kg" type="number" inputmode="decimal" step="0.1" min="20" max="400" required></div><div><label for="w_day">When</label><input id="w_day" type="date" value="${day}" max="${day}" required></div></div><div class="row"><button class="btn go">Save</button></div>`;
+  if(curW==='weight'){const u=kgPub();F.innerHTML=`<div class="lab" style="margin-top:0">Who can see your numbers?</div><div class="seg"><button type="button" data-kp="1" aria-pressed="${u}">Both of us</button><button type="button" data-kp="0" aria-pressed="${!u}">Only me</button></div><div class="two"><div><label for="w_kg">Weight in kg</label><input id="w_kg" type="number" inputmode="decimal" step="0.1" min="20" max="400" required></div><div><label for="w_day">When</label><input id="w_day" type="date" value="${day}" max="${day}" required></div></div><div class="row"><button class="btn go">Save</button></div>`;F.querySelectorAll('[data-kp]').forEach(b=>b.onclick=()=>kgMove(b.dataset.kp==='1'))}
   else if(f)F.innerHTML=f.map(([k,l,t,q,opt])=>{const id='w_'+k,v=x?.[k]??(k==='day'&&curW!=='dates'?day:'');
     return t==='photo'?`<div class="lab">${l} ${q?'':'<small>Optional</small>'}</div><label class="wpic" for="${id}"><span id="wPrev">${x&&hasPic(x)?`<img src="${photoUrl(x.photo)}" alt="">`:'<i aria-hidden="true">+</i>'}</span>${assets?'Choose a photo':'Photos are not available right now'}<input id="${id}" type="file" accept="image/*" ${assets?'':'disabled'}></label>`
     :`<label for="${id}">${l}${q?'':' <small>Optional</small>'}</label>`+(t==='area'?`<textarea id="${id}" rows="${curW==='recipe'?4:2}" maxlength="3000" ${q?'required':''}>${esc(v)}</textarea>`:t==='sel'?`<select id="${id}">${opt().map(o=>`<option value="${esc(o[0])}" ${o[0]===v?'selected':''}>${esc(o[1])}</option>`).join('')}</select>`:t==='pick'?`<select id="${id}"><option value="">Mine</option><option value="1" ${v?'selected':''}>Ours together</option></select>`:`<input id="${id}" type="${{num:'number',date:'date',url:'text'}[t]||'text'}" ${t==='num'?'inputmode="numeric" min="1" max="1440"':t==='text'?'maxlength="120" autocomplete="off"':t==='url'?'inputmode="url" placeholder="https://"':''} value="${esc(v)}" ${q?'required':''}>`)}).join('')+`<div class="row"><button class="btn go">${x?'Save':{photo:'Send',open:'Seal it',jar:'Drop it in'}[curW]||'Add'}</button>${x?'<button type="button" class="btn" id="wStop">Cancel</button>':''}</div>`;
@@ -1059,7 +1311,7 @@ function formW(){const f=FORM[curW],x=wEdit&&items.find(i=>i.id===wEdit),F=$('wf
   if($('w_photo'))$('w_photo').onchange=e=>{wFile=e.target.files[0]||null;if(wFile){const i=new Image;i.src=URL.createObjectURL(wFile);i.alt='';$('wPrev').replaceChildren(i)}};
   if($('wStop'))$('wStop').onclick=()=>{wEdit=null;formW()}}
 $('wf').onsubmit=async e=>{e.preventDefault();if(busy)return;const id=curW,b=$('wf').querySelector('.go');
-  if(id==='weight'){const kg=Math.round(+$('w_kg').value*10)/10,d=$('w_day').value;if(!kg||!isDay(d))return;busy=true;if(await save(()=>db.collection('data/users/'+me).doc('kg_'+d).set({kg,day:d}))){$('w_kg').value='';toast('Saved, just for you')}busy=false;return}
+  if(id==='weight'){const kg=Math.round(+$('w_kg').value*10)/10,d=$('w_day').value;if(!kg||!isDay(d)||!privOk)return;busy=true;const pub=kgPub();if(await save(()=>kgPut(pub,{kg,day:d}))){$('w_kg').value='';toast(pub?'Saved for both of you':'Saved, just for you')}busy=false;return}
   const x=wEdit&&items.find(i=>i.id===wEdit),v={};for(const[k,,t]of FORM[id]){if(t==='photo')continue;const y=$('w_'+k).value.trim();v[k]=t==='num'?(+y||0):t==='pick'?!!y:y}
   if(id==='jar'){v.text=because(v.text);v.b=1;if(!v.text){toast('Finish the sentence first');return}}
   if(v.link&&!/^https?:/i.test(v.link)&&/^[^\s]+\.[^\s]+$/.test(v.link))v.link='https://'+v.link;
@@ -1093,8 +1345,8 @@ sport:L=>byDay(L,x=>`<div class="ln"><p>${esc(x.title)}${x.mins?`, ${esc(x.mins)
 food:L=>byDay(L,x=>`<div class="ln">${pic(x)}<p>${esc(x.title)}</p><small>${esc(Who(x.by))}</small>${tools(x)}</div>`),
 dates:()=>{const b=new Date,m=new Date(b.getFullYear(),b.getMonth()+wMonth,1),y=m.getFullYear(),k=m.getMonth(),n=new Date(y,k+1,0).getDate(),off=(m.getDay()+6)%7,L=ours('dates'),iso=d=>`${y}-${String(k+1).padStart(2,'0')}-${String(d).padStart(2,'0')}`,v=visits();
   return`<div class="cal"><div class="ch"><button data-mo="-1" aria-label="Month before">‹</button><b>${m.toLocaleDateString('en-GB',{month:'long',year:'numeric'})}</b><button data-mo="1" aria-label="Next month">›</button></div><div class="cg">${['M','T','W','T','F','S','S'].map(x=>`<small>${x}</small>`).join('')}${'<i></i>'.repeat(off)}${[...Array(n)].map((_,i)=>{const d=iso(i+1),h=L.find(x=>d>=x.day&&d<=(isDay(x.end)?x.end:x.day));return`<span class="${h?'hit':''} ${h&&d===h.day?'st':''} ${h&&d===(isDay(h.end)?h.end:h.day)?'en':''} ${d===day?'td':''}" ${h?`title="${esc(h.title)}"`:''}>${i+1}</span>`}).join('')}</div></div>`+v.map(x=>`<div class="ln"><p><b>${esc(x.title)}</b><br>${esc(short(x.day))}${isDay(x.end)&&x.end!==x.day?' to '+esc(short(x.end)):''}</p><small>${esc(visitText(x))}</small>${tools(x)}</div>`).join('')},
-weight:()=>{const L=[...myKg].sort((a,b)=>a.day<b.day?-1:1),R=L.slice(-30);let g='';if(R.length>1){const v=R.map(x=>x.kg),lo=Math.min(...v),hi=Math.max(...v),sp=Math.max(hi-lo,2),a=num(R[0].day),z=Math.max(1,num(R.at(-1).day)-a),P=R.map(x=>[16+(num(x.day)-a)/z*288,104-(x.kg-(lo+hi-sp)/2)/sp*78]);g=`<svg class="kg" viewBox="0 0 320 130" role="img" aria-label="Your weight from ${esc(short(R[0].day))} to ${esc(short(R.at(-1).day))}"><path d="M${P.map(p=>p.map(n=>n.toFixed(1)).join(' ')).join('L')}" fill="none" stroke="#ee6a26" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/>${P.map(p=>`<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="4" fill="#fffaf3" stroke="#d9480f" stroke-width="2.500"/>`).join('')}</svg>`}
-  return'<p class="hint">Nobody else can open this, not even your partner.</p>'+g+[...L].reverse().slice(0,30).map(x=>`<div class="ln"><p>${esc(x.kg)} kg</p><small>${esc(nice(x.day))}</small><span class="tl"><button class="txt" data-kg="${esc(x.id)}">Remove</button></span></div>`).join('')}};
+weight:()=>{const o=other(),line=(A,c)=>{const R=[...A].sort((a,b)=>a.day<b.day?-1:1).slice(-30);if(R.length<2)return'';const v=R.map(x=>x.kg),lo=Math.min(...v),hi=Math.max(...v),sp=Math.max(hi-lo,2),a=num(R[0].day),z=Math.max(1,num(R.at(-1).day)-a),P=R.map(x=>[16+(num(x.day)-a)/z*288,104-(x.kg-(lo+hi-sp)/2)/sp*78]);return`<svg class="kg" viewBox="0 0 320 130" role="img" aria-label="Weight from ${esc(short(R[0].day))} to ${esc(short(R.at(-1).day))}"><path d="M${P.map(p=>p.map(n=>n.toFixed(1)).join(' ')).join('L')}" fill="none" stroke="${c}" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/>${P.map(p=>`<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="4" fill="#fffaf3" stroke="${c}" stroke-width="2.500"/>`).join('')}</svg>`},by=(a,b)=>a.day<b.day?1:-1,M=kgOf(me).sort(by),H=o?kgOf(o).sort(by):[];
+  return`<p class="hint">${kgPub()?'You can both see your numbers.':'Nobody else can open your numbers, not even your partner.'}</p>`+(H.length?'<h4>You</h4>':'')+line(M,'#ee6a26')+M.slice(0,30).map(x=>`<div class="ln"><p>${esc(x.kg)} kg</p><small>${esc(nice(x.day))}</small><span class="tl"><button class="txt" data-kg="${esc(x.id)}">Remove</button></span></div>`).join('')+(H.length?`<h4>${esc(Who(o))}</h4>`+line(H,'#7f9150')+H.slice(0,10).map(x=>`<div class="ln"><p>${esc(x.kg)} kg</p><small>${esc(nice(x.day))}</small></div>`).join(''):'')}};
 const EMPTY={open:'No letters yet.',pack:'Nothing on the list yet.',watch:'Nothing on the list yet.',photo:'No pictures yet.',recipe:'No recipes yet.',goals:'No goals yet.',sport:'Nothing here yet.',food:'Nothing here yet.'};
 function feedW(){const id=curW;const tv=$('skT')?.value;setHtml($('wfeed'),FEED[id](ours(id))||`<p class="hint">${EMPTY[id]||''}</p>`);if($('skT'))$('skT').onchange=()=>{const v=$('skT').value.trim(),t=v===''?null:Math.round(+v);setSky({temp:t!==null&&t>=-30&&t<=50?t:null})}}
 const setSky=async v=>{const o=skyOf(me);await save(()=>db.doc('items/sky_'+day+'_'+me).set({w:'sky',by:me,at:Date.now(),day,kind:o?.kind||'part',temp:o?.temp??null,...v}))};
@@ -1113,7 +1365,7 @@ $('wfeed').onclick=async e=>{const b=e.target.closest('button');if(!b||busy)retu
   if(d.mo){wMonth+=+d.mo;feedW();return}if(d.ed){wEdit=d.ed;wFile=null;formW();$('dWid').scrollTop=0;$('wf').querySelector('input,textarea')?.focus({preventScroll:true});return}
   if(d.ck){const x=items.find(i=>i.id===d.ck);busy=true;await save(()=>db.doc('items/'+d.ck).update({done:!x.done}));busy=false;return}
   if(d.gd||d.gx){const id=d.gd||d.gx,x=myGifts.find(i=>i.id===id),r=()=>db.collection('data/users/'+me).doc(id);if(!x)return;if(d.gd){busy=true;await save(()=>r().update({done:!x.done}));busy=false}else{const{id:_,...v}=x;if(await save(()=>r().delete()))toast('Removed','Undo',()=>save(()=>r().set(v)))}return}
-  if(d.kg){const r=()=>db.collection('data/users/'+me).doc(d.kg),x=myKg.find(i=>i.id===d.kg);if(await save(()=>r().delete()))toast('Removed','Undo',()=>save(()=>r().set({kg:x.kg,day:x.day})));return}
+  if(d.kg){const x=kgOf(me).find(i=>i.id===d.kg),pub=d.kg.startsWith('kg_'+me);if(x&&await save(()=>kgDel(x)))toast('Removed','Undo',()=>save(()=>kgPut(pub,x)));return}
   if(d.rm){const{id,...x}=items.find(i=>i.id===d.rm);if(await save(()=>db.doc('items/'+id).delete())){if(wEdit===id){wEdit=null;formW()}toast('Removed','Undo',()=>save(()=>db.doc('items/'+id).set(x)),()=>{if(hasPic(x))assets?.delete(x.photo).catch(()=>{})})}return}};
 
 const fold=t=>String(t||'').toLowerCase().replace(/ñ/g,'\u0001').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\u0001/g,'ñ');
@@ -1203,7 +1455,47 @@ What would you like to see from your window?|And who would live next door?
 Which museum or concert should we go to?|What do we eat afterwards?
 What is something small that you are saving for?|What happens when you have it?
 Which game did you play a lot as a child?|Were you a good loser?
-What was the best part of today, however small?|Who was there?`,
+What was the best part of today, however small?|Who was there?
+What was the first thing you thought this morning?|Did it come true in any way?
+Which corner of your home gets the best light?|What do you do there?
+What is the best thing you own that cost almost nothing?|Where did you find it?
+Who did you last have a really good conversation with?|What was it about?
+What do you always order in a restaurant?|When did you last order something else?
+Which sound tells you that it is weekend?|What do you do first?
+What is the nicest walk near your home?|When do we do it together?
+Which recipe do you know by heart?|Who taught you?
+What did you cross off your list this week?|How did that feel?
+Which plant, tree or flower do you like most?|Where did you last see one?
+What is the best seat in your house?|Is there room for two?
+What was your favourite subject at school?|Do you still use it?
+Which holiday snack do you miss?|Can we make it at home?
+What have you worn most this month?|Why that one?
+Which place would you show a friend who visits for one day?|What do you skip?
+What is a small luxury you never regret?|When was the last time?
+What do you do better than you did a year ago?|What helped?
+Which photo would you hang on the wall today?|Where would it go?
+What did you hear today that was interesting?|Do you believe it?
+What do you like about the way your parents live?|What would you do differently?
+Which street sound do you hear at night?|Do you mind it?
+What was the last thing you fixed yourself?|Does it still work?
+Which kind of weather makes you want to call me?|Why?
+What would you put in a picnic for the two of us?|Where do we sit?
+Which shop always makes you spend too much?|What was the last thing?
+What are you wearing right now?|Would you wear it to dinner?
+Which old friend would you like to call?|What would you ask first?
+What is your best memory of being on a train?|Who was with you?
+What does your ideal Sunday evening look like?|And the worst one?
+Which small job have you been avoiding?|Shall we both do one tonight?
+What is the best free thing in your city?|When did you last go?
+What did you dream about lately?|Was I in it?
+Which word do you use too much?|Which one should replace it?
+What do you like most about our calls?|What would make them even nicer?
+Which snack are you never allowed to buy, because it is gone in a day?|How fast exactly?
+What was the last thing you made with your hands?|Do you still have it?
+Which festival, market or fair do you look forward to?|Can I come?
+What is the prettiest building you walk past?|What do you think happens inside?
+What helps you to wake up?|What makes it worse?
+What are three good things about today?|Which one is the smallest?`,
 Silly:`Which of my habits would you give an award to?|Give the speech that goes with it.
 What would our cooking show be called?|What goes wrong in the first episode?
 If we were two animals, which ones?|Who would be in charge?
@@ -1283,7 +1575,47 @@ Which accent is the hardest for you?|Try it anyway.
 If we had a mascot, what would it be?|What is its cheer?
 What is the most dramatic thing you did this week?|Tell it as a news item.
 Which fruit am I?|You may not say orange.
-What would you say to the first alien you meet?|What do you give it to eat?`,
+What would you say to the first alien you meet?|What do you give it to eat?
+What would your ghost do all day in this house?|Who would it scare first?
+If our relationship had a customer service, what is the most common complaint?|What does the answer say?
+Which kitchen tool describes you best?|And me?
+What would be the title of my autobiography, written by you?|Read me the first sentence.
+If you had to hide a horse in your home, where?|What do you tell the neighbours?
+Which animal would be a terrible waiter?|What goes wrong?
+What would your entrance music be when you walk into a supermarket?|Sing a little bit.
+If your left shoe could talk, what would it say about the right one?|Who is the nice one?
+Which completely normal thing would be scary if it were ten times bigger?|Where do we hide?
+What would we argue about if we were two pigeons?|Who gets the last crumb?
+Which superpower would be the most useless on a date?|How do you use it anyway?
+What would you sell on a teleshopping channel?|Convince me in one minute.
+If you could rename Monday, what would it be?|And the other days?
+Which cheese has the best personality?|What is its job?
+What would the instructions say if I came in a box?|Which part is always missing?
+What would a crab be angry about?|Show me the face.
+If you were a hotel, what would guests complain about?|What do they love?
+Which famous building would be fun to have as a hat?|When do you wear it?
+What is the most suspicious thing in your kitchen?|What is its secret?
+If we had to communicate only with spoons for a day, how would that go?|What is the sign for I love you?
+What would you call our football club?|What is the mascot?
+Which biscuit would make a good president?|What is its first law?
+What would you do if every pigeon knew your name?|What do they want from you?
+Which of us would be thrown out of a library first?|What happened?
+If you had to put one sentence on every banana in the world, what would it be?|And on the peel inside?
+Which sport would be better with a small dog on the field?|Whose team is it in?
+What would the most boring superhero be called?|What does he save?
+If your week were a soup, what is in it?|Would you serve it to guests?
+Which dance move is illegal in at least one country?|Do it now.
+What would we find if we dug a hole in your garden or street?|Who put it there?
+If you had to wear a sign for a day, what does it say?|Who asks you about it?
+What is your battle cry when you kill a mosquito at three in the morning?|Did it work?
+Which vegetable would you trust with a secret?|Which one never?
+If I were a kitchen appliance, when would I break down?|How do you repair me?
+What would you do with a cannon that only shoots pancakes?|Who is the first target?
+Which weather would you be, and who would complain?|What is the forecast for tomorrow?
+What would happen if our grandmothers started a business together?|What do they sell?
+Which emoji would I be if I could be only one?|And you?
+What is the worst thing a pilot could say through the speaker?|And the second worst?
+If you got a parade, what would be on the biggest float?|What do you throw to the crowd?`,
 Deep:`When did you last feel close to me from far away?|How can we have more of that?
 What do you find hard to say on the phone?|What would make it easier?
 What do you need more of at the moment?|Is there a part of it I can give?
@@ -1363,7 +1695,47 @@ When are you too hard on yourself?|What would I say then?
 What do you love about your life right now?|What does it need to stay that way?
 Which small thing I did meant more than I knew?|Why did it matter so much?
 What do you want to be brave about this year?|How can I stand next to you?
-What would you like to hear from me right now?|May I say it in my own words?`,
+What would you like to hear from me right now?|May I say it in my own words?
+What did you need this week that you did not ask for?|What stopped you?
+When did someone last really surprise you with kindness?|Did you tell them?
+What do you think I worry about most?|How sure are you?
+Which part of your day would you like to share with me more?|How could we do that?
+What have you become softer about?|What made that happen?
+Which expectation of yourself could you put down?|What would you do with the space?
+What do you know now that would have helped you five years ago?|Would you have listened?
+When do you feel that we are really a team?|When less?
+What is a small thing that hurt, but that you did not mention?|What would have helped?
+Whose opinion about you still weighs a lot?|Should it?
+What did you give up for something you wanted more?|Was it worth it?
+How do you notice that you are getting tired, before I do?|What can I do then?
+What do you want to keep only for yourself?|How can I respect that?
+Which compliment do you find hard to accept?|What do you think when you hear it?
+What was a moment when you felt chosen?|Who made you feel that?
+When was the last time you were wrong and glad about it?|What changed?
+What do you hope our friends say about us?|What do they really say?
+Which silence between us is a good one?|And which one is not?
+What would you like to do differently from your parents in love?|What would you copy?
+What makes it easy for you to say sorry?|What makes it hard?
+What are you learning about patience?|Who teaches you?
+Which version of you did I never get to meet?|Would I have liked them?
+What do you find brave in other people?|Where do you see that in yourself?
+What is enough for you?|When do you forget that?
+When did you feel at home in my country for the first time?|What was the moment?
+What do you miss about being single, honestly?|Is there room for a bit of that?
+Which worry turned out to be nothing?|What did it cost you?
+What would you ask me if you knew I would answer completely honestly?|Go on, ask it.
+Which day would you like to live again, without changing anything?|Who was there?
+What does support look like when I get it exactly right?|And when I do not?
+What part of living together do you look forward to most?|Which part makes you nervous?
+How do you want to celebrate when something goes well?|Do we do that enough?
+What do you want to say no to more often?|What would you say yes to instead?
+Which loss made you who you are?|What did it leave behind?
+What gives you the feeling that time is well spent?|When was that this week?
+When do you pretend to be fine?|How can I tell?
+What did we survive that we never really talked about?|Do you want to now?
+Which place makes you feel small in a good way?|When did you last go there?
+What do you admire about your own family?|What do you admire about mine?
+What would you like us to be in ten years, in three words?|What is the first step?`,
 'What if':`What if we lived in the same city from tomorrow?|What do we do on the first evening?
 What if we could swap homes for one week?|What would you find in mine?
 What if you could have dinner with anyone, alive or not?|What do you ask first?
@@ -1423,7 +1795,47 @@ What if you had to leave a note in a bottle?|Who do you hope finds it?
 What if we started a club with only two members?|What is the rule?
 What if you could pause one worry for a week?|Which one do you choose?
 What if we could wake up anywhere tomorrow?|What is for breakfast?
-What if tonight were our last evening before I arrive?|What do you do to get ready?`};
+What if tonight were our last evening before I arrive?|What do you do to get ready?
+What if our first home had only one room?|What stands in the middle?
+What if you had to choose my outfits for a month?|What do I wear on day one?
+What if we could send each other one smell a day?|What do I get today?
+What if we had to get by for a year without planes?|How do we see each other?
+What if you could give me one of your talents?|Which one do you want back from me?
+What if we found a suitcase full of money?|How long do we stay honest?
+What if we spoke only in questions for an evening?|Can you do it right now?
+What if there were a statue of us?|What are we doing?
+What if we could add a day to the week?|What is it for?
+What if you had to live in a film?|Which role do I get?
+What if we could travel to any year for one weekend?|What do we pack?
+What if your grandparents had met mine?|What do they talk about?
+What if every lie made a sound?|Which sound would I hear most?
+What if we ran a small hotel in the mountains?|Who does what?
+What if you had to eat the same lunch for a year?|What is it?
+What if we got a call that we could move in tomorrow?|What do you bring first?
+What if you could un-invent one habit of humanity?|What changes?
+What if we had one hour in an empty museum at night?|What do we do?
+What if I arrived at your door in ten minutes?|What do you hide first?
+What if we could have a private concert?|Who plays?
+What if you could hear one conversation from the past?|Whose?
+What if our city had one rule made by you?|Who breaks it first?
+What if you had to teach me something in one evening?|What will I be able to do?
+What if we had twins?|What do we absolutely not call them?
+What if you could keep one season all year?|What do you miss after a while?
+What if we both quit and travelled for six months?|Where do we wake up on the first day?
+What if animals could rate their owners?|What do ours write?
+What if you could swap one year of your life with someone?|With whom?
+What if we had to write our own vows tonight?|How does yours begin?
+What if the internet stopped at nine every evening?|What do you do at five past nine?
+What if you could visit me as somebody else for a day?|What do you try to find out?
+What if we lived next door to each other instead of together?|Who knocks more often?
+What if you had one page in a history book?|What is it about?
+What if we could give one ordinary day a name and celebrate it every year?|Which day?
+What if we lost everything we own, but nobody got hurt?|What do you buy first?
+What if you were ten centimetres tall for a day?|Where do you go?
+What if we could only see each other in the morning?|What do our mornings look like?
+What if you got an extra room at home tomorrow?|What is it for?
+What if there were a second version of you doing something else?|What would you ask?
+What if we had to survive one week on what is in your fridge?|What do we eat on day seven?`};
 const DECKS={};for(const k in DECK)DECKS[k]=DECK[k].split('\n').map(l=>l.split('|'));
 const DRAW=`bicycle|bicicleta|fiets
 aeroplane|avión|vliegtuig
@@ -1534,7 +1946,87 @@ mermaid|sirena|zeemeermin
 pirate|pirata|piraat
 rocket|cohete|raket
 skateboard|monopatín|skateboard
-traffic light|semáforo|stoplicht`.split('\n').map(l=>l.split('|'));
+traffic light|semáforo|stoplicht
+airport|aeropuerto|vliegveld
+apple|manzana|appel
+baby|bebé|baby
+backpack|mochila|rugzak
+beard|barba|baard
+bird|pájaro|vogel
+bottle|botella|fles
+bridge over a canal|puente sobre un canal|brug over een gracht
+broccoli|brócoli|broccoli
+broom|escoba|bezem
+campfire|hoguera|kampvuur
+canoe|canoa|kano
+chicken|gallina|kip
+church|iglesia|kerk
+compass|brújula|kompas
+crab|cangrejo|krab
+crocodile|cocodrilo|krokodil
+desert|desierto|woestijn
+diamond|diamante|diamant
+doctor|médico|dokter
+dolphin|delfín|dolfijn
+donkey|burro|ezel
+drum|tambor|trommel
+ear|oreja|oor
+fan|abanico|waaier
+farm|granja|boerderij
+feather|pluma|veer
+fishing|pescar|vissen
+flag|bandera|vlag
+fork|tenedor|vork
+frog|rana|kikker
+glove|guante|handschoen
+grapes|uvas|druiven
+hammer|martillo|hamer
+hedgehog|erizo|egel
+helicopter|helicóptero|helikopter
+hospital|hospital|ziekenhuis
+kite|cometa|vlieger
+knife|cuchillo|mes
+lemon|limón|citroen
+magnet|imán|magneet
+mirror|espejo|spiegel
+monkey|mono|aap
+mouse|ratón|muis
+moustache|bigote|snor
+nose|nariz|neus
+owl|búho|uil
+palm tree|palmera|palmboom
+parachute|paracaídas|parachute
+pear|pera|peer
+pig|cerdo|varken
+piano|piano|piano
+postbox|buzón|brievenbus
+pumpkin|calabaza|pompoen
+queen|reina|koningin
+racket|raqueta|racket
+road|carretera|weg
+sandcastle|castillo de arena|zandkasteel
+saxophone|saxofón|saxofoon
+shark|tiburón|haai
+sheep|oveja|schaap
+shower|ducha|douche
+skeleton|esqueleto|skelet
+sleeping|dormir|slapen
+spoon|cuchara|lepel
+sunflower|girasol|zonnebloem
+sushi|sushi|sushi
+swan|cisne|zwaan
+swing|columpio|schommel
+teapot|tetera|theepot
+telescope|telescopio|telescoop
+tomato|tomate|tomaat
+tractor|tractor|tractor
+treasure chest|cofre del tesoro|schatkist
+waterfall|cascada|waterval
+washing machine|lavadora|wasmachine
+wheelbarrow|carretilla|kruiwagen
+witch|bruja|heks
+wolf|lobo|wolf
+zebra|cebra|zebra`.split('\n').map(l=>l.split('|'));
 const SAME=`Something in a fridge
 Something you take to the beach
 A reason to stay in bed
@@ -1594,7 +2086,77 @@ A thing you find under the sofa
 An ice cream flavour
 Something you do when nobody is looking
 A holiday country
-What we do first when we see each other`.split('\n'),THAT=`Beach|Mountains
+What we do first when we see each other
+Something you find in a handbag
+A thing you do before you go to bed
+Something yellow
+A famous building
+A thing that is always late
+Something you forget on holiday
+A smell of summer
+Something in a doctor’s waiting room
+A thing you buy at a petrol station
+Something that is cold
+An instrument
+A famous painting
+Something you do with friends
+A reason to celebrate
+A thing you never lend
+Something in a park
+A dish from Italy
+Something with a tail
+A name for a dog
+A thing you do when it rains
+Something you can open
+A superhero
+Something at a wedding
+A hot drink
+A thing that makes noise
+Something you see on a farm
+A vegetable
+Something sticky
+A thing that children collect
+Something you hang on a wall
+A thing you say on the phone
+Something you put in a sandwich
+A city in France
+A Disney film
+Something that flies
+A thing you can win
+Something in a school
+A present for a grandmother
+A thing that is better at night
+Something you do on New Year’s Eve
+A bird
+Something transparent
+A thing you do in a lift
+A famous singer
+Something in a hotel room
+A thing you need for a road trip
+Something you learn as a child
+A reason to call me
+A colour for our front door
+Something you queue for
+A thing that gets better with age
+Something heavy
+A word on a birthday card
+Something you do at an airport
+A fruit in a fruit salad
+A thing you can lose in a second
+Something with a screen
+A country with good food
+A dessert
+Something you say after a long day
+A piece of furniture
+Something in the sea
+A hobby of older people
+A thing that makes a home cosy
+A famous scientist
+Something you count
+A magical creature
+Something you would never eat
+A thing you do in secret
+The first word you think of when you hear Barcelona`.split('\n'),THAT=`Beach|Mountains
 Morning|Night
 Pizza|Pasta
 Coffee|Tea
@@ -1653,7 +2215,87 @@ Shoes off at the door|Shoes on
 Save it|Spend it
 Drive|Be the passenger
 Hold hands|Arm around
-Matching pyjamas|Never ever`.split('\n').map(l=>l.split('|')),FIND=`Something orange
+Matching pyjamas|Never ever
+Sea view|Mountain view
+Popcorn sweet|Popcorn salty
+Bath together|Breakfast together
+Lazy holiday|Active holiday
+Garden|Roof terrace
+Playlist|Radio
+Pancakes|Waffles
+Snow|Beach
+Tent|Camper van
+Sneakers|Boots
+Notebook|Notes on your phone
+Rollercoaster|Carousel
+Comedy|Thriller
+Lunch|Dinner
+Rome|Paris
+Lisbon|Copenhagen
+Cook together|Be cooked for
+Fireplace|Fairy lights
+Cocktail|Beer
+Olives|Cheese
+Croissant|Toast with tomato
+Street food|Fancy restaurant
+Slow dance|Fast dance
+Long hair|Short hair
+Silver|Gold
+Handwritten card|Voice message
+Tidy desk|Creative mess
+One dog|Two cats
+Wake up at six|Go to bed at two
+Museum in the morning|Bar at midnight
+Hike|Spa
+Skiing|Surfing
+Old city centre|New building with a view
+Curtains open|Curtains closed
+Learn to sail|Learn to dance
+Chocolate|Crisps
+Sing along|Hum quietly
+Drama|Documentary
+Kiss on the forehead|Kiss on the hand
+Mint|Lemon
+Balcony breakfast|Late dinner outside
+Backpack|Suitcase
+Postcards|Fridge magnets
+Night flight|Morning flight
+Podcast|Music
+Big kitchen|Big bathroom
+Plain|With everything on it
+Kayak|Rowing boat
+Quiet table in the corner|Table in the middle of it all
+Fresh sheets|Fresh flowers
+Bike without gears|Electric bike
+Flea market|Design shop
+Early Christmas tree|Christmas tree on the last day
+Picnic|Terrace
+Photo in black and white|Photo in colour
+Eat first|Swim first
+Tell me now|Surprise me later
+Jump in|One toe at a time
+Dress up|Stay in pyjamas
+Dutch weather|Spanish heat
+Learn Catalan|Learn Frisian
+Two weekends|One whole week
+Text first|Call straight away
+Puzzle|Card game
+Aubergine|Courgette
+Water with bubbles|Water without
+Desert|Jungle
+Share a dessert|Both get your own
+Matching mugs|All mugs different
+Lots of cushions|No cushions
+Eat with your hands|Knife and fork
+Talk in the dark|Talk on a walk
+Balloon ride|Boat ride
+Vinyl|Streaming
+First row|Last row
+Fix it|Buy a new one
+Umbrella|Just get wet
+Handmade present|Bought present
+Orange|Lemon
+Never let go|Come back soon`.split('\n').map(l=>l.split('|')),FIND=`Something orange
 Something soft
 Something older than you
 Something that starts with the first letter of your own name
@@ -1702,7 +2344,62 @@ An outfit piece for our next date
 Something you can build a tower with
 Something with both our languages on it
 The strangest thing in your bathroom
-Something you are proud of`.split('\n'),DESC=[...DRAW,...`wedding|boda|bruiloft
+Something you are proud of
+Something blue
+Something that is almost empty
+A bag inside another bag
+Something with a zip
+Something you can peel
+The smallest thing in your kitchen
+Something you can play music with
+Something square
+A cable that you do not know the use of
+Something with flowers on it
+A coin from another country
+Something with my name on it, or made for me
+The strangest thing in a drawer
+Something you can blow up
+A piece of clothing that you never wear
+Something that stretches
+Something made of glass
+A letter or a card
+Something you can throw without breaking it
+Something with a flag on it
+A herb or a spice that smells of holidays
+Something that rolls
+Your oldest T-shirt
+Something with exactly two colours
+Something from the bathroom that could be in a kitchen
+A game
+Something you bought on a trip
+A candle
+Something that can stand on your head for ten seconds
+Something you use only once a year
+Something that is cold
+A magnet
+Something with a hole in it
+A toy
+Something that starts with the letter B
+Something that starts with the letter S
+Something you would bring to my place
+Something made of paper that is not a book
+The most beautiful cup or glass
+Something with a spelling mistake or a funny text
+Two things that rhyme
+Something you can wear on your hand
+Something that ticks, beeps or hums
+A thing you have two of for no reason
+A fruit or a vegetable
+Something that would confuse someone from 1800
+Something with a handle
+A photo of someone we both know
+Something you found outside
+Something golden
+A pen that does not work anymore
+Something you can fold
+Something that belongs to another room
+Something with a recipe on it
+The best thing to hide behind`.split('\n'),DESC=[...DRAW,...`wedding|boda|bruiloft
 holiday|vacaciones|vakantie
 homesickness|morriña|heimwee
 surprise|sorpresa|verrassing
@@ -1741,7 +2438,92 @@ market|mercado|markt
 garlic|ajo|knoflook
 king|rey|koning
 summer love|amor de verano|zomerliefde
-goodbye kiss|beso de despedida|afscheidskus`.split('\n').map(l=>l.split('|'))],WHOIS=`falls asleep first during a film
+goodbye kiss|beso de despedida|afscheidskus
+anniversary|aniversario|jubileum
+apology|disculpa|excuses
+appetite|apetito|eetlust
+argument|discusión|ruzie
+babysitter|canguro|oppas
+bargain|ganga|koopje
+beginner|principiante|beginner
+blind date|cita a ciegas|blind date
+boredom|aburrimiento|verveling
+boss|jefe|baas
+breakfast in bed|desayuno en la cama|ontbijt op bed
+cold feet|pies fríos|koude voeten
+compliment|cumplido|compliment
+courage|valentía|moed
+cousin|primo|neef
+daydreaming|soñar despierto|dagdromen
+deadline|fecha límite|deadline
+delay|retraso|vertraging
+diet|dieta|dieet
+echo|eco|echo
+election|elecciones|verkiezingen
+engagement|compromiso|verloving
+excuse|excusa|smoes
+fashion|moda|mode
+fever|fiebre|koorts
+first day at work|primer día de trabajo|eerste werkdag
+flirting|coquetear|flirten
+flight mode|modo avión|vliegtuigstand
+freedom|libertad|vrijheid
+friendship|amistad|vriendschap
+giggles|risa tonta|slappe lach
+goodnight story|cuento para dormir|verhaaltje voor het slapengaan
+hairdryer|secador de pelo|föhn
+hiccups|hipo|de hik
+hide and seek|escondite|verstoppertje
+homework|deberes|huiswerk
+horoscope|horóscopo|horoscoop
+hunger|hambre|honger
+insurance|seguro|verzekering
+jet lag|jet lag|jetlag
+kindness|amabilidad|vriendelijkheid
+laundry|colada|was
+leftovers|sobras|restjes
+long distance|larga distancia|lange afstand
+luck|suerte|geluk
+lullaby|nana|slaapliedje
+magician|mago|goochelaar
+massage|masaje|massage
+mosquito bite|picadura de mosquito|muggenbult
+New Year’s Eve|Nochevieja|oudejaarsavond
+nickname|apodo|bijnaam
+nightmare|pesadilla|nachtmerrie
+noise|ruido|lawaai
+parents-in-law|suegros|schoonouders
+patience|paciencia|geduld
+perfume|perfume|parfum
+photo album|álbum de fotos|fotoalbum
+pillow fight|guerra de almohadas|kussengevecht
+promise|promesa|belofte
+queue at the bakery|cola en la panadería|rij bij de bakker
+reservation|reserva|reservering
+road trip|viaje por carretera|roadtrip
+rumour|rumor|gerucht
+salary|sueldo|salaris
+shyness|timidez|verlegenheid
+silence|silencio|stilte
+souvenir|recuerdo|souvenir
+spring|primavera|lente
+stubborn|terco|koppig
+suitcase that is too heavy|maleta demasiado pesada|te zware koffer
+superstition|superstición|bijgeloof
+sweet tooth|goloso|zoetekauw
+taxi|taxi|taxi
+thief|ladrón|dief
+thirst|sed|dorst
+tip|propina|fooi
+toothache|dolor de muelas|kiespijn
+tourist|turista|toerist
+tradition|tradición|traditie
+twins|gemelos|tweeling
+vegetarian|vegetariano|vegetariër
+wake-up call|llamada para despertar|wekdienst
+wink|guiño|knipoog
+yawn|bostezo|geeuw
+zodiac sign|signo del zodiaco|sterrenbeeld`.split('\n').map(l=>l.split('|'))],WHOIS=`falls asleep first during a film
 would get lost in their own city
 cries at a commercial
 says sorry first
@@ -1850,7 +2632,87 @@ says sorry with food
 would be famous for one day and enjoy it
 is the better cook when it matters
 would dance in the rain
-planned the best date so far`.split('\n');
+planned the best date so far
+would forget why they walked into the room
+is the best at small talk
+would win a pillow fight
+would keep a plant alive the longest
+is most likely to miss the train
+would be the better teacher
+would eat something that fell on the floor
+gives the longest hugs
+is the first to break a diet
+would sleep the longest on a free day
+would be the best at living on a farm
+asks the most questions during a film
+is the bigger snack thief
+would be asked for directions
+would win a quiz about us
+is the first to pick up the phone
+would be the better mayor
+keeps old receipts for no reason
+is the worst at wrapping presents
+would make a scene in a restaurant
+is the better negotiator at a market
+would cry at our wedding first
+gets the most excited about snow
+would lose their passport
+is the better listener
+has the strangest dreams
+would talk to a plant
+is the first to fall asleep on a plane
+would forget to reply for two days
+would survive a night in a haunted house
+is the best at making a bed
+would become friends with the neighbours first
+says I told you so
+would buy a boat without thinking
+is better at building furniture
+would win at chess
+laughs the loudest
+is the fastest in the shower
+would try to pet a wild animal
+is more superstitious
+brings home the strangest souvenir
+would write the better love letter
+has the most tabs open
+would volunteer first
+is the better swimmer
+would be the first to say let us go home
+is the most dramatic when stung by a mosquito
+would make up a story to get a better table
+is the first to notice a new haircut
+would wear the most daring outfit
+would live in a tiny house
+would have a secret second phone just for games
+is the better photographer
+talks to other drivers in the car
+would order dessert first
+would be the coolest grandparent
+is most likely to start a trend
+would join a dance class for fun
+is the best at remembering names
+would end up on a cooking show
+is the first to make up after an argument
+would go back for the forgotten umbrella
+would win in a food eating contest
+is more afraid of spiders
+would stay up to finish a series
+is the worst at saying goodbye at a party
+would buy a second one just in case
+sends the funniest voice messages
+is better with money
+would drop everything and get on a plane tonight
+wins the award for best sense of humour
+would be the first to talk to an alien
+is the better driver in a city they do not know
+would keep every ticket and card we ever had
+learns a language faster
+is the first to turn on the heating
+would name the baby after a footballer
+looks best in the morning
+would win a race up the stairs
+is the luckier one`.split('\n');
 let ownq=[],evG='',evGt='';
 // From six in the evening until five in the morning it is a goodnight, the rest of the day a see you soon.
 const isEve=()=>{const u=new Date().getHours();return u>=18||u<5};
@@ -1902,7 +2764,7 @@ any:s('<use href="#iB" x="18" y="34"/><use href="#iB" x="56" y="34"/><use href="
 quiz:s('<path d="M52 12h46v24a23 23 0 0 1-46 0Z" fill="#e8601f"/><path d="M52 18H36c0 16 6 24 18 25M98 18h16c0 16-6 24-18 25" fill="none" stroke="#ffb25e" stroke-width="5.500" stroke-linecap="round"/><path d="M75 58v13M58 79h34" fill="none" stroke="#a8330a" stroke-width="8" stroke-linecap="round"/><path d="M66 33l6.500 6.500L85 27" fill="none" stroke="#fff0dc" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>'),
 draw:s('<path d="M18 58C34 8 52 12 48 42S70 78 84 44 106 18 112 40 122 60 134 48" fill="none" stroke="#e8601f" stroke-width="7" stroke-linecap="round"/>')}))(x=>`<svg viewBox="0 0 150 90" aria-hidden="true">${x}</svg>`);
 // What you can do together. Whoever taps starts it on both phones.
-const ACT={talk:['Talk','300 questions. Light, silly, deep or what if.','300 questions, from silly to deep'],who:['Who of us?','Point at each other and see if you agree.','Do you agree?'],quiz:['The big quiz','','First to 10 right wins'],that:['This or that','Two choices, one tap. Do you pick the same?','Two choices, one tap'],desc:['Say it without saying it','Describe a word out loud, the other one guesses.','Explain, guess, swap'],race:['Go and get it','Find something at home. The first one back wins.','First one back wins'],same:['Same thought','You both type one thing. Is it the same?','You both type one thing'],draw:['Draw and guess','One draws, the other sees every line appear.','Every line appears live'],hang:['Guess the word','','A wrong letter costs a slice'],pers:['Who am I?','','Twenty questions'],half:['The other half','','You each draw one half']};
+const ACT={talk:['Talk','460 questions. Light, silly, deep or what if.','460 questions, from silly to deep'],who:['Who of us?','Point at each other and see if you agree.','Do you agree?'],quiz:['The big quiz','','First to 10 right wins'],that:['This or that','Two choices, one tap. Do you pick the same?','Two choices, one tap'],desc:['Say it without saying it','Describe a word out loud, the other one guesses.','Explain, guess, swap'],race:['Go and get it','Find something at home. The first one back wins.','First one back wins'],same:['Same thought','You both type one thing. Is it the same?','You both type one thing'],draw:['Draw and guess','One draws, the other sees every line appear.','Every line appears live'],hang:['Guess the word','','A wrong letter costs a slice'],pers:['Who am I?','','Twenty questions'],half:['The other half','','You each draw one half']};
 let halfN=0,halfT=null;const hisHalf=n=>ours('half').find(x=>x.round===n&&x.by!==me);
 function evGo(k,init){calm();if(k==='half'){halfN=roundNow();halfT=hisHalf(halfN)||null;ink=[]}if(k==='choose'){evS='choose';evG='';if(lv('pl_'+me)?.g)put('pl_'+me,{g:''});if($('dEve').open){$('dEve').close();return}evDraw();return}
   evS=k==='talk'?'talk':'play';evG=k==='talk'?'':k;evInk=[];if(!$('dEve').open)open('dEve');evStart(k,init);$('dEve').scrollTop=0;evDraw()}
@@ -2221,22 +3083,320 @@ Which US president resigned because of Watergate?|Richard Nixon|Gerald Ford|Jimm
 Around which island was the missile crisis of 1962?|Cuba|Puerto Rico|Jamaica|Taiwan
 In which year was the nuclear disaster at Chernobyl?|1986|1976|1991|1996
 In which year did the Soviet Union come to an end?|1991|1989|1985|2000
-Who was the first woman to be prime minister of the United Kingdom?|Margaret Thatcher|Theresa May|Queen Victoria|Elizabeth II`.split('\n').map(l=>l.split('|'));
+Who was the first woman to be prime minister of the United Kingdom?|Margaret Thatcher|Theresa May|Queen Victoria|Elizabeth II
+What is the capital of Portugal?|Lisbon|Porto|Faro|Braga
+What is the capital of Norway?|Oslo|Bergen|Stockholm|Copenhagen
+What is the capital of Brazil?|Brasília|Rio de Janeiro|São Paulo|Salvador
+What is the capital of South Korea?|Seoul|Busan|Pyongyang|Tokyo
+What is the capital of Croatia?|Zagreb|Split|Dubrovnik|Ljubljana
+What is the capital of Kenya?|Nairobi|Mombasa|Kampala|Addis Ababa
+What is the capital of Argentina?|Buenos Aires|Montevideo|Santiago|Córdoba
+What is the capital of Switzerland?|Bern|Zurich|Geneva|Basel
+Which country is shaped like a boot?|Italy|Greece|Portugal|Norway
+Which desert is the largest hot desert in the world?|The Sahara|The Gobi|The Kalahari|The Atacama
+Which river flows through London?|The Thames|The Severn|The Seine|The Shannon
+In which country is the city of Marrakesh?|Morocco|Tunisia|Egypt|Algeria
+Which two countries share the longest land border in the world?|Canada and the United States|Russia and China|Chile and Argentina|India and Bangladesh
+Which country has the most people in Africa?|Nigeria|Egypt|South Africa|Ethiopia
+On which island do Haiti and the Dominican Republic lie?|Hispaniola|Cuba|Jamaica|Puerto Rico
+Which city lies on two continents?|Istanbul|Cairo|Athens|Moscow
+What is the longest mountain range on land?|The Andes|The Himalayas|The Alps|The Rocky Mountains
+In which ocean are the Maldives?|The Indian Ocean|The Pacific|The Atlantic|The Arctic
+Which country are the Azores part of?|Portugal|Italy|France|Brazil
+Which strait separates Europe from Africa?|The Strait of Gibraltar|The Bosphorus|The Strait of Hormuz|The Channel
+What is the closest star to Earth?|The Sun|Sirius|Alpha Centauri|The North Star
+How many planets are in our solar system?|8|7|9|10
+Which planet has the most famous rings?|Saturn|Jupiter|Mars|Neptune
+Which gas do plants take in to grow?|Carbon dioxide|Oxygen|Nitrogen|Helium
+Which gas makes balloons float?|Helium|Oxygen|Carbon dioxide|Neon
+What is the chemical symbol for silver?|Ag|Si|Sv|Au
+What is the chemical symbol for sodium?|Na|So|S|Sd
+Which metal is liquid at room temperature?|Mercury|Lead|Tin|Zinc
+Which of these is the fastest?|Light|Sound|A bullet|A jet plane
+What do we call molten rock when it comes out of a volcano?|Lava|Magma|Ash|Basalt
+What causes the tides of the sea?|Mostly the pull of the Moon|Mostly the wind|Mostly the rain|Mostly the fish
+What scale is used to measure how acidic something is?|pH|Richter|Beaufort|Kelvin
+What does the Beaufort scale measure?|Wind force|Earthquakes|Noise|Temperature
+At which temperature are Celsius and Fahrenheit the same?|Minus 40|0|32|100
+Which part of the eye is coloured?|The iris|The pupil|The retina|The lens
+Which part of the blood carries oxygen?|Red blood cells|White blood cells|Platelets|Plasma
+What is the longest bone in the human body?|The thigh bone|The shin bone|The upper arm bone|The spine
+Which organ makes insulin?|The pancreas|The liver|The kidneys|The stomach
+How long does the Earth take to go around the Sun?|About a year|About a day|About a month|About ten years
+What do we call an animal that eats only plants?|A herbivore|A carnivore|An omnivore|A predator
+What does DNA carry?|Genetic information|Oxygen|Sugar|Electric signals
+Who formulated the laws of motion and gravity in the 17th century?|Isaac Newton|Albert Einstein|Galileo Galilei|Charles Darwin
+How many days are there in a leap year?|366|365|364|360
+Which part of a plant usually makes food from sunlight?|The leaves|The roots|The flowers|The seeds
+Which animal sleeps hanging upside down?|The bat|The fox|The owl|The otter
+What is the largest land animal?|The African elephant|The hippopotamus|The giraffe|The white rhino
+What is the largest bird?|The ostrich|The emu|The eagle|The albatross
+Which animal is known for changing its colour?|The chameleon|The iguana|The gecko|The tortoise
+How many legs does an insect have?|6|8|4|10
+What is a baby frog called?|A tadpole|A pup|A nymph|A fry
+What does a caterpillar turn into?|A butterfly or moth|A beetle|A dragonfly|A worm
+Which bird lays the largest eggs?|The ostrich|The goose|The emu|The swan
+Where do wild polar bears live?|Around the North Pole|Around the South Pole|In both polar areas|In the Andes
+Where do wild kangaroos live?|Australia|South Africa|India|Argentina
+Which big cat has a mane?|The lion|The tiger|The leopard|The jaguar
+Which sea animal has eight arms?|The octopus|The starfish|The lobster|The seahorse
+Among seahorses, who carries the babies?|The father|The mother|Both|Neither, they live in nests
+What do koalas mostly eat?|Eucalyptus leaves|Bamboo|Grass|Fruit
+Which tree gives acorns?|The oak|The chestnut|The birch|The pine
+Which animal can turn its head the furthest?|The owl|The cat|The parrot|The horse
+What is a female fox called?|A vixen|A sow|A mare|A doe
+What is a group of wolves called?|A pack|A pride|A flock|A swarm
+Which animal builds dams?|The beaver|The otter|The badger|The mole
+Which flower turns towards the sun when it is young?|The sunflower|The rose|The tulip|The lily
+Which artist cut off part of his own ear?|Vincent van Gogh|Paul Gauguin|Pablo Picasso|Claude Monet
+Which artist is known for his paintings of water lilies?|Claude Monet|Edgar Degas|Paul Cézanne|Henri Matisse
+Which Mexican painter made many self-portraits with flowers in her hair?|Frida Kahlo|Remedios Varo|Tamara de Lempicka|Georgia O’Keeffe
+Who painted soup cans?|Andy Warhol|Roy Lichtenstein|Jackson Pollock|Keith Haring
+Who sculpted the famous David in Florence?|Michelangelo|Donatello|Bernini|Leonardo da Vinci
+Who made the sculpture The Thinker?|Auguste Rodin|Alberto Giacometti|Henry Moore|Camille Claudel
+Who painted The Last Supper in Milan?|Leonardo da Vinci|Raphael|Michelangelo|Titian
+Who painted The Birth of Venus?|Sandro Botticelli|Titian|Raphael|Caravaggio
+Which building was designed by Jørn Utzon and looks like sails?|Sydney Opera House|The Burj Khalifa|The Louvre Pyramid|The Shard
+In which city is the Hermitage Museum?|Saint Petersburg|Moscow|Vienna|Warsaw
+In which city is the MoMA?|New York|London|Los Angeles|Chicago
+Who wrote The Odyssey?|Homer|Virgil|Plato|Sophocles
+Who wrote The Old Man and the Sea?|Ernest Hemingway|John Steinbeck|Herman Melville|F. Scott Fitzgerald
+Who wrote Pippi Longstocking?|Astrid Lindgren|Roald Dahl|Enid Blyton|Tove Jansson
+Who wrote Matilda and The BFG?|Roald Dahl|J. K. Rowling|C. S. Lewis|A. A. Milne
+Who wrote the tales The Ugly Duckling and The Little Mermaid?|Hans Christian Andersen|The Brothers Grimm|Charles Perrault|Aesop
+Who wrote War and Peace?|Leo Tolstoy|Fyodor Dostoevsky|Anton Chekhov|Nikolai Gogol
+Who wrote Moby-Dick?|Herman Melville|Mark Twain|Ernest Hemingway|Jack London
+Who sang Rolling in the Deep?|Adele|Amy Winehouse|Duffy|Beyoncé
+Who sang Hips Don’t Lie with Wyclef Jean?|Shakira|Jennifer Lopez|Rihanna|Christina Aguilera
+Who was the singer of Queen?|Freddie Mercury|David Bowie|Mick Jagger|Elton John
+Which artist released the album Thriller?|Michael Jackson|Prince|Stevie Wonder|Lionel Richie
+Which singer is called the King of Rock and Roll?|Elvis Presley|Chuck Berry|Little Richard|Buddy Holly
+Which band sang Wonderwall?|Oasis|Blur|Coldplay|Radiohead
+Which band is Chris Martin the singer of?|Coldplay|Keane|Muse|U2
+In which TV series do six friends meet in Central Perk?|Friends|Seinfeld|How I Met Your Mother|Cheers
+In which series does a chemistry teacher start making drugs?|Breaking Bad|The Wire|Ozark|Narcos
+In which series do people fight for the Iron Throne?|Game of Thrones|Vikings|The Witcher|The Last Kingdom
+What is the name of the lion who becomes king in The Lion King?|Simba|Mufasa|Scar|Nala
+What is the name of the snowman in Frozen?|Olaf|Sven|Kristoff|Hans
+Which fish is lost in the Pixar film of 2003?|Nemo|Dory|Marlin|Gill
+Which actor played Forrest Gump?|Tom Hanks|Tom Cruise|Kevin Costner|Robin Williams
+Who played Jack in Titanic?|Leonardo DiCaprio|Brad Pitt|Johnny Depp|Matt Damon
+Which spy has the number 007?|James Bond|Jason Bourne|Ethan Hunt|Austin Powers
+What is the name of the wizard school in Harry Potter?|Hogwarts|Durmstrang|Beauxbatons|Hogsmeade
+Which film is about dinosaurs in a park?|Jurassic Park|The Lost Valley|King Kong|Godzilla
+What is Batman’s real name?|Bruce Wayne|Clark Kent|Peter Parker|Tony Stark
+What colour is the pill that Neo takes in The Matrix?|Red|Blue|Green|White
+In which city does the film Ratatouille take place?|Paris|Lyon|Rome|Brussels
+Which instrument does Lisa Simpson play?|The saxophone|The trumpet|The violin|The piano
+From which country does sushi as we know it come?|Japan|China|Korea|Thailand
+From which city does the pizza Margherita come?|Naples|Rome|Milan|Palermo
+What is the main ingredient of falafel?|Chickpeas|Lamb|Rice|Potato
+Which cheese is traditionally used in tiramisu?|Mascarpone|Mozzarella|Parmesan|Ricotta salata
+Which drink is made from fermented grapes?|Wine|Beer|Cider|Sake
+From which plant do we get chocolate?|Cacao|Coffee|Carob|Vanilla
+Which country is famous for maple syrup?|Canada|Norway|Austria|Scotland
+What is kimchi mostly made of?|Fermented cabbage|Raw fish|Sticky rice|Black beans
+Which pasta is shaped like small ears?|Orecchiette|Farfalle|Penne|Linguine
+Which spice comes from the bark of a tree?|Cinnamon|Pepper|Paprika|Ginger
+Which fruit is used to make cider?|Apples|Pears|Grapes|Cherries
+What is baba ganoush made of?|Aubergine|Chickpeas|Courgette|Pepper
+Which country does pho come from?|Vietnam|Thailand|Japan|Laos
+What makes bread rise?|Yeast|Salt|Sugar|Oil
+What is the most expensive spice by weight?|Saffron|Vanilla|Cardamom|Turmeric
+Which nut is in classic pesto from Genoa?|Pine nuts|Walnuts|Peanuts|Cashews
+How often are the Summer Olympic Games held?|Every 4 years|Every 2 years|Every 5 years|Every year
+In which city were the first modern Olympic Games in 1896?|Athens|Paris|London|Rome
+How many players of one team are on court in basketball?|5|6|7|4
+How many players of one team are on court in volleyball?|6|5|7|8
+In which sport do you say love for zero?|Tennis|Golf|Hockey|Boxing
+In which country did judo begin?|Japan|China|Korea|Brazil
+Who won the 100 metres at the Olympics of 2008, 2012 and 2016?|Usain Bolt|Carl Lewis|Justin Gatlin|Yohan Blake
+Which country won the first football World Cup, in 1930?|Uruguay|Brazil|Italy|Argentina
+Which tennis Grand Slam is played on grass?|Wimbledon|The US Open|Roland Garros|The Australian Open
+How many holes does a standard golf course have?|18|12|9|24
+In which sport can you do a slam dunk?|Basketball|Volleyball|Handball|Baseball
+What colour is the belt of a beginner in judo?|White|Yellow|Black|Orange
+How many pins do you try to knock down in bowling?|10|9|12|8
+In which sport is the Ryder Cup played?|Golf|Rugby|Sailing|Tennis
+How many sides does an octagon have?|8|6|7|10
+How many degrees are there in a circle?|360|180|400|100
+How many seconds are there in an hour?|3600|6000|1800|2400
+What is 7 times 8?|56|54|64|49
+Which number comes next: 1, 1, 2, 3, 5, 8?|13|11|12|16
+How many zeros are there in a million?|6|5|7|9
+Which language gives us the words kindergarten and zeitgeist?|German|Dutch|Danish|Swedish
+In which language does obrigado mean thank you?|Portuguese|Italian|Romanian|Spanish
+What does the Italian word ciao mean?|Both hello and goodbye|Only hello|Only goodbye|Thank you
+What does RSVP ask you to do?|Reply|Bring a gift|Dress up|Arrive early
+Which alphabet is used in Russia?|Cyrillic|Latin|Greek|Arabic
+What is the first letter of the Greek alphabet?|Alpha|Beta|Omega|Delta
+What do you call a word that reads the same backwards?|A palindrome|A synonym|An anagram|An acronym
+Which company was started by Bill Gates and Paul Allen?|Microsoft|Apple|IBM|Intel
+What does CPU stand for in a computer?|Central Processing Unit|Computer Power Unit|Central Print Utility|Core Program Upload
+Which social network had a little blue bird as its logo?|Twitter|Facebook|Snapchat|Pinterest
+What is the currency of the United Kingdom?|The pound|The euro|The crown|The dollar
+What is the currency of India?|The rupee|The rupiah|The taka|The baht
+Which stone is red and very valuable?|Ruby|Sapphire|Emerald|Topaz
+Which anniversary is called golden?|50 years|25 years|40 years|60 years
+How many cards are in a standard deck, without jokers?|52|48|54|50
+Which colours make orange?|Red and yellow|Red and blue|Yellow and blue|Red and white
+How many people play a string quartet?|4|3|5|8
+In which game do you buy streets and hotels?|Monopoly|Risk|Cluedo|Catan
+Which explorer gave his name to America?|Amerigo Vespucci|Columbus|Magellan|Cabot
+Which ancient wonder stood in Alexandria?|A lighthouse|Hanging gardens|A giant statue of Zeus|A temple of Artemis
+Which people wrote with hieroglyphs?|The Egyptians|The Romans|The Vikings|The Greeks
+Which gladiator led a slave revolt against Rome?|Spartacus|Brutus|Nero|Maximus
+Which ship brought English pilgrims to America in 1620?|The Mayflower|The Santa María|The Endeavour|The Victory
+Which explorer reached the South Pole first, in 1911?|Roald Amundsen|Robert Falcon Scott|Ernest Shackleton|Fridtjof Nansen
+Which wall divided a European capital from 1961 to 1989?|The Berlin Wall|The Vienna Wall|The Atlantic Wall|The Warsaw Wall
+Which country had tsars?|Russia|Germany|Sweden|Austria
+What were Japanese warriors called?|Samurai|Shoguns|Mongols|Sumo
+Who was the first emperor of Rome?|Augustus|Julius Caesar|Nero|Trajan
+What was the route for trade between China and the West called?|The Silk Road|The Spice Bridge|The Gold Way|The Amber Path
+Who led the Soviet Union during the Second World War?|Joseph Stalin|Vladimir Lenin|Nikita Khrushchev|Leon Trotsky
+Which British queen ruled from 1837 to 1901?|Victoria|Elizabeth I|Anne|Mary
+What did Alexander Graham Bell get a patent for in 1876?|The telephone|The light bulb|The radio|The camera`.split('\n').map(l=>l.split('|'));
+// The subject of every question, in the same order. g land, s science, n nature, a art, p film and music, f food, o sport, h history, m mixed, N the Netherlands, E Spain.
+const QC='gggggggggNggggggggggggEEEEEEEENNNNEENNEEENaaaaaEaaaaaaNahhhsssssshsssssssssssssssssssnnnnnnnnnnnnfffEEEEffffNfffhhhhhhhhhhhhhmhaaaaaapppaEppEppppooEEEoooooommmmmmmmgmmmmENmmENEhnmmNmmmoENmNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhggggggggggggggggggggssssssssssssssssssssssssnnnnnnnnnnnnnnnnnnnnNaaaaaaaaaaaaaaaaappppppppppppppppppppppffffffffffffffffoooooooooooooommmmmmmmmmmmmmmmmmmmmmmmhhhhhhhhhhhhhh',IDEA={hang:`stroopwafel
+weekend in Lisbon
+two tickets please
+hot chocolate
+sand between your toes
+good morning sunshine
+butterflies
+last train home
+lazy sunday
+breakfast in bed
+city lights
+lost suitcase
+summer rain
+midnight snack
+love letter
+window seat
+first kiss
+umbrella
+orange juice
+dancing in the kitchen
+long distance
+warm blanket
+bicycle bell
+sleeping beauty
+secret garden
+fresh bread
+shooting star
+birthday cake
+crazy neighbour
+hidden treasure
+walking on the beach
+cup of tea
+snowball fight
+mountain hut
+boarding pass
+ticket to the moon
+smell of coffee
+candlelight dinner
+silly walk
+tomato soup
+early bird
+night owl
+under the stars
+pocket money
+magic carpet
+round the corner
+spring cleaning
+hide and seek
+paper boat
+happily ever after`.split('\n'),pers:`Albert Einstein
+Pablo Picasso
+Frida Kahlo
+Shakira
+Rafael Nadal
+Beyoncé
+Leonardo da Vinci
+Sherlock Holmes
+Cleopatra
+Mozart
+Vincent van Gogh
+Anne Frank
+Charlie Chaplin
+Marilyn Monroe
+Elvis Presley
+Johan Cruijff
+Lionel Messi
+Harry Potter
+Queen Elizabeth II
+Napoleon
+Nelson Mandela
+Marie Curie
+Michael Jackson
+Adele
+Freddie Mercury
+Penélope Cruz
+Rosalía
+Antoni Gaudí
+Rembrandt
+Batman
+Mona Lisa
+Santa Claus
+Sinterklaas
+Don Quixote
+Romeo
+Dracula
+James Bond
+Lady Gaga
+Leonardo DiCaprio
+Taylor Swift
+Your own mother
+My father
+Our first waiter
+Your best friend
+The person who introduced us
+One of our neighbours
+My favourite colleague
+Your grandmother
+The two of us together
+Your teacher from primary school`.split('\n')};
 const CARDS={quiz:QUIZQ,same:SAME,who:WHOIS,that:[...THAT,...PAIRS.filter(x=>x[0]!=='Live by the sea').map(x=>[...x,1])],desc:DESC,race:FIND},AGREE=['same','who','that'];
 const curG=()=>lvNew('g_'+evG,18e5)?lv('g_'+evG):null;
-const pickI=(k,g)=>{const n=CARDS[k].length;let used=Array.isArray(g?.used)?g.used:[];if(used.length>=n)used=used.slice(-10);const left=[...Array(n).keys()].filter(i=>!used.includes(i)),i=left[Math.random()*left.length|0];return{i,used:[...used,i]}};
-function newG(k){const g=lv('g_'+k);if(k==='half')return;if(k==='hang'||k==='pers'){const o=evMate();put('g_'+k,{id:evId(),by:g?.st==='end'&&o&&g.by===me?o:me,st:'set',word:'',letters:[],n:0,last:''});return}put('g_'+k,{id:evId(),...pickI(k,g),hits:0,n:1,st:'run',best:g?.best||0,by:me,t0:Date.now(),w:{},won:''})}
+const pickI=(k,g)=>{const n=CARDS[k].length;let used=Array.isArray(g?.used)?g.used.filter(i=>i<n):[];if(used.length>=n)used=used.slice(-(n*.6|0));let left=[...Array(n).keys()].filter(i=>!used.includes(i));
+  if(k==='quiz'){const last=used.slice(-6).map(i=>QC[i]),no=new Set([...last.slice(-3),...(last.some(c=>'NE'.includes(c))?['N','E']:[])]),by={};left.forEach(i=>{(by[QC[i]]??=[]).push(i)});let C=Object.keys(by).filter(c=>!no.has(c));if(!C.length)C=Object.keys(by);const W=C.map(c=>Math.sqrt(by[c].length));let x=Math.random()*W.reduce((a,b)=>a+b,0),m=0;while(m<C.length-1&&(x-=W[m])>0)m++;left=by[C[m]]}
+  const i=left[Math.random()*left.length|0];return{i,used:[...used,i]}};
+function newG(k){const g=lv('g_'+k);if(k==='half')return;if(k==='hang'||k==='pers'){const o=evMate();put('g_'+k,{id:evId(),by:g?.st==='end'&&o&&g.by===me?o:me,st:'set',word:'',letters:[],n:0,last:'',rid:evId()});return}put('g_'+k,{id:evId(),...pickI(k,g),hits:0,n:1,st:'run',best:g?.best||0,by:me,t0:Date.now(),w:{},won:'',rid:evId()})}
 // Next card. The tenth one that you have right ends the game.
-function nextG(k,g,hit){const hits=(g.hits||0)+(hit?1:0),o=evMate(),swap=k==='desc'&&o?g.by===me?o:me:g.by;if(hits>=10){const ms=Date.now()-g.t0;put('g_'+k,{...g,id:evId(),hits:10,st:'end',ms,rec:!!g.best&&ms<g.best,best:g.best?Math.min(g.best,ms):ms});return}put('g_'+k,{...g,id:evId(),...pickI(k,g),hits,n:(g.n||1)+1,by:swap,won:''})}
-function newDraw(first){const o=evMate(),d=lv('draw'),by=first||!d||!o?me:d.by===me?o:me,a=[...DRAW.keys()].sort(()=>Math.random()-.5).slice(0,3);evInk=[];put('draw',{id:evId(),by,opts:a,w:-1,st:'pick',hits:first?0:d?.hits||0,n:first?1:(d?.n||0)+1})}
+function nextG(k,g,hit,skip){const hits=(g.hits||0)+(hit?1:0),o=evMate(),swap=k==='desc'&&o?g.by===me?o:me:g.by;if(hits>=10){const ms=Date.now()-g.t0;endRun(k,{...g,ms});put('g_'+k,{...g,id:evId(),hits:10,st:'end',ms,rec:!!g.best&&ms<g.best,best:g.best?Math.min(g.best,ms):ms});return}put('g_'+k,{...g,id:evId(),...pickI(k,g),hits,n:(g.n||1)+(skip?0:1),by:swap,won:''})}
+function newDraw(first){const o=evMate(),d=lv('draw'),by=first||!d||!o?me:d.by===me?o:me;let used=Array.isArray(d?.used)?d.used:[];if(used.length>DRAW.length-6)used=used.slice(-(DRAW.length*.6|0));const a=mix([...DRAW.keys()].filter(i=>!used.includes(i)),Math.random()*1e5|0).slice(0,3);evInk=[];put('draw',{id:evId(),by,opts:a,w:-1,st:'pick',hits:first?0:d?.hits||0,n:first?1:(d?.n||0)+1,used:[...used,...a],rid:first?evId():d?.rid||evId()})}
+// Scores. Every finished game is kept once, also when you both tap at the same time.
+const secs=ms=>{const s=Math.round(ms/1000),m=s/60|0;return m?`${m} min ${s%60} s`:`${s} s`},plu=(n,w)=>`${n} ${w}${n===1?'':'s'}`;
+const MET={who:{t:[12,14,17,21],v:x=>x.n,f:n=>plu(n,'card')},that:{t:[12,14,17,21],v:x=>x.n,f:n=>plu(n,'card')},same:{t:[15,20,27,36],v:x=>x.n,f:n=>plu(n,'card')},draw:{t:[11,13,16,20],v:x=>x.n,f:n=>plu(n,'round')},desc:{t:[12e4,18e4,27e4,4e5],v:x=>x.ms,f:secs},pers:{t:[6,10,14,17],v:x=>x.lost?null:x.n,f:n=>plu(n,'question')},hang:{t:[1,3,5,7],v:x=>x.lost?null:x.bad,f:n=>plu(10-n,'slice')+' left'}};
+const RANK=['Two halves of one orange','Really in tune','Nicely ripe','Getting warmer','Still a bit green'],RANK1=['Unbeatable','Very sharp','Nicely ripe','Getting warmer','Just in time'];
+const runs=k=>games.filter(x=>x.w==='run'&&x.k===k).sort((a,b)=>a.at-b.at);
+function endRun(k,g){const id='run_'+k+'_'+(g.rid||g.id),o=evMate()||other()||'',d={w:'run',k,rid:g.rid||g.id,by:me,at:Date.now()};
+  if(k==='quiz'){const a=g.w[me]||0,b=g.w[o]||0;Object.assign(d,{n:g.n,sc:{...g.w},win:a===b?'both':a>b?me:o})}else if(k==='race')Object.assign(d,{sc:{...g.w},win:g.won});
+  else if(k==='hang')Object.assign(d,{lost:!!g.lost,bad:hangState(g).bad.length,who:g.by===me?o:me});else if(k==='pers')Object.assign(d,{lost:!!g.lost,n:g.n,who:g.by===me?o:me});
+  else if(k==='desc')Object.assign(d,{ms:g.ms});else d.n=g.n;
+  if(!games.some(x=>x.id===id))games=[{...d,id},...games];db.doc('games/'+id).set(d).catch(()=>{})}
+const five=n=>`<span class="rk5" role="img" aria-label="${n} of 5 oranges">${[1,2,3,4,5].map(i=>`<svg viewBox="0 0 34 34" class="${i<=n?'on':''}"><use href="#iB"/></svg>`).join('')}</span>`;
+const orng=(k,v)=>5-MET[k].t.filter(t=>v>t).length;
+const tally=(k,i)=>runs(k).filter(x=>x.win===i||x.win==='both').length;
+const bestOf=(k,L=runs(k))=>{const V=L.map(MET[k].v).filter(v=>v!=null);return V.length?Math.min(...V):null};
+// The part under a finished game: how good it was, your record, and your last games.
+function scored(k,g){const R=runs(k),o=evMate()||other(),nm=esc(evNm()),mn=esc(names[me]||'You');
+  if(k==='quiz'||k==='race'){const a=tally(k,me),b=tally(k,o),L=R.slice(-8);return`<div class="rk"><div class="rkv"><span>${mn}<b>${a}</b></span><i>games won</i><span>${nm}<b>${b}</b></span></div><p>${a===b?'You are exactly even. Time for a decider?':a>b?a-b===1?`${mn==='You'?'You are':mn+' is'} just ahead.`:`${mn==='You'?'You are':mn+' is'} ahead. Your move, ${nm}!`:b-a===1?`${nm} is just ahead.`:`${nm} is ahead. Your move, ${mn==='You'?'then':mn}!`}</p>${L.length>1?`<div class="rkd" role="img" aria-label="Who won your last games">${L.map(x=>`<u class="${x.win==='both'?'t':x.win===me?'m':'o'}">${x.win==='both'?'=':esc((x.win===me?names[me]||'You':evNm())[0])}</u>`).join('')}</div>`:''}</div>`}
+  const M=MET[k],own=k==='hang'||k==='pers',cur=R.at(-1);if(!M||!cur)return'';const v=M.v(cur),P=(own?R.filter(x=>x.who===cur.who):R).slice(0,-1),was=bestOf(k,P),who=own?cur.who===me?'Your':nm+'\u2019s':'Your',W=who==='Your'?'your':who;
+  if(v==null)return was==null?'':`<div class="rk"><p>${who} record is ${M.f(was)}.</p></div>`;
+  const n=orng(k,v),V=(own?R.filter(x=>x.who===cur.who):R).map(M.v).filter(x=>x!=null).slice(-8),mx=Math.max(...V.map(x=>k==='hang'?10-x:x),1),mb=Math.min(...V);
+  return`<div class="rk">${five(n)}<b>${(own?RANK1:RANK)[5-n]}</b><p>${was==null?`${who} first score: ${M.f(v)}. Next time you can try to beat it.`:v<was?`A new record! ${who} best was ${M.f(was)}.`:v===was?`Exactly as good as ${W} record: ${M.f(was)}.`:`${who} record is still ${M.f(was)}.`}</p>${V.length>1?`<div class="rkb" role="img" aria-label="Your last games">${V.map((x,i)=>`<u class="${x===mb?'b':''} ${i===V.length-1?'c':''}"><i style="height:${Math.round(8+44*(k==='hang'?10-x:x)/mx)}px"></i>${k==='desc'?Math.floor(x/6e4)+':'+String(Math.round(x/1000)%60).padStart(2,'0'):k==='hang'?10-x:x}</u>`).join('')}</div>`:''}</div>`}
+const chip=k=>{const R=runs(k);if(!R.length)return'';if(k==='quiz'||k==='race')return`<em>${esc(names[me]||'You')} ${tally(k,me)}, ${esc(evNm())} ${tally(k,evMate()||other())}</em>`;const b=MET[k]&&bestOf(k);return b==null?'':`<em>Record: ${MET[k].f(b)}</em>`};
+function drawScore(){const E=Object.entries(ACT).filter(([k])=>runs(k).length),o=evMate()||other();setHtml($('scB'),E.map(([k,v])=>{const R=runs(k),b=MET[k]&&bestOf(k),duel=k==='quiz'||k==='race',own=k==='hang'||k==='pers',g=i=>R.filter(x=>x.who===i&&!x.lost).length,t=i=>R.filter(x=>x.who===i).length;
+  return`<div class="scr">${PIC[k]}<div><b>${v[0]}</b><small>${plu(R.length,'game')} played</small></div><div>${duel?`<span class="scv">${esc(names[me]||'You')} <b>${tally(k,me)}</b></span><span class="scv">${esc(evNm())} <b>${tally(k,o)}</b></span>`:b==null?'<small>No record yet</small>':five(orng(k,b))+`<small>${MET[k].f(b)}</small>`}</div>${own?`<p>Guessed: ${[[names[me]||'You',me],[evNm(),o]].filter(x=>t(x[1])).map(x=>`${esc(x[0])} ${g(x[1])} of ${t(x[1])}`).join(', ')}</p>`:''}</div>`}).join('')||'<p class="hint">Play a game together and your first score shows up here.</p>')}
 const score=n=>`<div class="evs">${slices(Math.min(10,n))}<span>${n>=10?'A whole orange!':`${n} of 10`}</span></div>`;
 const calm=()=>{cRun++;$('conf').style.display='none'};
 const party=id=>{if(evEnd!==id){evEnd=id;setTimeout(confetti,250)}};
-const ending=(t,x,pic=true)=>`<div class="eve">${pic?evWhole(1,1):''}<h2>${t}</h2><p>${x}</p></div><div class="bt"><button class="evb" data-e="again">Play again</button><button class="evl" data-e="other" style="display:block;margin-inline:auto">Something else</button></div>`;
+const ending=(t,x,pic=true,sc='')=>`<div class="eve${sc?' sc':''}">${pic?evWhole(1,1):''}<h2>${t}</h2><p>${x}</p>${sc}</div><div class="bt"><button class="evb" data-e="again">Play again</button><button class="evl" data-e="other" style="display:block;margin-inline:auto">Something else</button></div>`;
 const qzNow=(g,A,B,o)=>{const w={...g.w};if(A&&B)for(const[i,x]of[[me,A],[o,B]])if(+x.t===0)w[i]=(w[i]||0)+1;return w};
 function evDraw(){const s=evS,k=act(),D=$('dEve'),o=evO(),nm=esc(evNm()),low=esc(evLow());D.dataset.s=s;strip();let h='';
-  if(s==='choose'){const his=o&&lvNew('pl_'+o,12e4)?lv('pl_'+o)?.g||'':'',row=([k,v])=>`<button class="${his===k?'on':''}" data-act="${k}">${PIC[k]}<b>${v[0]}</b><span>${his===k?`${nm} is in here. Join`:v[2]}</span></button>`,E=Object.entries(ACT);
-    h=`<h2>${o?'You are both here':'A moment together'}</h2><p class="sm">${o?'Tap one and it opens on both your phones.':`Nice for when you are on a call. ${nm} is not in the app right now.`}</p>${o?'':`<button class="evb" data-e="call">Ask ${low} to join</button>`}<div class="gg ${o?'':'off'}">${E.map(row).join('')}<button data-e="any">${PIC.any}<b>Surprise us</b><span>Let the oranges choose</span></button></div>`;
+  if(s==='choose'){const his=o&&lvNew('pl_'+o,12e4)?lv('pl_'+o)?.g||'':'',row=([k,v])=>`<button class="${his===k?'on':''}" data-act="${k}">${PIC[k]}<b>${v[0]}</b><span>${his===k?`${nm} is in here. Join`:v[2]}</span>${chip(k)}</button>`,E=Object.entries(ACT);
+    h=`<h2>${o?'You are both here':'A moment together'}</h2><p class="sm">${o?'Tap one and it opens on both your phones.':`Nice for when you are on a call. ${nm} is not in the app right now.`}</p>${o?'':`<button class="evb" data-e="call">Ask ${low} to join</button>`}<div class="gg ${o?'':'off'}">${E.map(row).join('')}<button data-e="any">${PIC.any}<b>Surprise us</b><span>Let the oranges choose</span></button></div>`+(games.some(x=>x.w==='run')?`<button class="scO" data-e="scores"><b>Your scores</b><span>All your records and who is ahead</span>${five(5)}</button>`:'');
     const old=talks.filter(t=>Object.keys(t.a||{}).length>1&&Object.values(t.a).some(x=>x.t)).slice(0,40);
     if(old.length)h+=`<details class="evo"><summary>What you said before</summary><dl>${old.map(t=>`<dt>${esc(t.q)}</dt>`+Object.entries(t.a).filter(x=>x[1].t).map(([i,x])=>`<dd><b>${esc(i===me?'You':Who(i))}</b> ${esc(x.t)}</dd>`).join('')).join('')}</dl></details>`}
   if(s==='talk'){const t=curTalk(),a=t?.a||{},hi=Object.keys(a).find(i=>i!==me),A=a[me],B=hi&&a[hi],deck=t?.deck||'Light';
@@ -2252,24 +3412,24 @@ function evDraw(){const s=evS,k=act(),D=$('dEve'),o=evO(),nm=esc(evNm()),low=esc
   const g=s==='play'&&k!=='draw'&&k!=='half'?curG():null,oid=o||other(),nmU=i=>i===me?names[me]||'You':nm;
   if(s==='play'&&k!=='draw'&&k!=='half'&&!g)h='<h2>Shuffling the cards</h2>';
   else if(g?.st==='end'){if(!g.lost)party(g.id);
-    if(k==='hang'){const S=hangState(g),i=g.by!==me;h=g.lost?ending('No slices left','The word was \u201c'+esc(g.word)+'\u201d. Next time!',0):ending(i?'You got it!':nm+' got it!',`\u201c${esc(g.word)}\u201d, with ${10-S.bad.length} ${S.bad.length===9?'slice':'slices'} left.`)}
-    else if(k==='pers')h=g.lost?ending('It was '+esc(g.word),'A hard one! Now swap.',0):ending(g.by===me?nm+' got it!':'You got it!',`It was ${esc(g.word)}, in ${g.n} ${g.n===1?'question':'questions'}.`);
+    if(k==='hang'){const S=hangState(g),i=g.by!==me;h=g.lost?ending('No slices left','The word was \u201c'+esc(g.word)+'\u201d. Next time!',0,scored(k,g)):ending(i?'You got it!':nm+' got it!',`\u201c${esc(g.word)}\u201d, with ${10-S.bad.length} ${S.bad.length===9?'slice':'slices'} left.`,true,scored(k,g))}
+    else if(k==='pers')h=g.lost?ending('It was '+esc(g.word),'A hard one! Now swap.',0,scored(k,g)):ending(g.by===me?nm+' got it!':'You got it!',`It was ${esc(g.word)}, in ${g.n} ${g.n===1?'question':'questions'}.`,true,scored(k,g));
     else 
-    if(k==='quiz'){const a=g.w?.[me]||0,b=g.w?.[oid]||0;h=ending(a===b?'You both win!':`${esc(nmU(a>b?me:oid))} wins!`,a===b?`Both ${a} right, after ${g.n} questions. What a match.`:`${esc(nmU(me))} ${a}, ${nm} ${b}, after ${g.n} questions. ${Math.abs(a-b)<3?'So close!':'Congratulations!'}`)}
-    else if(k==='race')h=ending(`${esc(nmU(g.won))} wins!`,`${esc(nmU(me))} ${g.w?.[me]||0}, ${nm} ${g.w?.[oid]||0}. Well run, both of you.`);
-    else{const m=Math.floor((g.ms||0)/6e4),sec=Math.round((g.ms||0)/1000)%60;h=ending('Congratulations!',k==='desc'?`You made a whole orange: ten words in ${m?`${m} ${m===1?'minute':'minutes'} and `:''}${sec} seconds.${g.rec?' Your fastest one so far!':''}`:`You made a whole orange. Ten times the same, in ${g.n} cards.`)}}
+    if(k==='quiz'){const a=g.w?.[me]||0,b=g.w?.[oid]||0;h=ending(a===b?'You both win!':`${esc(nmU(a>b?me:oid))} wins!`,a===b?`Both ${a} right, after ${g.n} questions. What a match.`:`${esc(nmU(me))} ${a}, ${nm} ${b}, after ${g.n} questions. ${Math.abs(a-b)<3?'So close!':'Congratulations!'}`,true,scored(k,g))}
+    else if(k==='race')h=ending(`${esc(nmU(g.won))} wins!`,`${esc(nmU(me))} ${g.w?.[me]||0}, ${nm} ${g.w?.[oid]||0}. Well run, both of you.`,true,scored(k,g));
+    else{const m=Math.floor((g.ms||0)/6e4),sec=Math.round((g.ms||0)/1000)%60;h=ending('Congratulations!',k==='desc'?`You made a whole orange: ten words in ${m?`${m} ${m===1?'minute':'minutes'} and `:''}${sec} seconds.`:`Ten times the same, in ${g.n} cards.`,true,scored(k,g))}}
   else if(AGREE.includes(k)&&g){const ga=i=>i&&lv('ga_'+i)?.id===g.id?lv('ga_'+i):null,A=ga(me),B=ga(oid),c=CARDS[k][g.i],both=A&&B,hit=both&&(k==='same'?!!plain(A.t)&&plain(A.t)===plain(B.t):A.t===B.t),now=g.hits+(hit?1:0),mineT=x=>esc(k==='who'?x.t===me?'Me':evNm():k==='that'?c[+x.t]||'':x.t),hisT=x=>esc(k==='who'?x.t===me?'You':evNm():k==='that'?c[+x.t]||'':x.t);
     h=score(now)+`<h2>${k==='who'?'Who of us '+esc(c)+'?':k==='that'?c[2]?'Would you rather?':esc(c[0]+' or '+c[1][0].toLowerCase()+c[1].slice(1))+'?':esc(c)}</h2><div class="bt">`;
     if(both)h+=`<p class="evw">${hit?k==='who'?'You agree!':k==='that'?'You picked the same!':'The same thought!':k==='same'?'Not the same':'You do not agree. Explain yourselves!'}</p><div class="eva"><b>You</b>${mineT(A)}</div><div class="eva o"><b>${nm}</b>${hisT(B)}</div>${!hit&&k==='same'?'<button class="evl" data-gn="hit" style="display:block;margin-inline:auto">That counts as the same</button>':''}<button class="evb" data-gn="${hit?'hit':'next'}">${now>=10?'You did it!':'Next card'}</button>`;
     else if(A)h+=`<div class="eva"><b>You</b>${mineT(A)}</div><p class="sm" role="status">${o?`Waiting for ${low}`:`${nm} is not in the app right now`}</p>`;
-    else h+=`<p class="sm" role="status">${B?`${nm} has answered`:k==='same'?'What does '+low+' type right now?':'You both choose, then it opens'}</p>`+(k==='who'?`<div class="evy"><button class="evb" data-wv="${esc(me)}">Me</button><button class="evb" data-wv="${esc(oid||'o')}">${nm}</button></div>`:k==='that'?`<div class="evy t${c[2]?' s':''}"><button class="evb" data-wv="0">${esc(c[0])}</button><button class="evb l" data-wv="1">${esc(c[1])}</button></div>`:`<form class="evg" id="evF2"><input id="evW2" maxlength="40" required autocomplete="off" aria-label="Your answer" placeholder="One thing"><button class="evb">Send</button></form>`)+'<button class="evl" data-gn="next" style="display:block;margin-inline:auto">Another card</button>';
+    else h+=`<p class="sm" role="status">${B?`${nm} has answered`:k==='same'?'What does '+low+' type right now?':'You both choose, then it opens'}</p>`+(k==='who'?`<div class="evy"><button class="evb" data-wv="${esc(me)}">Me</button><button class="evb" data-wv="${esc(oid||'o')}">${nm}</button></div>`:k==='that'?`<div class="evy t${c[2]?' s':''}"><button class="evb" data-wv="0">${esc(c[0])}</button><button class="evb l" data-wv="1">${esc(c[1])}</button></div>`:`<form class="evg" id="evF2"><input id="evW2" maxlength="40" required autocomplete="off" aria-label="Your answer" placeholder="One thing"><button class="evb">Send</button></form>`)+'<button class="evl" data-gn="skip" style="display:block;margin-inline:auto">Another card</button>';
     h+='</div>'}
   else if(k==='desc'&&g){const c=DESC[g.i],my=g.by===me;h=score(g.hits)+(my?`<p class="sm" style="margin:0 0 8px">Explain this to ${low}, without saying it</p><h2>${esc(c[0])}</h2><p class="sm">${esc(c[1])}, ${esc(c[2])}. Those are not allowed either.</p><div class="bt"><button class="evb" data-gn="hit" style="min-height:92px;font-size:24px">${nm} got it!</button><button class="evl" data-gn="next" style="display:block;margin-inline:auto">Skip this word</button></div>`:`<h2>Listen to ${low}</h2><p class="sm">Say every guess out loud. English, Spanish and Dutch all count. After this one it is your turn to explain.</p>`)}
   else if(k==='quiz'&&g){const c=QUIZQ[g.i],ga=i=>i&&lv('ga_'+i)?.id===g.id?lv('ga_'+i):null,A=ga(me),B=ga(oid),both=A&&B,w=qzNow(g,A,B,oid),end=(w[me]||0)>=10||(w[oid]||0)>=10,ok=A&&+A.t===0,ok2=B&&+B.t===0;
     h=`<div class="evr"><span>${esc(nmU(me))}<b>${w[me]||0}</b></span><span>${nm}<b>${w[oid]||0}</b></span></div><p class="sm" style="margin:0 0 8px">Question ${g.n}, first to 10 wins</p><h2 class="q">${esc(c[0])}</h2><div class="bt">${both?`<p class="evw" role="status">${ok&&ok2?'You both know it!':ok?'You got it!':ok2?`${nm} got it!`:'Nobody knew this one'}</p>`:`<p class="sm" role="status">${A?o?`Waiting for ${low}`:`${nm} is not in the app right now`:B?`${nm} has answered`:'You both choose, then it opens'}</p>`}<div class="qz ${both?'open':A?'set':''}">${mix([0,1,2,3],g.i+g.n*7).map(i=>{const y=A&&+A.t===i,z=both&&+B.t===i;return`<button data-qz="${i}" ${A?'disabled':''} class="${both?i===0?'yes':y||z?'no':'':y?'me':''}"><b>${esc(c[i+1])}</b>${both&&i===0?'<i>Correct</i>':''}${y?'<u>You</u>':''}${z?`<u>${nm}</u>`:''}</button>`}).join('')}</div>${both?`<button class="evb" data-e="qnext">${end?'See who won':'Next question'}</button>`:'<button class="evl" data-e="qskip" style="display:block;margin-inline:auto">Skip this question</button>'}</div>`}
   else if(k==='race'&&g){const W=g.w||{};h=`<div class="evr"><span>${esc(nmU(me))}<b>${W[me]||0}</b></span><span>${nm}<b>${W[oid]||0}</b></span></div><p class="sm" style="margin:0 0 8px">${g.won?'First to five wins':'Go and get'}</p><h2>${g.won?`${esc(nmU(g.won))} ${g.won===me&&!names[me]?'were':'was'} first!`:esc(FIND[g.i][0].toLowerCase()+FIND[g.i].slice(1))}</h2><div class="bt">${g.won?'<p class="sm" style="margin:0 0 6px">Show each other what you found.</p><button class="evb" data-e="rnext">Next one</button>':'<button class="evb" data-e="have" style="min-height:120px;border-radius:36px;font-size:28px">I have it!</button><button class="evl" data-gn="next" style="display:block;margin-inline:auto">Nobody has this one</button>'}</div>`}
   else if((k==='hang'||k==='pers')&&g){const my=g.by===me,H=k==='hang',S=H&&g.word?hangState(g):null;
-    if(g.st==='set')h=my?`<h2>${H?'Think of a word':'Think of someone'}</h2><p class="sm">${H?`Or a short sentence. ${nm} guesses it letter by letter.`:`Someone famous, or someone you both know. ${nm} cannot see it.`}</p><form id="evF4" class="bt"><label for="evW4">${H?'Your word':'Who is it?'}</label><input id="evW4" maxlength="${H?32:60}" required autocomplete="off" spellcheck="false"><button class="evb">Start</button></form>`:`<h2>${nm} is thinking of ${H?'a word':'someone'}</h2><p class="sm">Get ready, you are the one who guesses.</p>`;
+    if(g.st==='set')h=my?`<h2>${H?'Think of a word':'Think of someone'}</h2><p class="sm">${H?`Or a short sentence. ${nm} guesses it letter by letter.`:`Someone famous, or someone you both know. ${nm} cannot see it.`}</p><form id="evF4" class="bt"><label for="evW4">${H?'Your word':'Who is it?'}</label><input id="evW4" maxlength="${H?32:60}" required autocomplete="off" spellcheck="false"><button class="evb">Start</button><button type="button" class="evl" data-e="idea" style="display:block;margin-inline:auto">Give me an idea</button></form>`:`<h2>${nm} is thinking of ${H?'a word':'someone'}</h2><p class="sm">Get ready, you are the one who guesses.</p>`;
     else if(H)h=`<div class="evs">${slices(10-S.bad.length)}<span>${10-S.bad.length} ${S.bad.length===9?'slice':'slices'} left</span></div><p class="sm">${my?nm+' is guessing your word':'Which letters are in it?'}</p>${blanks(g,false)}<div class="bt">${my?`<p class="sm" role="status">Your word: ${esc(g.word)}.${S.bad.length?' Wrong so far: '+S.bad.map(esc).join(', '):''}</p>`:`<div class="kb">${[...'abcdefghijklmn\u00f1opqrstuvwxyz'].map(c=>`<button data-l="${c}" ${S.L.includes(c)?'disabled':''} class="${S.L.includes(c)?S.bad.includes(c)?'no':'yes':''}">${c}</button>`).join('')}</div>`}</div>`;
     else{const A={yes:'Yes',no:'No',maybe:'Sort of'};h=`<div class="evt20" role="img" aria-label="${g.n} of 20 questions">${[...Array(20)].map((_,i)=>`<i class="${i<g.n?'on':''}"></i>`).join('')}</div>`+(my?`<p class="sm" style="margin:0 0 8px">You are thinking of</p><h2>${esc(g.word)}</h2><p class="sm">${nm} asks out loud, you tap the answer.</p><div class="bt"><div class="ev3">${Object.entries(A).map(([i,x])=>`<button class="evb" data-ans="${i}">${x}</button>`).join('')}</div><button class="evb l" data-ans="won">${nm} got it!</button></div>`:`<p class="sm" style="margin:0 0 8px">Question ${Math.min(20,g.n+1)} of 20</p><h2>${g.last?A[g.last]:'Who is it?'}</h2><p class="sm">Ask out loud, only questions with yes or no. Say your guess whenever you know.</p><div class="bt"><button class="evl" data-ans="lost" style="display:block;margin-inline:auto">Tell me who it is</button></div>`)}}
   if(k==='half'){const n=halfN,m=halfOf(n,me),t=hisHalf(n),pr=esc(PROMPTS[n%PROMPTS.length]),old=[...Array(n)].map((_,i)=>i).reverse().filter(i=>halfOf(i,me)||hisHalf(i));
@@ -2280,7 +3440,7 @@ function evDraw(){const s=evS,k=act(),D=$('dEve'),o=evO(),nm=esc(evNm()),low=esc
     if((m||!halfT)&&old.length&&(m&&t))h+=`<details class="evo"><summary>Your earlier drawings</summary>${old.slice(0,30).map(i=>`<figure>${whole(i)}<figcaption>${esc(PROMPTS[i%PROMPTS.length])}</figcaption></figure>`).join('')}</details>`}
   if(s==='play'&&evG==='draw'){const d=curDraw(),w=d&&DRAW[d.w];
     if(!d)h='<h2>Getting the pencils</h2>';
-    else if(d.st==='won'&&d.hits>=10){party(d.id);h=ending('Congratulations!',`You made a whole orange. Ten drawings guessed, in ${d.n} rounds.`)}
+    else if(d.st==='won'&&d.hits>=10){party(d.id);h=ending('Congratulations!',`Ten drawings guessed, in ${d.n} rounds.`,true,scored('draw',d))}
     else if(d.st==='pick')h=score(d.hits||0)+(d.by===me?`<h2>Pick what you draw</h2><p class="sm">${nm} cannot see this.</p><div style="margin-top:14px">${(d.opts||[]).filter(i=>DRAW[i]).map(i=>`<button class="evc" data-wd="${i}"><b>${esc(DRAW[i][0])}</b><span>${esc(DRAW[i][1])}, ${esc(DRAW[i][2])}</span></button>`).join('')}</div>`:`<h2>${nm} is picking a word</h2><p class="sm">You guess. In English, Spanish or Dutch, all three count.</p>`);
     else{const won=d.st!=='draw',dr=d.by===me;h=`${won?score(d.hits||0):''}<h2 style="font-size:32px">${won?d.st==='won'?dr?`${nm} got it!`:'You got it!':'Here is what it was':dr?`Draw: ${esc(w?.[0])}`:'What is it?'}</h2>${won&&w?`<p class="sm">${esc(w[0])}, ${esc(w[1])}, ${esc(w[2])}</p>`:''}<svg id="evP" class="${dr&&!won?'me':''}" viewBox="0 0 340 340" role="img" aria-label="The drawing" data-id="${esc(d.id)}"><g id="evI" fill="none" stroke-linecap="round" stroke-linejoin="round"></g></svg>`+
       (won?'<button class="evb" data-e="round">Swap and play again</button>':dr?`<div class="evp">${INK.slice(0,6).map((c,i)=>`<button data-ec="${i}" aria-label="Colour ${i+1}" aria-pressed="${i===evC}"><i style="background:${c}"></i></button>`).join('')}</div><div id="evG" role="status"></div><div style="display:flex;justify-content:center;gap:26px"><button class="evl" data-e="undo">Undo</button><button class="evl" data-e="clear">Start over</button><button class="evl" data-e="skip">Other word</button></div>`
@@ -2292,7 +3452,7 @@ function evDraw(){const s=evS,k=act(),D=$('dEve'),o=evO(),nm=esc(evNm()),low=esc
   if($('evF2'))$('evF2').onsubmit=e=>{e.preventDefault();const g=curG(),v=$('evW2').value.trim();if(g&&v)put('ga_'+me,{id:g.id,t:v})};
   if(s==='play'&&evG==='draw'){const d=curDraw(),dr=d?.by===me,ik=lv('ink');if($('evI')){if(dr&&d.st==='draw'){if(!evInk.length&&ik?.id===d.id&&!B._w){evInk=ik.ink?.slice()||[];evShow()}evPad()}else setHtml($('evI'),ik?.id===d.id?strokes(ik):'')}
     if($('evG'))setHtml($('evG'),lv('guess')?.id===d.id?(lv('guess').list||[]).slice(-6).map(g=>`<span>${esc(g)}</span>`).join(''):'')}
-  if($('evF'))$('evF').onsubmit=e=>{e.preventDefault();const d=curDraw(),v=$('evW').value.trim();if(!v||!d)return;const g=lv('guess'),L=[...(g?.id===d.id?g.list||[]:[]),v];$('evW').value='';put('guess',{id:d.id,list:L.slice(-20)});if(DRAW[d.w]?.some(x=>plain(x)===plain(v)))put('draw',{...d,st:'won',hits:(d.hits||0)+1})};
+  if($('evF'))$('evF').onsubmit=e=>{e.preventDefault();const d=curDraw(),v=$('evW').value.trim();if(!v||!d)return;const g=lv('guess'),L=[...(g?.id===d.id?g.list||[]:[]),v];$('evW').value='';put('guess',{id:d.id,list:L.slice(-20)});if(DRAW[d.w]?.some(x=>plain(x)===plain(v))){if((d.hits||0)+1>=10)endRun('draw',d);put('draw',{...d,st:'won',hits:(d.hits||0)+1})}};
 }
 const evShow=()=>{if($('evI')){$('evI')._h=null;$('evI').innerHTML=strokes({ink:evInk})}};
 let evT=0;const evSend=()=>{clearTimeout(evT);evT=setTimeout(()=>{const d=curDraw();if(d?.by===me)put('ink',{id:d.id,ink:evInk.map(k=>({...k}))})},180)};
@@ -2302,8 +3462,8 @@ function evPad(){const P=$('evP');if(P._on)return;P._on=true;evShow();let k=null
   P.onpointerup=P.onpointercancel=()=>{k=null;evSend()}}
 $('evB').onclick=$('evHome').onclick=async e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset,D=curDraw();
   if(d.act){startAct(d.act);return}
-  if(d.l){const g=curG();if(!g||g.st!=='run'||g.by===me||g.letters.includes(d.l))return;const letters=[...g.letters,d.l],S=hangState({...g,letters});put('g_hang',{...g,letters,...(S.won||S.lost?{st:'end',lost:S.lost}:{})});return}
-  if(d.ans){const g=curG();if(!g||g.st!=='run')return;const n=g.n+(d.ans==='won'||d.ans==='lost'?0:1),x=d.ans==='won'?{st:'end',lost:false,n:Math.max(1,n)}:d.ans==='lost'||n>=20?{st:'end',lost:true}:{last:d.ans};put('g_pers',{...g,n,...x});return}
+  if(d.l){const g=curG();if(!g||g.st!=='run'||g.by===me||g.letters.includes(d.l))return;const letters=[...g.letters,d.l],S=hangState({...g,letters});if(S.won||S.lost)endRun('hang',{...g,letters,lost:S.lost});put('g_hang',{...g,letters,...(S.won||S.lost?{st:'end',lost:S.lost}:{})});return}
+  if(d.ans){const g=curG();if(!g||g.st!=='run')return;const n=g.n+(d.ans==='won'||d.ans==='lost'?0:1),x=d.ans==='won'?{st:'end',lost:false,n:Math.max(1,n)}:d.ans==='lost'||n>=20?{st:'end',lost:true}:{last:d.ans};if(x.st)endRun('pers',{...g,n,...x});put('g_pers',{...g,n,...x});return}
   if(d.c){inkC=+d.c;evDraw();return}if(d.pw){inkW=+d.pw;evDraw();return}if(d.ub){ink.pop();showInk();return}
   if(d.dn){if(busy)return;if(!ink.length){toast('Draw something first');return}if(JSON.stringify(ink).length>2e5){toast('That is a lot of lines. Undo a few.');return}busy=true;const n=halfN,side=$('pad').dataset.side;if(await save(()=>db.doc('items/half_'+n+'_'+me).set({w:'half',by:me,at:Date.now(),round:n,side,ink})))ink=[];busy=false;evDraw();return}
   if(d.dk){if(busy)return;busy=true;await newTalk(d.dk);busy=false;return}
@@ -2315,14 +3475,16 @@ $('evB').onclick=$('evHome').onclick=async e=>{const b=e.target.closest('button'
   if(a==='ans'){const t=curTalk();if(t&&!busy){busy=true;await save(()=>db.doc('talks/'+t.id).update({a:{[me]:{t:$('evA').value.trim()}}}));busy=false}}
   if(a==='next'&&!busy){busy=true;b.disabled=true;await newTalk(curTalk()?.deck||'Light');b.disabled=false;busy=false}
   if(a==='own'){$('owQ').value='';open('dOwn');return}
-  if(d.gn){const g=curG();if(g)nextG(evG,g,d.gn==='hit');return}
+  if(d.gn){const g=curG();if(g)nextG(evG,g,d.gn==='hit',d.gn==='skip');return}
   if(d.wv!=null){const g=curG();if(g)put('ga_'+me,{id:g.id,t:d.wv});return}
   if(d.qz){const g=curG(),x=lv('ga_'+me);if(g&&x?.id!==g.id)put('ga_'+me,{id:g.id,t:+d.qz});return}
   if(a==='qskip'){const g=curG();if(g)put('g_quiz',{...g,id:evId(),...pickI('quiz',g)});return}
-  if(a==='qnext'){const g=curG(),o=evMate(),A=lv('ga_'+me),B=o&&lv('ga_'+o);if(!g||A?.id!==g.id||B?.id!==g.id)return;const w=qzNow(g,A,B,o);put('g_quiz',Object.values(w).some(n=>n>=10)?{...g,id:evId(),w,st:'end'}:{...g,id:evId(),...pickI('quiz',g),w,n:g.n+1});return}
+  if(a==='qnext'){const g=curG(),o=evMate(),A=lv('ga_'+me),B=o&&lv('ga_'+o);if(!g||A?.id!==g.id||B?.id!==g.id)return;const w=qzNow(g,A,B,o);if(Object.values(w).some(n=>n>=10))endRun('quiz',{...g,w});put('g_quiz',Object.values(w).some(n=>n>=10)?{...g,id:evId(),w,st:'end'}:{...g,id:evId(),...pickI('quiz',g),w,n:g.n+1});return}
   if(a==='have'){const g=curG();if(g&&!g.won)put('g_race',{...g,won:me,w:{...g.w,[me]:(g.w?.[me]||0)+1}});return}
-  if(a==='rnext'){const g=curG();if(!g)return;if(Object.values(g.w||{}).some(n=>n>=5)){const w=Object.entries(g.w).sort((x,y)=>y[1]-x[1])[0][0];put('g_race',{...g,id:evId(),st:'end',won:w})}else nextG('race',{...g,hits:0},false);return}
+  if(a==='rnext'){const g=curG();if(!g)return;if(Object.values(g.w||{}).some(n=>n>=5)){const w=Object.entries(g.w).sort((x,y)=>y[1]-x[1])[0][0];endRun('race',{...g,won:w});put('g_race',{...g,id:evId(),st:'end',won:w})}else nextG('race',{...g,hits:0},false);return}
   if(a==='nhalf'){const id=evId();evTold=id;put('go',{id,by:me,k:'half'});evGo('half');return}
+  if(a==='scores'){drawScore();open('dScore');return}
+  if(a==='idea'){const L=IDEA[evG],F=$('evW4');if(F&&L){let x;do x=L[Math.random()*L.length|0];while(x===F.value);F.value=x;F.focus({preventScroll:true})}return}
   if(a==='again'){calm();if(evG==='draw')newDraw(true);else newG(evG);return}
   if(a==='other'){$('dEve').close();return}
   if(a==='round')newDraw();
@@ -2338,7 +3500,7 @@ function tripNow(){const L=[...extra.map(p=>({id:p.id,c:'places',name:p.name,day
   const inIt=L.find(x=>isDay(x.end)&&x.day<=t&&x.end>=t);if(inIt)return{...inIt,n:0};const x=L.filter(x=>x.day>=t).sort((a,b)=>a.day<b.day?-1:1)[0];return x?{...x,n:num(x.day)-num(t)}:null}
 const dayNm=d=>new Date(d+'T12:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}).replace(',','');
 // The strip behind the clock takes the colour of the page itself, so it follows the screen you are on.
-const strip=()=>{const s=$('dEve').open?{talk:'#c23f0e'}[evS]||'#ffe6ce':nightOn?tab==='today'?'#3a1540':'#2a1030':{today:'#ffbb82',together:'#ffe6ce',list:'#fbdfc0',us:'#ffbb82'}[tab];document.documentElement.style.background=document.body.style.background=s;const m=document.querySelector('meta[name=theme-color]');if(m)m.content=s};addEventListener('scroll',strip,{passive:true});
+const strip=()=>{const s=$('dGood')?.open?nightOn?'#241426':'#f6ead7':$('dEve').open?{talk:'#c23f0e'}[evS]||'#ffe6ce':nightOn?tab==='today'?'#3a1540':'#2a1030':{today:'#ffbb82',together:'#ffe6ce',list:'#fbdfc0',us:'#ffbb82'}[tab];document.documentElement.style.background=document.body.style.background=s;const m=document.querySelector('meta[name=theme-color]');if(m)m.content=s};addEventListener('scroll',strip,{passive:true});
 function drawTrip(){const x=tripNow(),T=$('trip');T.hidden=!ready||(!x&&ro);T.className=!x?'no':x.n<1?'w':'';
   setHtml(T,!x?'<span>When do you see each other again?</span><i>Pick a date</i>':x.n<1?`<b>${x.day===today()?'Today':'Together'}</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20C6 15.500 3.500 12.500 3.500 9A4.300 4.300 0 0 1 12 7.500 4.300 4.300 0 0 1 20.500 9C20.500 12.500 18 15.500 12 20Z"/></svg>`:`<b>${x.n}</b><span>${x.n===1?'day':'days'} until you see each other<small>${esc(x.name)}, ${esc(dayNm(x.day))}</small></span>`)}
 $('trip').onclick=()=>{const x=tripNow();$('tpN').value=x?.name||(isLeft?'Barcelona':'Amsterdam');$('tpD').value=x?.day||'';$('tpD').min=x&&x.day<today()?x.day:today();$('tpE').value=x?.end||'';$('tpEb').hidden=x?.c==='places';$('tpX').hidden=!x;$('dTrip').dataset.i=x?x.c+'/'+x.id:'';open('dTrip')};
@@ -2394,8 +3556,8 @@ drawToday();draw();window.speechSynthesis?.addEventListener?.('voiceschanged',()
   db.collection('places').onSnapshot(q=>{extra=q.docs.map(d=>({...d.data(),id:d.id})).sort((a,b)=>(a.created||0)-(b.created||0));draw()},lost);
   for(const[c,set]of[['quiz',v=>quiz=v],['evening',v=>eve=v],['love',v=>love=v],['mood',v=>moods=v]])db.collection(c).orderBy('day','desc').limit(1000).onSnapshot(q=>{set(q.docs.map(d=>d.data()));drawToday();who2([...quiz,...eve,...love,...moods].map(a=>a.by))},lost);
   db.collection('widgets').onSnapshot(q=>{onW=q.docs.filter(d=>d.data().on===true).map(d=>d.id);drawWidgets()},lost);
-  for(const[c,set]of[['items',v=>items=v],['games',v=>games=v]])db.collection(c).orderBy('at','desc').limit(1000).onSnapshot(q=>{set(q.docs.map(d=>({...d.data(),id:d.id})));drawWidgets();draw();if(evG==='half'&&evOn())evDraw();who2([...items,...games].map(x=>x.by))},lost);
-  if(me)db.collection('data/users/'+me).onSnapshot(q=>{const P=q.docs.map(d=>({...d.data(),id:d.id}));myKg=P.filter(x=>isDay(x.day)&&x.kg>0);myGifts=P.filter(x=>x.gift===true).sort((a,b)=>(a.done?1:0)-(b.done?1:0)||b.at-a.at);drawWidgets()},()=>{});
+  for(const[c,set]of[['items',v=>items=v],['games',v=>games=v]])db.collection(c).orderBy('at','desc').limit(1000).onSnapshot(q=>{set(q.docs.map(d=>({...d.data(),id:d.id})));drawWidgets();draw();if(evOn())evDraw();if($('dGood').open)drawGood();who2([...items,...games].map(x=>x.by))},lost);
+  if(me)db.collection('data/users/'+me).onSnapshot(q=>{const P=q.docs.map(d=>({...d.data(),id:d.id}));myKg=P.filter(x=>isDay(x.day)&&x.kg>0);kgSet=P.find(x=>x.kgset)||null;goodIn(P);const first=!privOk;privOk=true;if(first&&curW==='weight'&&$('dWid').open)formW();myGifts=P.filter(x=>x.gift===true).sort((a,b)=>(a.done?1:0)-(b.done?1:0)||b.at-a.at);drawWidgets()},()=>{});
   db.collection('us').onSnapshot(q=>{usP=q.docs.find(d=>d.id==='photo')?.data()||null;usD=q.docs.find(d=>d.id==='days')?.data()||null;drawUs();drawDays();who2(Object.keys(usD?.b||{}))},()=>{});
   db.collection('live').onSnapshot(q=>{setLive(q);who2([me,...q.docs.map(d=>d.id).filter(i=>i.startsWith('here_')).map(i=>i.slice(5))])},()=>{});
   db.collection('ownq').orderBy('at','desc').limit(500).onSnapshot(q=>{ownq=q.docs.map(d=>d.data())},()=>{});
