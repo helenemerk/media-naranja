@@ -133,10 +133,10 @@ h1 span{display:block}
 </main>
 </section>
 <section class="pg" id="pgUs" aria-label="Us" hidden><div id="frz"><svg aria-hidden="true"><rect width="100%" height="100%" fill="url(#tDu)"/></svg><svg aria-hidden="true"><rect width="100%" height="100%" fill="url(#tSp)"/></svg></div><div class="uw">
-  <div id="uh"><h2 id="usN"></h2><label id="usPic"><span id="usImg"></span><input type="file" accept="image/*" id="usFile" aria-label="Choose the picture of you two"></label></div>
+  <div id="uh"><button id="usPic" aria-label="The photo of you two. Tap to change it"><span id="usImg"></span></button><input type="file" accept="image/*" id="usFile" aria-label="Choose the picture of you two" tabindex="-1"><h2 id="usN"></h2></div>
   <button id="daysB"></button>
-  <div id="up"><button id="oKnow" data-open="dKnow"><i>How well do you know me?</i><b id="tKnow"></b><span><u id="tKnowB"></u><em id="tKnowS"></em></span></button><div id="nfAsk" hidden><b>Want to know when <span id="nfWho"></span> leaves you something?</b><div class="row"><button type="button" class="btn go" id="nfYes">Yes, notify me</button><button type="button" class="btn" id="nfLater">Not now</button></div><p id="nfAskMsg" class="hint" role="status"></p></div>
-    <section id="week" aria-label="This week"><div id="wkTop"><h2 id="wkName">This week</h2><div><button id="wkPrev" aria-label="Earlier week">‹</button><button id="wkNext" aria-label="Later week">›</button></div></div><div id="days" role="button" tabindex="0" aria-expanded="false" aria-controls="wkTop wkText"></div><p id="wkText" role="status"></p></section><button class="ur" id="oWord" data-open="dWord"><b id="tWord"></b><span id="tWord2"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8.500 7H17v8.500"/></svg></button></div>
+  <div id="up"><div id="kw"><button id="oKnow" data-open="dKnow"><i>How well do you know me?</i><b id="tKnow"></b><span><u id="tKnowB"></u><em id="tKnowS"></em></span></button><section id="week" aria-label="This week"><div id="wkTop"><h2 id="wkName">This week</h2><div><button id="wkPrev" aria-label="Earlier week">‹</button><button id="wkNext" aria-label="Later week">›</button></div></div><div id="days" role="button" tabindex="0" aria-expanded="false" aria-controls="wkTop wkText"></div><p id="wkText" role="status"></p></section></div><div id="nfAsk" hidden><b>Want to know when <span id="nfWho"></span> leaves you something?</b><div class="row"><button type="button" class="btn go" id="nfYes">Yes, notify me</button><button type="button" class="btn" id="nfLater">Not now</button></div><p id="nfAskMsg" class="hint" role="status"></p></div>
+    <button class="ur" id="oWord" data-open="dWord"><b id="tWord"></b><span id="tWord2"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8.500 7H17v8.500"/></svg></button></div>
   <h2 class="st">Little extras</h2><div id="mine"></div><button id="addW" data-open="dGal"><i aria-hidden="true"></i><span><b>Add something</b><small>Photos, dates, recipes and more</small></span></button>
   <section id="stoic"><div class="wrap"><h2>Stoic thought of the day</h2><blockquote id="sq"></blockquote><p id="sw"></p><small>Retold in plain words</small></div></section>
   <details id="oldNotes" class="why" hidden><summary>Earlier notes</summary><dl id="onList"></dl></details></div>
@@ -452,6 +452,38 @@ html.night{color-scheme:dark;--paper:#2a1030;--card:#43203f;--ink:#ffeedd;--soft
 .night .n2,.night .n2 button+button{border-color:#5a3050}.night .n2 button{color:var(--ink)}
 @media(min-height:770px){#evHome .gg button[data-act=talk]{min-height:140px}#evHome .gg [data-act=talk] svg{width:170px;height:150px;top:-5px;right:-4px}#evHome .gg [data-act=talk] b{font-size:42px}.nh{margin:24px 0 6px;font-size:23px}.n3 svg{width:min(108px,100%)}.n3 b{font-size:17px}.nr{margin-top:12px}.nr>button,.n2 button{min-height:70px}}
 #mine .wc,#mine .w-open,#mine .w-jar{height:138px}#mine .w-jar .wa,#mine .w-open .wa{transform:translateY(8px)}
+
+/* version 25: the window, the week in the question box, move and zoom the photo */
+#frz{height:192px}
+#uh{display:block;margin-top:-172px;min-height:0;text-align:center}
+#uh #usPic{position:relative;display:block;inset:auto;margin:0 auto;padding:0;width:188px;height:238px;border:8px solid #fffaf1!important;border-radius:96px 96px 24px 24px;background:#ffd9ae!important;box-shadow:0 12px 26px #7a2a0c38;overflow:hidden;cursor:pointer}
+#uh #usPic:focus-visible{outline:3px solid #c23f0e;outline-offset:3px}
+#uh #usImg{position:relative;width:100%;height:100%;border-radius:0;overflow:hidden}#usImg img.cr,#pcF img{position:absolute;max-width:none;object-fit:fill}
+#uh #usImg.no svg{width:150px;height:150px;margin:44px auto 0;scale:1}#uh #usImg.no::after{bottom:14px;padding:8px 14px;font-size:14px}
+#usFile{position:absolute;inset:auto;left:0;top:0;width:1px;height:1px;opacity:0;pointer-events:none}
+#uh h2{margin:18px 0 0;text-align:center;line-height:1}#uh h2 span{display:inline;white-space:nowrap}
+#daysB{justify-content:center;margin:12px 0 20px}#daysB b{font-size:46px}#daysB .no{text-align:left}
+#kw{border-radius:30px;background:#c23f0e;overflow:hidden}
+#pgUs #up #oKnow{padding-bottom:18px;border-radius:30px 30px 0 0;background:none!important}
+#pgUs #up #kw #week{margin:0 22px;padding:16px 0 16px;border-top:1px solid #ffffff38;background:none!important}
+#kw #days span{color:#ffe9d3!important}#kw #days .now b{color:#fff6ea!important;font-weight:600}
+#kw #days .em{fill:#ffffff2e!important;stroke:none}#kw #days .now .em{fill:#ffffff3d!important;stroke:#ffe3c4!important;stroke-width:13}
+#pgUs #kw #wkTop h2{color:#fff6ea}#pgUs #kw #wkTop button{background:#ffffff26;color:#fff6ea}#pgUs #kw #wkText{color:#ffe9d3!important}
+#pgUs #up #oWord{border-top:0;padding-top:12px}
+#dPic .box{text-align:center}#pcF{position:relative;width:min(62vw,250px);aspect-ratio:172/222;margin:4px auto 0;border-radius:50% 50% 9% 9%/38.700% 38.700% 7% 7%;overflow:hidden;background:#ffd9ae;touch-action:none;cursor:grab;-webkit-user-select:none;user-select:none;box-shadow:0 0 0 8px #fff,0 14px 30px #7a2a0c40}
+#pcF:active{cursor:grabbing}#pcF img{pointer-events:none;-webkit-touch-callout:none}#pcF:focus-visible{outline:3px solid #c23f0e;outline-offset:10px}
+#dPic #pcH{display:block;max-width:none!important;width:100%!important;text-align:center!important;margin:22px 0 6px!important;font-size:15px;color:#7c3f22}
+#pcZ{display:flex;align-items:center;gap:10px;max-width:320px;margin:0 auto 16px}#pcZ button{flex:none;width:44px;height:44px;border:0;border-radius:50%;background:#ffe6ce;color:#a8330a;font-size:24px;line-height:1;cursor:pointer}
+#pcR{flex:1;min-width:0;height:44px;margin:0;padding:0;border:0;background:none;accent-color:#c23f0e}
+#dPic .btn{display:block;width:100%;max-width:320px;margin:8px auto 0;min-height:50px}
+.night #pcH{color:var(--soft)}.night #pcZ button{background:#57264a;color:#ffb46e}
+@media(max-height:640px){#pcF{width:180px}}
+
+/* version 26: the whole question box in view */
+#pgUs #up #oKnow{padding:17px 20px 13px}#oKnow i{font-size:14px}#oKnow b{margin:5px 0 13px;font-size:clamp(21px,6.150vw,25px);line-height:1.1;letter-spacing:-.035em}
+#oKnow u{padding:10px 19px;font-size:15px}#oKnow span{font-size:14px}
+#pgUs #up #kw #week{margin:0 20px;padding:12px 0 11px}#kw #days span{gap:2px;font-size:13px}#kw #days b{font-size:13px}#kw #days svg{max-width:36px}
+#uh h2{margin-top:14px}#daysB{margin:8px 0 14px}#daysB b{font-size:42px}
 </style>
 <dialog id="dEve" aria-label="A moment together"><div id="evT"><button id="evK">Back</button><span></span><button id="evX" aria-label="Close">×</button></div><div id="evB"></div></dialog>
 <dialog id="dTrip" aria-labelledby="tpH"><button class="x" data-close aria-label="Close">×</button><h2 id="tpH">When do you see each other?</h2><form id="fTrip"><label for="tpN">Where</label><input id="tpN" maxlength="60" required autocomplete="off"><label for="tpD">First day</label><input id="tpD" type="date" required><div id="tpEb"><label for="tpE">Last day <small>Optional</small></label><input id="tpE" type="date"></div><div class="row"><button class="btn go">Save</button><button type="button" class="txt" id="tpX">Remove this date</button></div></form></dialog>
@@ -460,7 +492,8 @@ html.night{color-scheme:dark;--paper:#2a1030;--card:#43203f;--ink:#ffeedd;--soft
 <dialog class="sheet" id="dKnow" aria-label="How well do you know me?"><div class="hd"><b>How well do you know me?</b><button class="x" data-close aria-label="Close">×</button></div><section class="box"><div id="kBox" style="width:100%"></div><details id="old" class="why" hidden><summary>Earlier rounds</summary><dl id="oldList"></dl></details></section></dialog>
 <dialog class="sheet" id="dWord" aria-label="How do you say it?"><div class="hd"><b>How do you say...</b><button class="x" data-close aria-label="Close">×</button></div><section class="box" id="wBox"></section></dialog>
 
-<dialog class="sheet" id="dGal" aria-label="Add something"><div class="hd"><b>Add a widget</b><button class="x" data-close aria-label="Close">×</button></div><section class="box"><div id="gal" style="width:100%"></div></section></dialog>
+<dialog class="sheet" id="dGal" aria-label="Add something"><div class="hd"><b>Add something</b><button class="x" data-close aria-label="Close">×</button></div><section class="box"><div id="gal" style="width:100%"></div></section></dialog>
+<dialog class="sheet" id="dPic" aria-labelledby="pcT"><div class="hd"><b id="pcT">Your photo</b><button class="x" data-close aria-label="Close">×</button></div><section class="box"><div id="pcF" tabindex="0" role="group" aria-label="Your photo. Drag to move it, pinch to zoom. The arrow keys work too."><img alt="" draggable="false"></div><p id="pcH">Drag to move, pinch to zoom</p><div id="pcZ"><button data-z="-1" aria-label="Zoom out">−</button><input type="range" id="pcR" min="100" max="400" value="100" aria-label="Zoom"><button data-z="1" aria-label="Zoom in">+</button></div><button class="btn go" id="pcS">Save</button><button class="btn" id="pcN">Choose another photo</button></section></dialog>
 <dialog class="sheet" id="dScore" aria-labelledby="scT"><div class="hd"><b id="scT">Your scores</b><button class="x" data-close aria-label="Close">×</button></div><section class="box" id="scB"></section></dialog>
 <dialog id="dGood" aria-labelledby="gdT"><div class="gdh"><button data-close>Back</button><span id="gdT">Good enough</span><button data-close aria-label="Close">×</button></div><div id="gdB"></div></dialog>
 <dialog class="sheet" id="dWid" aria-labelledby="wT"><div class="hd"><b id="wT"></b><button class="x" data-close aria-label="Close">×</button></div><section class="box"><form id="wf"></form><div id="wfeed"></div><button class="txt" id="wOff">Remove this widget</button></section></dialog>
@@ -496,7 +529,7 @@ html.night{color-scheme:dark;--paper:#2a1030;--card:#43203f;--ink:#ffeedd;--soft
 </dialog>
 <div id="toast" role="status" hidden><span></span><button hidden></button></div>
 
-<script src="supabase.js"></script><script src="config.js"></script><script src="store.js?v=24"></script>
+<script src="supabase.js"></script><script src="config.js"></script><script src="store.js?v=26"></script>
 <script>
 {
 /* ---------- Things you can easily change ---------- */
@@ -2859,11 +2892,11 @@ function setLive(q){const now=performance.now(),m=new Map;q.docs.forEach(d=>{con
 function drawEve(){const o=evO();$('duo').classList.toggle('near',!!o);
   $('tabs').children[1].classList.toggle('here',!!o);
   if(o&&!evWas&&tab!=='together'&&!document.querySelector('dialog[open]')&&!document.documentElement.classList.contains('locked'))setTimeout(()=>{if(evO()&&tab!=='together'&&!document.querySelector('dialog[open]'))toast(evNm()+' is here too','Go together',()=>go('together'))},700);evWas=o;
-  {const a=names[me],b=names[evMate()],L=a&&b?[a,'& '+b]:['The two','of us'];setHtml($('usN'),L.map(x=>`<span>${esc(x)}</span>`).join(''));fitN()}
+  {const a=names[me],b=names[evMate()],L=a&&b?[a,'& '+b]:['The two','of us'];setHtml($('usN'),L.map(x=>`<span>${esc(x)}</span>`).join(' '));fitN()}
   const g=lv('go');if(o&&g&&ACT[g.k]&&g.by!==me&&g.id!==evTold&&lvNew('go',20000)){evTold=g.id;if(tab==='together'||$('dEve').open)evGo(g.k);else toast(`${evNm()} started ${ACT[g.k][0]}`,'Join',()=>{go('together');evGo(g.k)})}
   if(evOn())evDraw()}
 // The two names always stay clear of the picture: the longest one decides how big the letters are.
-let nCtx;function fitN(){const S=[...$('usN').children].map(x=>x.textContent);if(!S.length)return;nCtx=nCtx||document.createElement('canvas').getContext('2d');nCtx.font='500 100px "Inter Tight",system-ui,sans-serif';const wide=Math.max(...S.map(s=>nCtx.measureText(s).width-s.length*5+4)),W=Math.min(innerWidth,520)-40,pic=Math.min(innerWidth*.4,168);$('usN').style.fontSize=Math.max(28,Math.min(80,(W-pic+4-16)/wide*100)).toFixed(1)+'px'}
+let nCtx;function fitN(){const t=[...$('usN').children].map(x=>x.textContent).join(' ');if(!t)return;nCtx=nCtx||document.createElement('canvas').getContext('2d');nCtx.font='500 100px "Inter Tight",system-ui,sans-serif';const wide=nCtx.measureText(t).width-t.length*5+8;$('usN').style.fontSize=Math.max(34,Math.min(56,(Math.min(innerWidth,520)-44)/wide*100)).toFixed(1)+'px'}
 addEventListener('resize',fitN);document.fonts?.ready.then(fitN);
 const act=()=>evS==='play'?evG:evS==='talk'?'talk':'',evOn=()=>evS==='choose'?tab==='together':!!evS&&$('dEve').open;
 // The four pages. Choosing what to do lives on the page Together, and what you do opens over the whole screen.
@@ -2875,8 +2908,31 @@ $('tabs').onclick=e=>{const b=e.target.closest('[data-tab]');if(b)go(b.dataset.t
 let nightOn=false;try{nightOn=localStorage.getItem('look')==='night'}catch{}
 const setLook=()=>{document.documentElement.classList.toggle('night',nightOn);$('look').setAttribute('aria-pressed',nightOn);strip()};$('look').onclick=()=>{nightOn=!nightOn;try{localStorage.setItem('look',nightOn?'night':'day')}catch{}setLook()};
 // The picture of the two of you. Either of you can change it.
-let usP=null;const drawUs=()=>{const ok=okId(usP?.id);$('usImg').className=ok?'':'no';setHtml($('usImg'),ok?`<img src="${photoUrl(usP.id)}" alt="The two of you">`:evWhole(1,1))};
-$('usFile').onchange=async()=>{const f=$('usFile').files[0];$('usFile').value='';if(!f||busy||!assets)return;busy=true;$('usPic').classList.add('up');try{const old=usP?.id,{id}=await assets.upload(await shrink(f));if(await save(()=>db.doc('us/photo').set({id,by:me,at:Date.now()}))){if(okId(old))assets.delete(old).catch(()=>{});toast('That is you two')}}catch{toast('That photo did not upload. Try another one.')}$('usPic').classList.remove('up');busy=false};
+let usP=null;
+// Where the photo sits in the window: x and y are the point in the middle (0 to 1), z is the zoom, r is width divided by height.
+const WIN=172/222,picBox=(p,a=WIN)=>{const w=(p.r>a?p.r/a:1)*p.z,h=(p.r>a?1:a/p.r)*p.z,L=Math.min(0,Math.max(1-w,.5-p.x*w)),T=Math.min(0,Math.max(1-h,.5-p.y*h));return{w,h,L,T,x:(.5-L)/w,y:(.5-T)/h}},
+  picCss=p=>{const b=picBox(p),f=v=>(v*100).toFixed(3)+'%';return`width:${f(b.w)};height:${f(b.h)};left:${f(b.L)};top:${f(b.T)}`},fine=(v,a,b)=>typeof v==='number'&&v>=a&&v<=b,
+  cropOf=u=>u&&fine(u.x,0,1)&&fine(u.y,0,1)&&fine(u.z,1,4)&&fine(u.r,.1,10)?{x:u.x,y:u.y,z:u.z,r:u.r}:null;
+const drawUs=()=>{const ok=okId(usP?.id),c=cropOf(usP);$('usImg').className=ok?'':'no';setHtml($('usImg'),ok?`<img src="${photoUrl(usP.id)}" alt="The two of you"${c?` class="cr" style="${picCss(c)}"`:''}>`:evWhole(1,1))};
+let pc=null;
+const pcDraw=()=>{const b=picBox(pc);pc.x=b.x;pc.y=b.y;$('pcF').firstChild.style.cssText=picCss(pc);$('pcR').value=Math.round(pc.z*100)},
+  pcZoom=z=>{pc.z=Math.min(4,Math.max(1,z));pcDraw()},
+  pcMove=(dx,dy)=>{const f=$('pcF').firstChild.getBoundingClientRect();pc.x-=dx/f.width;pc.y-=dy/f.height;pcDraw()};
+async function pcOpen(blob){const im=$('pcF').firstChild,c=blob?null:cropOf(usP);if(pc?.u)URL.revokeObjectURL(pc.u);const u=blob?URL.createObjectURL(blob):'';pc={x:.5,y:.5,z:1,r:1,blob,u,...c};im.src=u||photoUrl(usP.id);open('dPic');$('pcS').disabled=true;
+  try{await im.decode()}catch{}if(!im.naturalWidth){toast('That photo did not open. Try another one.');$('dPic').close();return}pc.r=im.naturalWidth/im.naturalHeight;pcDraw();$('pcS').disabled=false}
+$('usPic').onclick=()=>{if(okId(usP?.id))pcOpen();else $('usFile').click()};$('pcN').onclick=()=>$('usFile').click();
+$('usFile').onchange=async()=>{const f=$('usFile').files[0];$('usFile').value='';if(!f||busy||!assets)return;busy=true;try{const b=await shrink(f);busy=false;await pcOpen(b)}catch{busy=false;toast('That photo did not open. Try another one.')}};
+$('pcR').oninput=()=>pcZoom($('pcR').value/100);$('pcZ').onclick=e=>{const b=e.target.closest('[data-z]');if(b)pcZoom(pc.z*(b.dataset.z>0?1.15:1/1.15))};
+{const F=$('pcF'),P=new Map,mid=()=>{const v=[...P.values()];return{x:v.reduce((s,p)=>s+p.x,0)/v.length,y:v.reduce((s,p)=>s+p.y,0)/v.length,d:v.length>1?Math.hypot(v[0].x-v[1].x,v[0].y-v[1].y):0}};let was=null;
+  const up=e=>{P.delete(e.pointerId);was=P.size?mid():null};
+  F.onpointerdown=e=>{if(P.size>1)return;try{F.setPointerCapture(e.pointerId)}catch{}P.set(e.pointerId,{x:e.clientX,y:e.clientY});was=mid()};
+  F.onpointermove=e=>{if(!P.has(e.pointerId))return;P.set(e.pointerId,{x:e.clientX,y:e.clientY});const n=mid();if(n.d&&was.d)pcZoom(pc.z*n.d/was.d);pcMove(n.x-was.x,n.y-was.y);was=n};
+  F.onpointerup=F.onpointercancel=F.onlostpointercapture=up;F.addEventListener('gesturestart',e=>e.preventDefault());F.addEventListener('touchmove',e=>e.preventDefault(),{passive:false});
+  F.addEventListener('wheel',e=>{e.preventDefault();pcZoom(pc.z*Math.exp(-e.deltaY/400))},{passive:false});
+  F.onkeydown=e=>{const k={ArrowLeft:[12,0],ArrowRight:[-12,0],ArrowUp:[0,12],ArrowDown:[0,-12]}[e.key];if(k){e.preventDefault();pcMove(...k)}}}
+$('pcS').onclick=async()=>{if(busy||!pc)return;busy=true;const b=$('pcS'),old=usP?.id;b.disabled=true;b.textContent='Saving';let ok=false;
+  try{const id=pc.blob?(await assets.upload(pc.blob)).id:old;ok=await save(()=>db.doc('us/photo').set({id,x:pc.x,y:pc.y,z:pc.z,r:pc.r,by:me,at:Date.now()}));if(ok&&pc.blob&&okId(old)&&old!==id)assets.delete(old).catch(()=>{})}catch{toast('That photo did not upload. Try again.')}
+  busy=false;b.disabled=false;b.textContent='Save';if(ok){$('dPic').close();toast('That is you two')}};
 const PIC=(s=>({talk:'<svg viewBox="0 0 170 150" aria-hidden="true"><g transform="translate(91 78) rotate(-10) scale(.375) translate(-200 -200)"><use href="#iL"/></g><g transform="translate(109 78) rotate(10) scale(.375) translate(-200 -200)"><use href="#iR"/></g></svg>',
 who:s('<circle cx="54" cy="45" r="32" fill="url(#zY)"/><circle cx="96" cy="45" r="32" fill="url(#zO)"/><path d="M75 20.900a32 32 0 0 1 0 48.200a32 32 0 0 1 0-48.200Z" fill="#d13f0a"/>'),
 that:s('<path d="M70 7A33 33 0 0 0 70 73Z" fill="url(#zY)"/><path d="M80 17A33 33 0 0 1 80 83Z" fill="url(#zR)"/>'),
