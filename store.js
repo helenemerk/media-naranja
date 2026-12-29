@@ -109,7 +109,6 @@
       if (d.w === 'photo' && isNew) t = 'sent you a picture.';
       else if (d.w === 'open' && isNew) t = 'wrote you a letter for the right moment.';
       else if (d.w === 'open' && patch?.opened) t = 'opened one of your letters.';
-      else if (d.w === 'jar' && isNew) { t = 'put something sweet in the jar for you.'; wait = 10; }
     }
     if (!t || !other() || Date.now() - (sentAt[tag + t] || 0) < wait * 60000) return;
     sentAt[tag + t] = Date.now(); helper({ do: 'send', text: t, group: g, tag }).then(r => lastOne(r.sent ? 'arrived' : r.phones ? 'refused' : 'none'), e => lastOne(why(e)));
@@ -126,7 +125,7 @@
   const lastOne = v => { if (v) keep('nfLast', JSON.stringify([v, Date.now()])); let x; try { x = JSON.parse(keep('nfLast')); } catch { /* nothing sent yet */ } if (!x) return; const n = other()?.name || 'your other half', at = new Date(x[1]).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
     $('nfLast').textContent = 'Your last one, at ' + at + ': ' + (x[0] === 'arrived' ? 'sent to the phone of ' + n + '.' : x[0] === 'none' ? n + ' has notifications off, or has not turned them on yet.' : x[0] === 'refused' ? 'the phone company refused it.' : x[0]); };
   // A phone can keep an old version of the app for days. This looks for a newer one and opens it when you are not busy.
-  const V = 23; let looked = 0;
+  const V = 24; let looked = 0;
   async function newer() {
     if (document.hidden || Date.now() - looked < 300000) return; looked = Date.now();
     try {

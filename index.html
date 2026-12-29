@@ -440,6 +440,18 @@ html.night{color-scheme:dark;--paper:#2a1030;--card:#43203f;--ink:#ffeedd;--soft
 @media(max-width:365px){#mine .wa:not(.f){width:128px;height:105px}#pgUs #mine .wc b{font-size:16px}#mine .wc{padding:13px}#mine .wc>span{font-size:13px;-webkit-line-clamp:1;letter-spacing:-.02em}#mine .wide.w-good>span{max-width:88px;-webkit-line-clamp:3}#mine .wide.w-sky>span{max-width:118px}.w-open .wa:not(.f),.w-jar .wa:not(.f){width:145px!important;height:119px!important}#pgUs #mine .wc img{width:76px;height:76px}#pgUs #mine .w-recipe img{right:4px;bottom:-24px;width:64px;height:64px}
 .gg [data-act=talk] svg{width:140px;height:124px;top:14px}.gg [data-act=talk] span{max-width:112px}}
 @media(prefers-reduced-motion:reduce){.n3 button,#mine .wc,.nr i .ch{transition:none}}
+
+/* version 24: Together fits on one screen, equal cards on Us */
+#pgTogether .wrap{padding-top:44px}#evHome{padding-top:0}
+#evHome h2{font-size:clamp(34px,10.500vw,46px)}#evHome .sm{margin-top:8px;font-size:16px}#evHome .evb{min-height:48px;margin-top:12px;font-size:17px}
+#evHome .gg{margin-top:12px}#evHome .gg button[data-act=talk]{min-height:112px;padding:16px 20px;justify-content:center}
+#evHome .gg [data-act=talk] svg{width:150px;height:132px;top:-10px;right:0}#evHome .gg [data-act=talk] b{font-size:36px}#evHome .gg [data-act=talk] span{font-size:14px;margin-top:4px;max-width:140px}
+.nh{margin:20px 0 4px;font-size:21px}.n3 button{min-height:0;padding:6px 2px 8px}.n3 svg{width:min(94px,100%)}.n3 b{margin-top:4px;font-size:16px}.n3 span{margin-top:3px;font-size:13.500px}
+.nr{margin-top:8px}.nr>button{min-height:62px;padding:9px 0}.nr>button b,.n2 b{font-size:18px}.nr small{margin-top:2px}
+.n2{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #eeb88a}.n2 button{min-height:62px;padding:9px 0;border:0;background:none;color:#4a1c0a;font:inherit;text-align:left;cursor:pointer}.n2 button+button{padding-left:16px;border-left:1px solid #eeb88a}.n2 b{display:block;font-weight:500;letter-spacing:-.035em;line-height:1.15}
+.night .n2,.night .n2 button+button{border-color:#5a3050}.night .n2 button{color:var(--ink)}
+@media(min-height:770px){#evHome .gg button[data-act=talk]{min-height:140px}#evHome .gg [data-act=talk] svg{width:170px;height:150px;top:-5px;right:-4px}#evHome .gg [data-act=talk] b{font-size:42px}.nh{margin:24px 0 6px;font-size:23px}.n3 svg{width:min(108px,100%)}.n3 b{font-size:17px}.nr{margin-top:12px}.nr>button,.n2 button{min-height:70px}}
+#mine .wc,#mine .w-open,#mine .w-jar{height:138px}#mine .w-jar .wa,#mine .w-open .wa{transform:translateY(8px)}
 </style>
 <dialog id="dEve" aria-label="A moment together"><div id="evT"><button id="evK">Back</button><span></span><button id="evX" aria-label="Close">×</button></div><div id="evB"></div></dialog>
 <dialog id="dTrip" aria-labelledby="tpH"><button class="x" data-close aria-label="Close">×</button><h2 id="tpH">When do you see each other?</h2><form id="fTrip"><label for="tpN">Where</label><input id="tpN" maxlength="60" required autocomplete="off"><label for="tpD">First day</label><input id="tpD" type="date" required><div id="tpEb"><label for="tpE">Last day <small>Optional</small></label><input id="tpE" type="date"></div><div class="row"><button class="btn go">Save</button><button type="button" class="txt" id="tpX">Remove this date</button></div></form></dialog>
@@ -484,7 +496,7 @@ html.night{color-scheme:dark;--paper:#2a1030;--card:#43203f;--ink:#ffeedd;--soft
 </dialog>
 <div id="toast" role="status" hidden><span></span><button hidden></button></div>
 
-<script src="supabase.js"></script><script src="config.js"></script><script src="store.js?v=23"></script>
+<script src="supabase.js"></script><script src="config.js"></script><script src="store.js?v=24"></script>
 <script>
 {
 /* ---------- Things you can easily change ---------- */
@@ -3509,12 +3521,13 @@ const party=id=>{if(evEnd!==id){evEnd=id;setTimeout(confetti,250)}};
 const ending=(t,x,pic=true,sc='')=>`<div class="eve${sc?' sc':''}">${pic?evWhole(1,1):''}<h2>${t}</h2><p>${x}</p>${sc}</div><div class="bt"><button class="evb" data-e="again">Play again</button><button class="evl" data-e="other" style="display:block;margin-inline:auto">Something else</button></div>`;
 const qzNow=(g,A,B,o)=>{const w={...g.w};if(A&&B)for(const[i,x]of[[me,A],[o,B]])if(+x.t===0)w[i]=(w[i]||0)+1;return w};
 let evMore=false;
+const SHORT={who:'Do you agree?',quiz:'First to 10',that:'Pick one',desc:'Explain, guess',race:'First one back',same:'Type one thing',draw:'You see it live',hang:'Letter by letter',pers:'20 questions',half:'Draw half each'};
 function evDraw(){const s=evS,k=act(),D=$('dEve'),o=evO(),nm=esc(evNm()),low=esc(evLow());D.dataset.s=s;strip();let h='';
   if(s==='choose'){const his=o&&lvNew('pl_'+o,12e4)?lv('pl_'+o)?.g||'':'',G=Object.keys(ACT).filter(k=>k!=='talk'),N=k=>runs(k).length,def=['quiz','who','that'],pl=G.some(N),
       top=[...G].sort((a,b)=>N(b)-N(a)||(def.includes(b)-def.includes(a))).slice(0,3);if(G.includes(his)&&!top.includes(his)&&!evMore)top[2]=his;const rest=G.filter(k=>!top.includes(k)),
-      sub=k=>`<span>${his===k?`${nm} is in here. Join`:k!=='talk'&&chip(k)?chip(k).replace(/<\/?em>/g,'').replace('Record: ',''):ACT[k][2]}</span>`,btn=(k,c='')=>`<button class="${his===k?'on':''}${c}" data-act="${k}">${PIC[k]}<b>${ACT[k][0]}</b>${sub(k)}</button>`,off=o?'':' off';
-    h=`<h2>${o?'You are both here':'A moment together'}</h2><p class="sm">${o?'Tap one and it opens on both your phones.':`Nice for when you are on a call. ${nm} is not in the app right now.`}</p>${o?'':`<button class="evb" data-e="call">Ask ${low} to join</button>`}<div class="gg${off}">${btn('talk')}</div><h3 class="nh">${pl?'You play these most':'Good to start with'}</h3><div class="n3${off}">${top.map(k=>btn(k)).join('')}</div>
-      <div class="nr"><button data-e="more" aria-expanded="${evMore}"><span><b>More games</b><small>From drawing to guessing</small></span><i class="${evMore?'up':''}">${evMore?'':rest.slice(0,3).map(k=>PIC[k]).join('')}<svg class="ch" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></i></button>${evMore?`<div class="nm${off}">${rest.map(k=>btn(k)).join('')}</div>`:''}<button data-e="any"><span><b>Surprise us</b><small>Let the app choose</small></span><i>${PIC.any}</i></button>${pl?`<button data-e="scores"><span><b>Your scores</b><small>All your records and who is ahead</small></span><i><svg class="ch" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></i></button>`:''}</div>`;
+      sub=k=>`<span>${his===k?`${k==='talk'?nm+' is in here. Join':'Join '+nm}`:k!=='talk'&&chip(k)?chip(k).replace(/<\/?em>/g,'').replace('Record: ',''):k==='talk'?ACT[k][2]:SHORT[k]}</span>`,btn=(k,c='')=>`<button class="${his===k?'on':''}${c}" data-act="${k}">${PIC[k]}<b>${ACT[k][0]}</b>${sub(k)}</button>`,off=o?'':' off';
+    h=`<h2>${o?'You are both here':'A moment together'}</h2><p class="sm">${o?'Tap one and it opens on both your phones.':`${nm} is not in the app right now.`}</p>${o?'':`<button class="evb" data-e="call">Ask ${low} to join</button>`}<div class="gg${off}">${btn('talk')}</div><h3 class="nh">${pl?'You play these most':'Good to start with'}</h3><div class="n3${off}">${top.map(k=>btn(k)).join('')}</div>
+      <div class="nr"><button data-e="more" aria-expanded="${evMore}"><span><b>More games</b><small>Seven more to try</small></span><i class="${evMore?'up':''}">${evMore?'':rest.slice(0,3).map(k=>PIC[k]).join('')}<svg class="ch" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></i></button>${evMore?`<div class="nm${off}">${rest.map(k=>btn(k)).join('')}</div>`:''}<div class="n2"><button data-e="any"><span><b>Surprise us</b><small>Let the app choose</small></span></button><button data-e="scores"><span><b>Your scores</b><small>${pl?'All your records':'After your first game'}</small></span></button></div></div>`;
     const old=talks.filter(t=>Object.keys(t.a||{}).length>1&&Object.values(t.a).some(x=>x.t)).slice(0,40);
     if(old.length)h+=`<details class="evo"><summary>What you said before</summary><dl>${old.map(t=>`<dt>${esc(t.q)}</dt>`+Object.entries(t.a).filter(x=>x[1].t).map(([i,x])=>`<dd><b>${esc(i===me?'You':Who(i))}</b> ${esc(x.t)}</dd>`).join('')).join('')}</dl></details>`}
   if(s==='talk'){const t=curTalk(),a=t?.a||{},hi=Object.keys(a).find(i=>i!==me),A=a[me],B=hi&&a[hi],deck=t?.deck||'Light';
